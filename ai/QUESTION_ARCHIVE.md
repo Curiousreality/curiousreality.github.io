@@ -1648,5 +1648,14 @@ Then research the reality.
 
 ---
 
+# ANSWERED QUESTIONS — PUBLISHED
+
+- Q: What would happen if Earth stopped spinning? → Long-form video V-2026-001 (2026-12-01), https://www.youtube.com/watch?v=HaTqMdQsVXo
+- Q: Why don't we feel the Earth spin? → Short V-2026-002 (2026-11-29), https://www.youtube.com/shorts/zQkNpUf6-8o
+- Q: Why don't we fly off as Earth orbits the Sun? → Short V-2026-003, https://www.youtube.com/shorts/P9HVTHmGmbw
+- Q: Why do we dream, and why do we forget almost all of it? → Short V-2026-004, https://www.youtube.com/shorts/hb18-ZSsefg
+
+---
+
 # END OF QUESTION ARCHIVE
 ```
