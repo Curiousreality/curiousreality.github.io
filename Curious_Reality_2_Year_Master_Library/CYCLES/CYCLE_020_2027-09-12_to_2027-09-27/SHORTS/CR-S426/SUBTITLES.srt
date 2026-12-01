@@ -1,0 +1,39 @@
+1
+00:00:00,000 --> 00:00:06,000
+You type a website name, not a numeric IP address.
+
+2
+00:00:06,000 --> 00:00:12,000
+DNS looks up records associated with that name.
+
+3
+00:00:12,000 --> 00:00:18,000
+A result may provide an IP address for a service.
+
+4
+00:00:18,000 --> 00:00:24,000
+Your device then uses network protocols to send packets.
+
+5
+00:00:24,000 --> 00:00:30,000
+Routers forward those packets toward the address.
+
+6
+00:00:30,000 --> 00:00:36,000
+DNS does not select every router along the way.
+
+7
+00:00:36,000 --> 00:00:42,000
+It is like finding a destination’s address, not driving there.
+
+8
+00:00:42,000 --> 00:00:48,000
+DNS caching can avoid repeated lookups.
+
+9
+00:00:48,000 --> 00:00:54,000
+Different records can point to different service endpoints.
+
+10
+00:00:54,000 --> 00:01:00,000
+Name resolution and packet routing are separate jobs.

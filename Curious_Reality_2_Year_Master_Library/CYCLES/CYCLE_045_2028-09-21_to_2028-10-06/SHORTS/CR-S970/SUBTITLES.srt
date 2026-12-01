@@ -1,0 +1,31 @@
+1
+00:00:00,000 --> 00:00:08,000
+Can One Footprint Reveal an Animal’s Speed? Researchers combine stride length, estimated hip height and biomechanical models to infer possible speed.
+
+2
+00:00:08,000 --> 00:00:15,000
+Begin with stride measurement beside trackway. Show the real subject clearly before adding any explanatory cutaway.
+
+3
+00:00:15,000 --> 00:00:22,000
+Then move to stride measurement beside trackway. Follow the same feature through the change; do not substitute a generic science montage.
+
+4
+00:00:22,000 --> 00:00:30,000
+One more detail changes the picture: This is the part the viewer should notice first.
+
+5
+00:00:30,000 --> 00:00:38,000
+The important limit is this: A second detail matters: But keep this boundary in mind: The result depends on trackmaker identity and the assumptions of the model.
+
+6
+00:00:38,000 --> 00:00:45,000
+That boundary matters because a result observed in one setting should not automatically be applied to every species, material or environment.
+
+7
+00:00:45,000 --> 00:00:52,000
+The takeaway is a specific mechanism supported under stated conditions—not a universal rule.
+
+8
+00:00:52,000 --> 00:00:60,000
+That is why can one footprint reveal an animal’s speed is worth a closer look. What related question should we investigate next?

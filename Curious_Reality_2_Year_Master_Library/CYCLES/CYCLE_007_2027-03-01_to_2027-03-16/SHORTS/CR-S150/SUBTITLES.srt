@@ -1,0 +1,39 @@
+1
+00:00:00,000 --> 00:00:06,000
+Snow does not switch off the electricity in a storm.
+
+2
+00:00:06,000 --> 00:00:12,000
+Some intense snowstorms produce thunder and lightning, a phenomenon often called thundersnow.
+
+3
+00:00:12,000 --> 00:00:18,000
+The storm must still develop electrical charge separation.
+
+4
+00:00:18,000 --> 00:00:24,000
+Ice particles and strong vertical motions can support that process.
+
+5
+00:00:24,000 --> 00:00:30,000
+A flash may be hidden by falling snow or low visibility.
+
+6
+00:00:30,000 --> 00:00:36,000
+Thunder can sound muffled because snow and storm structure affect how sound reaches you.
+
+7
+00:00:36,000 --> 00:00:42,000
+Thundersnow is unusual, not a feature of every snowfall.
+
+8
+00:00:42,000 --> 00:00:48,000
+It can occur in powerful convective snow bands and lake-effect systems.
+
+9
+00:00:48,000 --> 00:00:54,000
+The presence of snow does not make lightning harmless.
+
+10
+00:00:54,000 --> 00:01:00,000
+If thunder is audible, seek shelter just as you would in a rainstorm.

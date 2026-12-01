@@ -1,0 +1,31 @@
+# CR-S200 — AI image prompts
+
+### Scene 01
+SCENE 01 | 16:9 landscape, premium Curious Reality Natural Discovery documentary frame. Depict cold sparkling water glass with fine bubbles Explain the concept faithfully: A cold drink can stay fizzy longer than a warm one. Use clear distinction between directly documented Lake Nyos observations and labelled explanatory CGI. Preserve real lake scale, topography, water stratification and gas behaviour. Physically plausible light, materials and fluid motion; scientific CGI must read as a reconstruction, never as an actual camera view. No text, logo, watermark, fake UI or decorative arrows.
+
+### Scene 02
+SCENE 02 | 16:9 landscape, premium Curious Reality Natural Discovery documentary frame. Depict temperature scale moves from cold to warm Explain the concept faithfully: That happens partly because many gases are more soluble in colder water. Use clear distinction between directly documented Lake Nyos observations and labelled explanatory CGI. Preserve real lake scale, topography, water stratification and gas behaviour. Physically plausible light, materials and fluid motion; scientific CGI must read as a reconstruction, never as an actual camera view. No text, logo, watermark, fake UI or decorative arrows.
+
+### Scene 03
+SCENE 03 | 16:9 landscape, premium Curious Reality Natural Discovery documentary frame. Depict molecular view of gas dissolved in water Explain the concept faithfully: At the same pressure, cooler water can hold more dissolved carbon dioxide. Use clear distinction between directly documented Lake Nyos observations and labelled explanatory CGI. Preserve real lake scale, topography, water stratification and gas behaviour. Physically plausible light, materials and fluid motion; scientific CGI must read as a reconstruction, never as an actual camera view. No text, logo, watermark, fake UI or decorative arrows.
+
+### Scene 04
+SCENE 04 | 16:9 landscape, premium Curious Reality Natural Discovery documentary frame. Depict warm glass releases bubbles faster Explain the concept faithfully: Warm the liquid and gas molecules escape more readily. Use clear distinction between directly documented Lake Nyos observations and labelled explanatory CGI. Preserve real lake scale, topography, water stratification and gas behaviour. Physically plausible light, materials and fluid motion; scientific CGI must read as a reconstruction, never as an actual camera view. No text, logo, watermark, fake UI or decorative arrows.
+
+### Scene 05
+SCENE 05 | 16:9 landscape, premium Curious Reality Natural Discovery documentary frame. Depict same-pressure cold and warm beakers compared Explain the concept faithfully: That is why a warm soda tends to lose bubbles faster. Use clear distinction between directly documented Lake Nyos observations and labelled explanatory CGI. Preserve real lake scale, topography, water stratification and gas behaviour. Physically plausible light, materials and fluid motion; scientific CGI must read as a reconstruction, never as an actual camera view. No text, logo, watermark, fake UI or decorative arrows.
+
+### Scene 06
+SCENE 06 | 16:9 landscape, premium Curious Reality Natural Discovery documentary frame. Depict solubility curve shown qualitatively with no unsupported values Explain the concept faithfully: The exact amount depends on pressure, temperature and the liquid chemistry. Use clear distinction between directly documented Lake Nyos observations and labelled explanatory CGI. Preserve real lake scale, topography, water stratification and gas behaviour. Physically plausible light, materials and fluid motion; scientific CGI must read as a reconstruction, never as an actual camera view. No text, logo, watermark, fake UI or decorative arrows.
+
+### Scene 07
+SCENE 07 | 16:9 landscape, premium Curious Reality Natural Discovery documentary frame. Depict salinity changes are added as a separate variable Explain the concept faithfully: Salt and other dissolved substances can also change gas solubility. Use clear distinction between directly documented Lake Nyos observations and labelled explanatory CGI. Preserve real lake scale, topography, water stratification and gas behaviour. Physically plausible light, materials and fluid motion; scientific CGI must read as a reconstruction, never as an actual camera view. No text, logo, watermark, fake UI or decorative arrows.
+
+### Scene 08
+SCENE 08 | 16:9 landscape, premium Curious Reality Natural Discovery documentary frame. Depict deep lake pressure profile appears Explain the concept faithfully: Deep lakes have additional pressure effects that a kitchen glass does not. Use clear distinction between directly documented Lake Nyos observations and labelled explanatory CGI. Preserve real lake scale, topography, water stratification and gas behaviour. Physically plausible light, materials and fluid motion; scientific CGI must read as a reconstruction, never as an actual camera view. No text, logo, watermark, fake UI or decorative arrows.
+
+### Scene 09
+SCENE 09 | 16:9 landscape, premium Curious Reality Natural Discovery documentary frame. Depict multiple factors converge in a diagram Explain the concept faithfully: So temperature matters, but it is only one part of the system. Use clear distinction between directly documented Lake Nyos observations and labelled explanatory CGI. Preserve real lake scale, topography, water stratification and gas behaviour. Physically plausible light, materials and fluid motion; scientific CGI must read as a reconstruction, never as an actual camera view. No text, logo, watermark, fake UI or decorative arrows.
+
+### Scene 10
+SCENE 10 | 16:9 landscape, premium Curious Reality Natural Discovery documentary frame. Depict glass settles as the last bubble rises Explain the concept faithfully: Gas solubility is a balance between the water, the gas and the surrounding conditions. Use clear distinction between directly documented Lake Nyos observations and labelled explanatory CGI. Preserve real lake scale, topography, water stratification and gas behaviour. Physically plausible light, materials and fluid motion; scientific CGI must read as a reconstruction, never as an actual camera view. No text, logo, watermark, fake UI or decorative arrows.

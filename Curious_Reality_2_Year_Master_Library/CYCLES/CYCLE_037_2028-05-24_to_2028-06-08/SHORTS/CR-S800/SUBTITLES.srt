@@ -1,0 +1,39 @@
+1
+00:00:00,000 --> 00:00:06,000
+What Did NASA’s ACS3 Mission Actually Demonstrate?
+
+2
+00:00:06,000 --> 00:00:12,000
+The clue is deployable composite sail booms.
+
+3
+00:00:12,000 --> 00:00:18,000
+A compact spacecraft deployed a large membrane using lightweight composite booms.
+
+4
+00:00:18,000 --> 00:00:24,000
+Evidence: NASA’s 2026 mission results report says the 80-square-metre sail deployed on 28 August 2024.
+
+5
+00:00:24,000 --> 00:00:30,000
+That is why the effect can be measured, not guessed from appearance.
+
+6
+00:00:30,000 --> 00:00:36,000
+Important limit: the primary objective was a technology demonstration, not a full operational interplanetary mission.
+
+7
+00:00:36,000 --> 00:00:42,000
+The result still depends on the exact mission or observation conditions.
+
+8
+00:00:42,000 --> 00:00:48,000
+Researchers compare the physical model with measured behaviour.
+
+9
+00:00:48,000 --> 00:00:54,000
+The evidence supports this mechanism, not every possible case.
+
+10
+00:00:54,000 --> 00:01:00,000
+Takeaway: deploying a useful sail from a small spacecraft is a key engineering milestone.

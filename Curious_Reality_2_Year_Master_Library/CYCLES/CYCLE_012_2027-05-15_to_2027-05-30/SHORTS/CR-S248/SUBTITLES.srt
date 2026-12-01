@@ -1,0 +1,39 @@
+1
+00:00:00,000 --> 00:00:06,000
+A hummingbird does not keep the same body angle in every flight.
+
+2
+00:00:06,000 --> 00:00:12,000
+As it accelerates, its body and wing stroke plane can tilt.
+
+3
+00:00:12,000 --> 00:00:18,000
+That changes the direction of the force produced by each stroke.
+
+4
+00:00:18,000 --> 00:00:24,000
+Wind-tunnel cameras have measured these changes in three dimensions.
+
+5
+00:00:24,000 --> 00:00:30,000
+Researchers found changes in wing angle of attack and stroke amplitude too.
+
+6
+00:00:30,000 --> 00:00:36,000
+The bird is not simply flapping faster to fly forward.
+
+7
+00:00:36,000 --> 00:00:42,000
+It alters the geometry of the whole wingbeat.
+
+8
+00:00:42,000 --> 00:00:48,000
+The exact pattern depends on flight speed and species.
+
+9
+00:00:48,000 --> 00:00:54,000
+A tiny posture change can redirect the flight path.
+
+10
+00:00:54,000 --> 00:01:00,000
+Hovering and forward flight use the same wings differently.

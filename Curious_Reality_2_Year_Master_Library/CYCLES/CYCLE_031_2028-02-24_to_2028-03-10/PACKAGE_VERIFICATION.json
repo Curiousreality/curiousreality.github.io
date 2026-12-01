@@ -1,0 +1,20 @@
+{
+  "cycle": 31,
+  "packages": 23,
+  "long_form": 1,
+  "shorts": 22,
+  "required_files_per_package": 13,
+  "package_audit": "PASS",
+  "visual_rows": 1920,
+  "long_related_shorts": 7,
+  "standalone_shorts": 15,
+  "zip_integrity": "PASS",
+  "scientific_specialist_signoff": "PENDING",
+  "channel_duplicate_clearance": "PENDING",
+  "manifest_reconciled": "PASS",
+  "short_relationship_counts": {
+    "long_related": 7,
+    "standalone": 15
+  },
+  "independent_specialist_signoff": "PENDING"
+}

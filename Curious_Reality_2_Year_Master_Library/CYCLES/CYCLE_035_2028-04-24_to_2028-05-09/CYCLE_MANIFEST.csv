@@ -1,0 +1,24 @@
+﻿episode_id,format,title,relationship,status,release_local,timezone,long_form_anchor
+CR-L035,LONG_FORM,Why Can a Volcanic Eruption Produce Lightning?,ANCHOR,WRITTEN_PACKAGE_COMPLETE,2028-04-24 06:00,Asia/Dhaka,CR-L035
+CR-S749,SHORT,Why Does Lightning Appear Inside a Volcanic Ash Cloud?,STANDALONE,WRITTEN_PACKAGE_COMPLETE,2028-04-24 22:00,Asia/Dhaka,
+CR-S750,SHORT,What Is Fracto-Electrification in a Volcano?,LONG_RELATED,WRITTEN_PACKAGE_COMPLETE,2028-04-25 14:00,Asia/Dhaka,CR-L035
+CR-S751,SHORT,How Can Ash Particles Create Static Electricity?,STANDALONE,WRITTEN_PACKAGE_COMPLETE,2028-04-26 06:00,Asia/Dhaka,
+CR-S752,SHORT,Does Volcanic Lightning Need Ice?,STANDALONE,WRITTEN_PACKAGE_COMPLETE,2028-04-26 22:00,Asia/Dhaka,
+CR-S753,SHORT,Where Does Lightning Form in a Volcanic Plume?,LONG_RELATED,WRITTEN_PACKAGE_COMPLETE,2028-04-27 14:00,Asia/Dhaka,CR-L035
+CR-S754,SHORT,Can Volcanic Lightning Help Monitor an Eruption?,STANDALONE,WRITTEN_PACKAGE_COMPLETE,2028-04-28 06:00,Asia/Dhaka,
+CR-S755,SHORT,Why Do Some Eruptions Produce No Visible Lightning?,STANDALONE,WRITTEN_PACKAGE_COMPLETE,2028-04-28 22:00,Asia/Dhaka,
+CR-S756,SHORT,What Is Near-Vent Volcanic Lightning?,LONG_RELATED,WRITTEN_PACKAGE_COMPLETE,2028-04-29 14:00,Asia/Dhaka,CR-L035
+CR-S757,SHORT,What Is Ice Charging in a Volcanic Plume?,STANDALONE,WRITTEN_PACKAGE_COMPLETE,2028-04-30 06:00,Asia/Dhaka,
+CR-S758,SHORT,Why Does an Ash Plume Rise So High?,STANDALONE,WRITTEN_PACKAGE_COMPLETE,2028-04-30 22:00,Asia/Dhaka,
+CR-S759,SHORT,Can Charged Ash Particles Clump Together?,LONG_RELATED,WRITTEN_PACKAGE_COMPLETE,2028-05-01 14:00,Asia/Dhaka,CR-L035
+CR-S760,SHORT,What Is an Ash Umbrella Cloud?,STANDALONE,WRITTEN_PACKAGE_COMPLETE,2028-05-02 06:00,Asia/Dhaka,
+CR-S761,SHORT,Can Lightning Change Volcanic Ash?,STANDALONE,WRITTEN_PACKAGE_COMPLETE,2028-05-02 22:00,Asia/Dhaka,
+CR-S762,SHORT,What Is the Difference Between Fracto- and Tribo-Electrification?,LONG_RELATED,WRITTEN_PACKAGE_COMPLETE,2028-05-03 14:00,Asia/Dhaka,CR-L035
+CR-S763,SHORT,Why Is Volcanic Lightning Hard to Predict?,STANDALONE,WRITTEN_PACKAGE_COMPLETE,2028-05-04 06:00,Asia/Dhaka,
+CR-S764,SHORT,Can Volcanic Lightning Occur Without a Thunderstorm?,STANDALONE,WRITTEN_PACKAGE_COMPLETE,2028-05-04 22:00,Asia/Dhaka,
+CR-S765,SHORT,How Do Scientists Detect Lightning Inside Ash?,LONG_RELATED,WRITTEN_PACKAGE_COMPLETE,2028-05-05 14:00,Asia/Dhaka,CR-L035
+CR-S766,SHORT,Why Do Ash Particles Have Different Electrical Charges?,STANDALONE,WRITTEN_PACKAGE_COMPLETE,2028-05-06 06:00,Asia/Dhaka,
+CR-S767,SHORT,What Is the Gas-Thrust Region of an Eruption?,STANDALONE,WRITTEN_PACKAGE_COMPLETE,2028-05-06 22:00,Asia/Dhaka,
+CR-S768,SHORT,Does Volcanic Lightning Mean an Eruption Is Getting Bigger?,LONG_RELATED,WRITTEN_PACKAGE_COMPLETE,2028-05-07 14:00,Asia/Dhaka,CR-L035
+CR-S769,SHORT,Why Can Volcanic Ash Stay in the Air?,STANDALONE,WRITTEN_PACKAGE_COMPLETE,2028-05-08 06:00,Asia/Dhaka,
+CR-S770,SHORT,Can Volcanic Lightning Happen During Small Eruptions?,STANDALONE,WRITTEN_PACKAGE_COMPLETE,2028-05-08 22:00,Asia/Dhaka,

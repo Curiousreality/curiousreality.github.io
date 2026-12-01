@@ -1,0 +1,39 @@
+1
+00:00:00,000 --> 00:00:06,000
+A single MRI slice is only one cross-section.
+
+2
+00:00:06,000 --> 00:00:12,000
+The scanner can acquire many adjacent slices.
+
+3
+00:00:12,000 --> 00:00:18,000
+Some sequences collect data from a full volume instead.
+
+4
+00:00:18,000 --> 00:00:24,000
+The computer stores spatial information in three dimensions.
+
+5
+00:00:24,000 --> 00:00:30,000
+The volume can be viewed from different planes.
+
+6
+00:00:30,000 --> 00:00:36,000
+Thin slices reduce partial-volume mixing.
+
+7
+00:00:36,000 --> 00:00:42,000
+Thicker slices can collect more signal but lose detail.
+
+8
+00:00:42,000 --> 00:00:48,000
+Resolution depends on voxel size and acquisition choices.
+
+9
+00:00:48,000 --> 00:00:54,000
+A 3D reconstruction is a computational view of measured data.
+
+10
+00:00:54,000 --> 00:01:00,000
+The scanner builds a volume by encoding position in three directions.

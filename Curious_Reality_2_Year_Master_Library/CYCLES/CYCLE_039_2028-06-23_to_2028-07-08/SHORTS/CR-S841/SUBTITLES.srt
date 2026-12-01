@@ -1,0 +1,39 @@
+1
+00:00:00,000 --> 00:00:06,000
+Why Is E Ink Readable in Bright Sunlight?
+
+2
+00:00:06,000 --> 00:00:12,000
+The hidden clue is its reflective surface using ambient light.
+
+3
+00:00:12,000 --> 00:00:18,000
+Pigment creates light-dark contrast by reflecting the light already present.
+
+4
+00:00:18,000 --> 00:00:24,000
+The evidence is specific: E Ink describes its electronic paper as reflective rather than dependent on a strong backlight.
+
+5
+00:00:24,000 --> 00:00:30,000
+This matters because ambient illumination helps the reflective surface but does not make every panel glare-proof.
+
+6
+00:00:30,000 --> 00:00:36,000
+A common misconception is E Ink produces more light when sunlight gets stronger.
+
+7
+00:00:36,000 --> 00:00:42,000
+The important limit is glare, surface coatings and panel contrast still matter; another error is the display is self-illuminating.
+
+8
+00:00:42,000 --> 00:00:48,000
+Engineers or researchers test this by measuring contrast under indoor and outdoor ambient illumination; they also check comparing reflected luminance and glare angle across conditions.
+
+9
+00:00:48,000 --> 00:00:54,000
+The result is not magic or a perfect system; it is a physical process with measurable trade-offs and operating conditions.
+
+10
+00:00:54,000 --> 00:01:00,000
+The takeaway: the screen behaves more like a reflective page than a lamp.

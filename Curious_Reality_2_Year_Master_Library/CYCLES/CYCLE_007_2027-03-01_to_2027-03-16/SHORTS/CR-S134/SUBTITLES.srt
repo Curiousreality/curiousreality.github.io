@@ -1,0 +1,39 @@
+1
+00:00:00,000 --> 00:00:06,000
+A lightning bolt rarely follows a perfectly straight line.
+
+2
+00:00:06,000 --> 00:00:12,000
+Its first path is built in steps, not drawn as one smooth spark.
+
+3
+00:00:12,000 --> 00:00:18,000
+A faint stepped leader advances through air that is becoming ionized.
+
+4
+00:00:18,000 --> 00:00:24,000
+The tip responds to electric conditions close to it.
+
+5
+00:00:24,000 --> 00:00:30,000
+Each new segment can head in a slightly different direction.
+
+6
+00:00:30,000 --> 00:00:36,000
+Some branches continue; others stop growing.
+
+7
+00:00:36,000 --> 00:00:42,000
+That produces the jagged, tree-like shape captured by high-speed cameras.
+
+8
+00:00:42,000 --> 00:00:48,000
+The visible flash later lights up the path that has been established.
+
+9
+00:00:48,000 --> 00:00:54,000
+The zigzag is evidence of how the channel developed.
+
+10
+00:00:54,000 --> 00:01:00,000
+It is not a decorative pattern.

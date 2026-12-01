@@ -1,0 +1,39 @@
+1
+00:00:00,000 --> 00:00:06,000
+A speaker can shake a metal plate even when no sound is played loudly into the room.
+
+2
+00:00:06,000 --> 00:00:12,000
+A mechanical driver converts an electrical signal into a periodic force.
+
+3
+00:00:12,000 --> 00:00:18,000
+That force makes the plate oscillate and can excite resonant modes.
+
+4
+00:00:18,000 --> 00:00:24,000
+The point of attachment and the signal frequency influence the response.
+
+5
+00:00:24,000 --> 00:00:30,000
+University demonstrations use mechanical oscillators or shakers to drive Chladni plates.
+
+6
+00:00:30,000 --> 00:00:36,000
+A speaker driver setup is not identical to airborne sound exciting a loose plate.
+
+7
+00:00:36,000 --> 00:00:42,000
+A careful comparison keeps the setup and its limits visible: A speaker driver setup is not identical to airborne sound exciting a loose plate.
+
+8
+00:00:42,000 --> 00:00:48,000
+The vibration is transferred mechanically through the support.
+
+9
+00:00:48,000 --> 00:00:54,000
+A real experimental setup with clear labels
+
+10
+00:00:54,000 --> 00:01:00,000
+The plate returning to rest

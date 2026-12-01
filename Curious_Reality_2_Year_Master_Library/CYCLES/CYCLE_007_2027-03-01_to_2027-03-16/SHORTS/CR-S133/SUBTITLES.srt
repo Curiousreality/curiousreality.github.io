@@ -1,0 +1,39 @@
+1
+00:00:00,000 --> 00:00:06,000
+The lightning you see from the ground is only part of the storm’s electrical activity.
+
+2
+00:00:06,000 --> 00:00:12,000
+Many flashes never touch the ground.
+
+3
+00:00:12,000 --> 00:00:18,000
+They connect opposite charge regions inside one cloud, or sometimes between neighbouring clouds.
+
+4
+00:00:18,000 --> 00:00:24,000
+The channel can spread sideways through a cloud’s layered structure.
+
+5
+00:00:24,000 --> 00:00:30,000
+From below, the cloud may briefly glow from within.
+
+6
+00:00:30,000 --> 00:00:36,000
+The flash still involves ionized air and a rapid electrical discharge.
+
+7
+00:00:36,000 --> 00:00:42,000
+Different sensors can count cloud flashes as well as ground strikes.
+
+8
+00:00:42,000 --> 00:00:48,000
+That is why a storm’s true lightning activity is larger than what a person sees from a window.
+
+9
+00:00:48,000 --> 00:00:54,000
+The sky is not just flashing at the surface.
+
+10
+00:00:54,000 --> 00:01:00,000
+Much of the electrical action is hidden overhead.

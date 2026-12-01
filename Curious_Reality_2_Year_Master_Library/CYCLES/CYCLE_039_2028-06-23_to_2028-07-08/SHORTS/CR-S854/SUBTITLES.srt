@@ -1,0 +1,39 @@
+1
+00:00:00,000 --> 00:00:06,000
+How Does a TFT Backplane Address E-Ink Pixels?
+
+2
+00:00:06,000 --> 00:00:12,000
+The hidden clue is rows and columns beneath the capsule layer.
+
+3
+00:00:12,000 --> 00:00:18,000
+Thin-film transistors select pixel electrodes and deliver local update waveforms.
+
+4
+00:00:18,000 --> 00:00:24,000
+The evidence is specific: E Ink explains matrix displays use a TFT array similar in addressing concept to other matrix screens.
+
+5
+00:00:24,000 --> 00:00:30,000
+This matters because the optical state comes from particle position while the TFT controls where the field is applied.
+
+6
+00:00:30,000 --> 00:00:36,000
+A common misconception is the TFT is the black-and-white pigment.
+
+7
+00:00:36,000 --> 00:00:42,000
+The important limit is the transistor backplane addresses the pixels but does not itself create the reflective pigment image; another error is each capsule has its own separate external wire.
+
+8
+00:00:42,000 --> 00:00:48,000
+Engineers or researchers test this by tracing row and column selection in a simplified active-matrix panel; they also check measuring a selected pixel’s electrode waveform during a matrix scan.
+
+9
+00:00:48,000 --> 00:00:54,000
+The result is not magic or a perfect system; it is a physical process with measurable trade-offs and operating conditions.
+
+10
+00:00:54,000 --> 00:01:00,000
+The takeaway: electronics select the pixel; particles create its visible state.

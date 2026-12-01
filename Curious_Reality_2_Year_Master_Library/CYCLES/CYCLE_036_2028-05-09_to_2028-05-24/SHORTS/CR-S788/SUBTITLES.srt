@@ -1,0 +1,39 @@
+1
+00:00:00,000 --> 00:00:06,000
+Water can enter a volcanic conduit or crater. Volcano shape reflects many eruptive episodes.
+
+2
+00:00:06,000 --> 00:00:12,000
+When it meets magma, it heats rapidly. Volcano shape reflects many eruptive episodes.
+
+3
+00:00:12,000 --> 00:00:18,000
+Steam expansion can fragment molten rock. Volcano shape reflects many eruptive episodes.
+
+4
+00:00:18,000 --> 00:00:24,000
+The eruption becomes hydrovolcanic. Volcano shape reflects many eruptive episodes.
+
+5
+00:00:24,000 --> 00:00:30,000
+This is not simply magma viscosity. Volcano shape reflects many eruptive episodes.
+
+6
+00:00:30,000 --> 00:00:36,000
+Water availability and contact area matter. Volcano shape reflects many eruptive episodes.
+
+7
+00:00:36,000 --> 00:00:42,000
+The interaction can create fine ash. Volcano shape reflects many eruptive episodes.
+
+8
+00:00:42,000 --> 00:00:48,000
+It may also change plume behaviour. Volcano shape reflects many eruptive episodes.
+
+9
+00:00:48,000 --> 00:00:54,000
+The setting changes the physics. Volcano shape reflects many eruptive episodes.
+
+10
+00:00:54,000 --> 00:01:00,000
+External water can add a new explosive pathway. Volcano shape reflects many eruptive episodes.

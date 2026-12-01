@@ -1,0 +1,39 @@
+1
+00:00:00,000 --> 00:00:06,000
+A lava flow loses heat as it moves. Expanding gas drives the fountain upward.
+
+2
+00:00:06,000 --> 00:00:12,000
+Its surface cools first. Expanding gas drives the fountain upward.
+
+3
+00:00:12,000 --> 00:00:18,000
+A crust forms above the molten interior. Expanding gas drives the fountain upward.
+
+4
+00:00:18,000 --> 00:00:24,000
+The lava becomes more viscous as it cools. Expanding gas drives the fountain upward.
+
+5
+00:00:24,000 --> 00:00:30,000
+The flow slows. Expanding gas drives the fountain upward.
+
+6
+00:00:30,000 --> 00:00:36,000
+Crystals may grow and resist deformation. Expanding gas drives the fountain upward.
+
+7
+00:00:36,000 --> 00:00:42,000
+Eventually the material solidifies. Expanding gas drives the fountain upward.
+
+8
+00:00:42,000 --> 00:00:48,000
+Supply can also stop. Expanding gas drives the fountain upward.
+
+9
+00:00:48,000 --> 00:00:54,000
+A flow ends when motion can no longer continue. Expanding gas drives the fountain upward.
+
+10
+00:00:54,000 --> 00:01:00,000
+Cooling turns liquid rock into solid ground. Expanding gas drives the fountain upward.

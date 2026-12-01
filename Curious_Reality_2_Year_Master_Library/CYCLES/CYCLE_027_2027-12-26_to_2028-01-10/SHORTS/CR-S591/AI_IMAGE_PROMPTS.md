@@ -1,0 +1,31 @@
+# CR-S591 — AI image prompts
+
+### SCENE-01
+9:16 vertical premium Curious Reality Natural Discovery documentary image. extreme macro reveal: water strider top view. Camera framing: extreme macro reveal; lighting: bright pond daylight; environment: still pond surface. Accurate materials, one clear focal point, realistic depth and restrained Official Palette D graphic accents (Warm Ivory #F2F0E6; Deep Forest Green #183F35; Natural Green #4F7860; Earthy Orange #DC813F; Charcoal #292B27; Warm Sand #B69A71; Deep Brown #292622.). Any unseen internal structure must be clearly explanatory CGI in the edit. No invented text, measurements, logos or watermark.
+
+### SCENE-02
+9:16 vertical premium Curious Reality Natural Discovery documentary image. natural-history establishing shot: leg hair macro. Camera framing: natural-history establishing shot; lighting: macro side light; environment: still pond surface. Accurate materials, one clear focal point, realistic depth and restrained Official Palette D graphic accents (Warm Ivory #F2F0E6; Deep Forest Green #183F35; Natural Green #4F7860; Earthy Orange #DC813F; Charcoal #292B27; Warm Sand #B69A71; Deep Brown #292622.). Any unseen internal structure must be clearly explanatory CGI in the edit. No invented text, measurements, logos or watermark.
+
+### SCENE-03
+9:16 vertical premium Curious Reality Natural Discovery documentary image. controlled close-up demonstration: water dimple. Camera framing: controlled close-up demonstration; lighting: bright pond daylight; environment: still pond surface. Accurate materials, one clear focal point, realistic depth and restrained Official Palette D graphic accents (Warm Ivory #F2F0E6; Deep Forest Green #183F35; Natural Green #4F7860; Earthy Orange #DC813F; Charcoal #292B27; Warm Sand #B69A71; Deep Brown #292622.). Any unseen internal structure must be clearly explanatory CGI in the edit. No invented text, measurements, logos or watermark.
+
+### SCENE-04
+9:16 vertical premium Curious Reality Natural Discovery documentary image. scientific cutaway CGI: surface tension lines. Camera framing: scientific cutaway CGI; lighting: macro side light; environment: still pond surface. Accurate materials, one clear focal point, realistic depth and restrained Official Palette D graphic accents (Warm Ivory #F2F0E6; Deep Forest Green #183F35; Natural Green #4F7860; Earthy Orange #DC813F; Charcoal #292B27; Warm Sand #B69A71; Deep Brown #292622.). Any unseen internal structure must be clearly explanatory CGI in the edit. No invented text, measurements, logos or watermark.
+
+### SCENE-05
+9:16 vertical premium Curious Reality Natural Discovery documentary image. side-lit material detail: load spread. Camera framing: side-lit material detail; lighting: bright pond daylight; environment: still pond surface. Accurate materials, one clear focal point, realistic depth and restrained Official Palette D graphic accents (Warm Ivory #F2F0E6; Deep Forest Green #183F35; Natural Green #4F7860; Earthy Orange #DC813F; Charcoal #292B27; Warm Sand #B69A71; Deep Brown #292622.). Any unseen internal structure must be clearly explanatory CGI in the edit. No invented text, measurements, logos or watermark.
+
+### SCENE-06
+9:16 vertical premium Curious Reality Natural Discovery documentary image. top-down geometry reveal: hydrophobic contact. Camera framing: top-down geometry reveal; lighting: macro side light; environment: still pond surface. Accurate materials, one clear focal point, realistic depth and restrained Official Palette D graphic accents (Warm Ivory #F2F0E6; Deep Forest Green #183F35; Natural Green #4F7860; Earthy Orange #DC813F; Charcoal #292B27; Warm Sand #B69A71; Deep Brown #292622.). Any unseen internal structure must be clearly explanatory CGI in the edit. No invented text, measurements, logos or watermark.
+
+### SCENE-07
+9:16 vertical premium Curious Reality Natural Discovery documentary image. high-speed or slow-motion observation: wave motion. Camera framing: high-speed or slow-motion observation; lighting: bright pond daylight; environment: still pond surface. Accurate materials, one clear focal point, realistic depth and restrained Official Palette D graphic accents (Warm Ivory #F2F0E6; Deep Forest Green #183F35; Natural Green #4F7860; Earthy Orange #DC813F; Charcoal #292B27; Warm Sand #B69A71; Deep Brown #292622.). Any unseen internal structure must be clearly explanatory CGI in the edit. No invented text, measurements, logos or watermark.
+
+### SCENE-08
+9:16 vertical premium Curious Reality Natural Discovery documentary image. comparison shot: heavy object comparison. Camera framing: comparison shot; lighting: macro side light; environment: still pond surface. Accurate materials, one clear focal point, realistic depth and restrained Official Palette D graphic accents (Warm Ivory #F2F0E6; Deep Forest Green #183F35; Natural Green #4F7860; Earthy Orange #DC813F; Charcoal #292B27; Warm Sand #B69A71; Deep Brown #292622.). Any unseen internal structure must be clearly explanatory CGI in the edit. No invented text, measurements, logos or watermark.
+
+### SCENE-09
+9:16 vertical premium Curious Reality Natural Discovery documentary image. measured explanatory diagram: pond wide. Camera framing: measured explanatory diagram; lighting: bright pond daylight; environment: still pond surface. Accurate materials, one clear focal point, realistic depth and restrained Official Palette D graphic accents (Warm Ivory #F2F0E6; Deep Forest Green #183F35; Natural Green #4F7860; Earthy Orange #DC813F; Charcoal #292B27; Warm Sand #B69A71; Deep Brown #292622.). Any unseen internal structure must be clearly explanatory CGI in the edit. No invented text, measurements, logos or watermark.
+
+### SCENE-10
+9:16 vertical premium Curious Reality Natural Discovery documentary image. return to the opening subject: insect propels. Camera framing: return to the opening subject; lighting: macro side light; environment: still pond surface. Accurate materials, one clear focal point, realistic depth and restrained Official Palette D graphic accents (Warm Ivory #F2F0E6; Deep Forest Green #183F35; Natural Green #4F7860; Earthy Orange #DC813F; Charcoal #292B27; Warm Sand #B69A71; Deep Brown #292622.). Any unseen internal structure must be clearly explanatory CGI in the edit. No invented text, measurements, logos or watermark.

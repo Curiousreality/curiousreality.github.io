@@ -1,0 +1,39 @@
+1
+00:00:00,000 --> 00:00:06,000
+Water transport becomes harder with height. The pattern is not identical across species.
+
+2
+00:00:06,000 --> 00:00:12,000
+Gravity lowers water potential toward the crown. The pattern is not identical across species.
+
+3
+00:00:12,000 --> 00:00:18,000
+The leaves at the top face greater hydraulic constraints. The pattern is not identical across species.
+
+4
+00:00:18,000 --> 00:00:24,000
+Leaf size and anatomy can vary along a tree. The pattern is not identical across species.
+
+5
+00:00:24,000 --> 00:00:30,000
+Stomatal behaviour can vary too. The pattern is not identical across species.
+
+6
+00:00:30,000 --> 00:00:36,000
+But no single pattern applies to every species. The pattern is not identical across species.
+
+7
+00:00:36,000 --> 00:00:42,000
+Crown exposure and climate also matter. The pattern is not identical across species.
+
+8
+00:00:42,000 --> 00:00:48,000
+Scientists study these gradients in real trees. The pattern is not identical across species.
+
+9
+00:00:48,000 --> 00:00:54,000
+A canopy is not hydraulically uniform. The pattern is not identical across species.
+
+10
+00:00:54,000 --> 00:01:00,000
+Height can shape the design of a leaf. The pattern is not identical across species.

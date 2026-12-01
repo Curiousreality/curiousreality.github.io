@@ -1,0 +1,39 @@
+1
+00:00:00,000 --> 00:00:06,000
+Some glacier ice appears intensely blue even though snow starts white.
+
+2
+00:00:06,000 --> 00:00:12,000
+Why does thick ice change the color of light?
+
+3
+00:00:12,000 --> 00:00:18,000
+Ice absorbs and scatters different wavelengths differently as light travels through it.
+
+4
+00:00:18,000 --> 00:00:24,000
+Longer red wavelengths are absorbed more strongly.
+
+5
+00:00:24,000 --> 00:00:30,000
+Blue light can travel farther through clean, thick ice.
+
+6
+00:00:30,000 --> 00:00:36,000
+Bubbles, cracks, dust and viewing conditions change the appearance.
+
+7
+00:00:36,000 --> 00:00:42,000
+Fresh snow remains bright because many tiny interfaces scatter light broadly.
+
+8
+00:00:42,000 --> 00:00:48,000
+Not all blue color indicates unusually pure ice; thickness and illumination matter.
+
+9
+00:00:48,000 --> 00:00:54,000
+The blue is an optical effect of light travelling through ice.
+
+10
+00:00:54,000 --> 00:01:00,000
+Macro view through thick clear blue glacier ice with red wavelengths attenuated in a labelled optical diagram. The key is the mechanism, not a dramatic shortcut.

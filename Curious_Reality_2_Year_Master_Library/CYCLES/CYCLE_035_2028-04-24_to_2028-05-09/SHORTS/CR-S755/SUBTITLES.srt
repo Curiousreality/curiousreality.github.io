@@ -1,0 +1,39 @@
+1
+00:00:00,000 --> 00:00:06,000
+Not every ash plume produces visible lightning. A missing flash does not prove no charge.
+
+2
+00:00:06,000 --> 00:00:12,000
+The amount of charge separation can vary. A missing flash does not prove no charge.
+
+3
+00:00:12,000 --> 00:00:18,000
+Particle size and collision rates matter. A missing flash does not prove no charge.
+
+4
+00:00:18,000 --> 00:00:24,000
+Moisture and plume height matter too. A missing flash does not prove no charge.
+
+5
+00:00:24,000 --> 00:00:30,000
+The electric field may not reach breakdown. A missing flash does not prove no charge.
+
+6
+00:00:30,000 --> 00:00:36,000
+Darkness and cloud cover affect what cameras record. A missing flash does not prove no charge.
+
+7
+00:00:36,000 --> 00:00:42,000
+Small discharges may be missed. A missing flash does not prove no charge.
+
+8
+00:00:42,000 --> 00:00:48,000
+No visible flash does not mean no charge. A missing flash does not prove no charge.
+
+9
+00:00:48,000 --> 00:00:54,000
+Every eruption has its own conditions. A missing flash does not prove no charge.
+
+10
+00:00:54,000 --> 00:01:00,000
+Lightning is common in some eruptions, not guaranteed. A missing flash does not prove no charge.

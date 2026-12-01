@@ -1,0 +1,39 @@
+1
+00:00:00,000 --> 00:00:06,000
+Can a Damaged E-Ink Screen Keep Its Last Image?
+
+2
+00:00:06,000 --> 00:00:12,000
+The hidden clue is the physical particle arrangement before the damage.
+
+3
+00:00:12,000 --> 00:00:18,000
+If the optical layer remains intact in a region, the last particle arrangement may remain visible there.
+
+4
+00:00:18,000 --> 00:00:24,000
+The evidence is specific: bistability lets an unchanged electrophoretic image persist without hold power.
+
+5
+00:00:24,000 --> 00:00:30,000
+This matters because damage to the optical film and damage to the control electronics produce different outcomes.
+
+6
+00:00:30,000 --> 00:00:36,000
+A common misconception is a damaged screen will always preserve a perfect full page.
+
+7
+00:00:36,000 --> 00:00:42,000
+The important limit is cracks, capsule damage, electrode failure or a broken backplane can disrupt the visible result; another error is the screen stores a complete backup image in each capsule.
+
+8
+00:00:42,000 --> 00:00:48,000
+Engineers or researchers test this by comparing a powered-down intact panel with a deliberately damaged test sample; they also check observing which regions retain optical state after controlled power-off and physical damage.
+
+9
+00:00:48,000 --> 00:00:54,000
+The result is not magic or a perfect system; it is a physical process with measurable trade-offs and operating conditions.
+
+10
+00:00:54,000 --> 00:01:00,000
+The takeaway: the material can preserve a state, but damage can destroy the structure that holds it.

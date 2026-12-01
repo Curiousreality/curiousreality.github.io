@@ -1,0 +1,31 @@
+# CR-S780 — AI image prompts
+
+## IMG-01
+16:9 premium cinematic geological documentary image. Dome extrusion with blocky crust and slow inflation. Scene beat 1: Some magma is too viscous to travel far. The dome grows as new magma arrives. Physically plausible plume/magma/ash behaviour, accurate relative scale, material texture and atmospheric light. Any microscopic or charge model is conceptual visualization, not an actual camera photograph. Natural Discovery palette accents (Warm Ivory #F2F0E6; Deep Forest Green #183F35; Natural Green #4F7860; Earthy Orange #DC813F; Charcoal #292B27; Warm Sand #B69A71; Deep Brown #292622), no text, logo or watermark.
+
+## IMG-02
+16:9 premium cinematic geological documentary image. Dome extrusion with blocky crust and slow inflation. Scene beat 2: It emerges slowly near the vent. The dome grows as new magma arrives. Physically plausible plume/magma/ash behaviour, accurate relative scale, material texture and atmospheric light. Any microscopic or charge model is conceptual visualization, not an actual camera photograph. Natural Discovery palette accents (Warm Ivory #F2F0E6; Deep Forest Green #183F35; Natural Green #4F7860; Earthy Orange #DC813F; Charcoal #292B27; Warm Sand #B69A71; Deep Brown #292622), no text, logo or watermark.
+
+## IMG-03
+16:9 premium cinematic geological documentary image. Dome extrusion with blocky crust and slow inflation. Scene beat 3: The material piles up. The dome grows as new magma arrives. Physically plausible plume/magma/ash behaviour, accurate relative scale, material texture and atmospheric light. Any microscopic or charge model is conceptual visualization, not an actual camera photograph. Natural Discovery palette accents (Warm Ivory #F2F0E6; Deep Forest Green #183F35; Natural Green #4F7860; Earthy Orange #DC813F; Charcoal #292B27; Warm Sand #B69A71; Deep Brown #292622), no text, logo or watermark.
+
+## IMG-04
+16:9 premium cinematic geological documentary image. Dome extrusion with blocky crust and slow inflation. Scene beat 4: A steep-sided lava dome can form. The dome grows as new magma arrives. Physically plausible plume/magma/ash behaviour, accurate relative scale, material texture and atmospheric light. Any microscopic or charge model is conceptual visualization, not an actual camera photograph. Natural Discovery palette accents (Warm Ivory #F2F0E6; Deep Forest Green #183F35; Natural Green #4F7860; Earthy Orange #DC813F; Charcoal #292B27; Warm Sand #B69A71; Deep Brown #292622), no text, logo or watermark.
+
+## IMG-05
+16:9 premium cinematic geological documentary image. Dome extrusion with blocky crust and slow inflation. Scene beat 5: The dome may crack and shed blocks. The dome grows as new magma arrives. Physically plausible plume/magma/ash behaviour, accurate relative scale, material texture and atmospheric light. Any microscopic or charge model is conceptual visualization, not an actual camera photograph. Natural Discovery palette accents (Warm Ivory #F2F0E6; Deep Forest Green #183F35; Natural Green #4F7860; Earthy Orange #DC813F; Charcoal #292B27; Warm Sand #B69A71; Deep Brown #292622), no text, logo or watermark.
+
+## IMG-06
+16:9 premium cinematic geological documentary image. Dome extrusion with blocky crust and slow inflation. Scene beat 6: New magma can push from below. The dome grows as new magma arrives. Physically plausible plume/magma/ash behaviour, accurate relative scale, material texture and atmospheric light. Any microscopic or charge model is conceptual visualization, not an actual camera photograph. Natural Discovery palette accents (Warm Ivory #F2F0E6; Deep Forest Green #183F35; Natural Green #4F7860; Earthy Orange #DC813F; Charcoal #292B27; Warm Sand #B69A71; Deep Brown #292622), no text, logo or watermark.
+
+## IMG-07
+16:9 premium cinematic geological documentary image. Dome extrusion with blocky crust and slow inflation. Scene beat 7: Dome growth rates vary. The dome grows as new magma arrives. Physically plausible plume/magma/ash behaviour, accurate relative scale, material texture and atmospheric light. Any microscopic or charge model is conceptual visualization, not an actual camera photograph. Natural Discovery palette accents (Warm Ivory #F2F0E6; Deep Forest Green #183F35; Natural Green #4F7860; Earthy Orange #DC813F; Charcoal #292B27; Warm Sand #B69A71; Deep Brown #292622), no text, logo or watermark.
+
+## IMG-08
+16:9 premium cinematic geological documentary image. Dome extrusion with blocky crust and slow inflation. Scene beat 8: A dome can be unstable. The dome grows as new magma arrives. Physically plausible plume/magma/ash behaviour, accurate relative scale, material texture and atmospheric light. Any microscopic or charge model is conceptual visualization, not an actual camera photograph. Natural Discovery palette accents (Warm Ivory #F2F0E6; Deep Forest Green #183F35; Natural Green #4F7860; Earthy Orange #DC813F; Charcoal #292B27; Warm Sand #B69A71; Deep Brown #292622), no text, logo or watermark.
+
+## IMG-09
+16:9 premium cinematic geological documentary image. Dome extrusion with blocky crust and slow inflation. Scene beat 9: Its slow movement can still create major hazards. The dome grows as new magma arrives. Physically plausible plume/magma/ash behaviour, accurate relative scale, material texture and atmospheric light. Any microscopic or charge model is conceptual visualization, not an actual camera photograph. Natural Discovery palette accents (Warm Ivory #F2F0E6; Deep Forest Green #183F35; Natural Green #4F7860; Earthy Orange #DC813F; Charcoal #292B27; Warm Sand #B69A71; Deep Brown #292622), no text, logo or watermark.
+
+## IMG-10
+16:9 premium cinematic geological documentary image. Dome extrusion with blocky crust and slow inflation. Scene beat 10: Viscosity shapes the volcano itself. The dome grows as new magma arrives. Physically plausible plume/magma/ash behaviour, accurate relative scale, material texture and atmospheric light. Any microscopic or charge model is conceptual visualization, not an actual camera photograph. Natural Discovery palette accents (Warm Ivory #F2F0E6; Deep Forest Green #183F35; Natural Green #4F7860; Earthy Orange #DC813F; Charcoal #292B27; Warm Sand #B69A71; Deep Brown #292622), no text, logo or watermark.

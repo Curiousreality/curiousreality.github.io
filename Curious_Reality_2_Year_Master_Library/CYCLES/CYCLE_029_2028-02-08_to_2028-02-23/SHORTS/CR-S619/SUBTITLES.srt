@@ -1,0 +1,39 @@
+1
+00:00:00,000 --> 00:00:06,000
+A step on some beaches can produce a short squeak or chirp.
+
+2
+00:00:06,000 --> 00:00:12,000
+That sound is related to grain friction and deformation beneath the foot.
+
+3
+00:00:12,000 --> 00:00:18,000
+Studies of squeaky grains describe shear bands and stick-slip motion under pressure.
+
+4
+00:00:18,000 --> 00:00:24,000
+A thin layer of grains can resist motion, then slip and transfer energy into vibrations.
+
+5
+00:00:24,000 --> 00:00:30,000
+Patitsas 2022 discusses squeaky grains and booming dune sands as related but distinct cases.
+
+6
+00:00:30,000 --> 00:00:36,000
+Do not treat a footstep squeak as the same phenomenon as a sustained dune boom.
+
+7
+00:00:36,000 --> 00:00:42,000
+A careful comparison keeps the setup and its limits visible: Do not treat a footstep squeak as the same phenomenon as a sustained dune boom.
+
+8
+00:00:42,000 --> 00:00:48,000
+The way sand is loaded can change the sound it produces.
+
+9
+00:00:48,000 --> 00:00:54,000
+A wide field recording location
+
+10
+00:00:54,000 --> 00:01:00,000
+The dune surface after the flow stops

@@ -1,0 +1,39 @@
+1
+00:00:00,000 --> 00:00:06,000
+Some MRI examinations use a contrast agent.
+
+2
+00:00:06,000 --> 00:00:12,000
+Many use a gadolinium-based compound.
+
+3
+00:00:12,000 --> 00:00:18,000
+It changes the local magnetic relaxation behaviour of nearby water protons.
+
+4
+00:00:18,000 --> 00:00:24,000
+That can make some vessels or tissues appear differently.
+
+5
+00:00:24,000 --> 00:00:30,000
+Contrast is not required for every MRI.
+
+6
+00:00:30,000 --> 00:00:36,000
+The choice depends on the clinical question.
+
+7
+00:00:36,000 --> 00:00:42,000
+The agent is administered under medical protocols.
+
+8
+00:00:42,000 --> 00:00:48,000
+It is not a dye that simply paints the organ.
+
+9
+00:00:48,000 --> 00:00:54,000
+The image changes because the magnetic signal properties change.
+
+10
+00:00:54,000 --> 00:01:00,000
+MRI contrast works through physics, not visible colouring.

@@ -1,0 +1,39 @@
+1
+00:00:00,000 --> 00:00:06,000
+A paper about singing dunes uses a phrase that sounds like two different worlds meeting.
+
+2
+00:00:06,000 --> 00:00:12,000
+Wave-particle mode locking describes a proposed feedback between elastic waves and moving grains.
+
+3
+00:00:12,000 --> 00:00:18,000
+The vibration changes grain motion while the grain flow sustains the vibration.
+
+4
+00:00:18,000 --> 00:00:24,000
+The two processes can reinforce a partially synchronized state.
+
+5
+00:00:24,000 --> 00:00:30,000
+Andreotti 2004 develops this mechanism for the dune song.
+
+6
+00:00:30,000 --> 00:00:36,000
+It is a model for a specific phenomenon, not a general label for every granular sound.
+
+7
+00:00:36,000 --> 00:00:42,000
+A careful comparison keeps the setup and its limits visible: It is a model for a specific phenomenon, not a general label for every granular sound.
+
+8
+00:00:42,000 --> 00:00:48,000
+The key is feedback between a material and the waves it produces.
+
+9
+00:00:48,000 --> 00:00:54,000
+A wide field recording location
+
+10
+00:00:54,000 --> 00:01:00,000
+The dune surface after the flow stops

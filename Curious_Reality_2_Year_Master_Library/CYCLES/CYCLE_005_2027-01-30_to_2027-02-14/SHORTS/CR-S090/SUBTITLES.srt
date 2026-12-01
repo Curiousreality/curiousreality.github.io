@@ -1,0 +1,39 @@
+1
+00:00:00,000 --> 00:00:06,000
+Pour sand onto a table and it does not spread into a perfectly flat liquid.
+
+2
+00:00:06,000 --> 00:00:12,000
+It builds a mound with a stable slope.
+
+3
+00:00:12,000 --> 00:00:18,000
+Add more grains, and the slope can become steeper for a while.
+
+4
+00:00:18,000 --> 00:00:24,000
+Eventually, a small avalanche carries grains down the surface.
+
+5
+00:00:24,000 --> 00:00:30,000
+The pile settles at a lower angle called the angle of repose.
+
+6
+00:00:30,000 --> 00:00:36,000
+That angle depends on grain shape, roughness, friction, and moisture.
+
+7
+00:00:36,000 --> 00:00:42,000
+Rounded beads behave differently from angular sand grains.
+
+8
+00:00:42,000 --> 00:00:48,000
+The pile is stable because contacts between grains support one another.
+
+9
+00:00:48,000 --> 00:00:54,000
+When gravity overcomes that contact network, a local flow begins.
+
+10
+00:00:54,000 --> 00:01:00,000
+A sandpile has a limit, but the limit is built from millions of contacts.

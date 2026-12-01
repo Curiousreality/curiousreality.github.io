@@ -1,0 +1,39 @@
+1
+00:00:00,000 --> 00:00:06,000
+Change the frequency and a simple sand pattern can split into a more intricate one.
+
+2
+00:00:06,000 --> 00:00:12,000
+Higher resonant modes can contain more nodal lines and smaller regions of motion.
+
+3
+00:00:12,000 --> 00:00:18,000
+The available modes depend on plate geometry and boundary constraints.
+
+4
+00:00:18,000 --> 00:00:24,000
+A frequency sweep can reveal a sequence of distinct resonant patterns.
+
+5
+00:00:24,000 --> 00:00:30,000
+University demonstrations show multiple modes at different driving frequencies.
+
+6
+00:00:30,000 --> 00:00:36,000
+Complexity does not increase in one universal step-by-step rule for every plate.
+
+7
+00:00:36,000 --> 00:00:42,000
+A careful comparison keeps the setup and its limits visible: Complexity does not increase in one universal step-by-step rule for every plate.
+
+8
+00:00:42,000 --> 00:00:48,000
+A new resonant mode reorganizes the entire surface.
+
+9
+00:00:48,000 --> 00:00:54,000
+A real experimental setup with clear labels
+
+10
+00:00:54,000 --> 00:01:00,000
+The plate returning to rest

@@ -1,0 +1,39 @@
+1
+00:00:00,000 --> 00:00:06,000
+Does the Wood Frog’s Heart Really Stop — the surprising part is easier to miss than it looks.
+
+2
+00:00:06,000 --> 00:00:12,000
+The key mechanism is freezing-linked cardiac slowing and cessation.
+
+3
+00:00:12,000 --> 00:00:18,000
+ECG measurements showed the heart rate initially rose as freezing began.
+
+4
+00:00:18,000 --> 00:00:24,000
+The heart rate then slowed as ice formation progressed.
+
+5
+00:00:24,000 --> 00:00:30,000
+A recorded frog stopped beating near completion of ice formation.
+
+6
+00:00:30,000 --> 00:00:36,000
+It is more specific than the idea that the heart stops instantly at the first touch of frost.
+
+7
+00:00:36,000 --> 00:00:42,000
+The heartbeat resumed during thawing in the reported observation.
+
+8
+00:00:42,000 --> 00:00:48,000
+When the relevant condition changes, the result can change too.
+
+9
+00:00:48,000 --> 00:00:54,000
+That is why researchers separate the mechanism from the conditions under which it was measured.
+
+10
+00:00:54,000 --> 00:01:00,000
+Once you see freezing-linked cardiac slowing and cessation, the original question makes much more sense.

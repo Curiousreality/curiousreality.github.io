@@ -1,0 +1,39 @@
+1
+00:00:00,000 --> 00:00:06,000
+A glacier can transport boulders that would take enormous effort for a person to move.
+
+2
+00:00:06,000 --> 00:00:12,000
+How does rock become part of moving ice?
+
+3
+00:00:12,000 --> 00:00:18,000
+Rock debris can fall onto a glacier or become incorporated near its base and margins.
+
+4
+00:00:18,000 --> 00:00:24,000
+Rockfall and avalanches add debris to the surface.
+
+5
+00:00:24,000 --> 00:00:30,000
+Moving ice can pluck fractured bedrock and entrain sediment at the bed.
+
+6
+00:00:30,000 --> 00:00:36,000
+Debris may travel within, on top of or beneath the glacier.
+
+7
+00:00:36,000 --> 00:00:42,000
+When the ice melts, the material can be deposited as glacial sediment.
+
+8
+00:00:42,000 --> 00:00:48,000
+The path and amount of debris depend on the glacier and its surrounding geology.
+
+9
+00:00:48,000 --> 00:00:54,000
+A glacier is not only a mass of ice; it can be a moving transport system for rock.
+
+10
+00:00:54,000 --> 00:01:00,000
+Glacier cross-section showing rockfall, basal entrainment, transport within ice and sediment deposition. The key is the mechanism, not a dramatic shortcut.

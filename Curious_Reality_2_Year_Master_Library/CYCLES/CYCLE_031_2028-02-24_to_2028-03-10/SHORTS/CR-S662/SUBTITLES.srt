@@ -1,0 +1,39 @@
+1
+00:00:00,000 --> 00:00:06,000
+Your body contains enormous numbers of hydrogen nuclei.
+
+2
+00:00:06,000 --> 00:00:12,000
+Each hydrogen nucleus has a magnetic property called spin.
+
+3
+00:00:12,000 --> 00:00:18,000
+In the scanner, a strong field changes their alignment statistics.
+
+4
+00:00:18,000 --> 00:00:24,000
+A tiny excess points along the main field.
+
+5
+00:00:24,000 --> 00:00:30,000
+That small imbalance creates a net magnetization.
+
+6
+00:00:30,000 --> 00:00:36,000
+The protons are not frozen into perfect parallel rows.
+
+7
+00:00:36,000 --> 00:00:42,000
+They continue precessing around the magnetic-field direction.
+
+8
+00:00:42,000 --> 00:00:48,000
+The collective response is what an RF pulse can tip.
+
+9
+00:00:48,000 --> 00:00:54,000
+The scanner measures the signal from that changing magnetization.
+
+10
+00:00:54,000 --> 00:01:00,000
+A medical image begins with this subtle magnetic imbalance.

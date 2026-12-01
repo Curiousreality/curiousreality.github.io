@@ -1,0 +1,39 @@
+1
+00:00:00,000 --> 00:00:06,000
+Some volcanic craters look like wide bowls rather than tall cones.
+
+2
+00:00:06,000 --> 00:00:12,000
+A maar is a broad crater formed by explosive activity.
+
+3
+00:00:12,000 --> 00:00:18,000
+In many cases, magma meets groundwater.
+
+4
+00:00:18,000 --> 00:00:24,000
+The rapid heating can generate steam and fragmented rock.
+
+5
+00:00:24,000 --> 00:00:30,000
+Repeated explosions excavate a crater and build a low rim.
+
+6
+00:00:30,000 --> 00:00:36,000
+The crater may later fill with water.
+
+7
+00:00:36,000 --> 00:00:42,000
+Lake Nyos occupies a maar structure.
+
+8
+00:00:42,000 --> 00:00:48,000
+The crater shape records a volcanic process, not the later gas-release mechanism.
+
+9
+00:00:48,000 --> 00:00:54,000
+Geology and lake chemistry are related but separate questions.
+
+10
+00:00:54,000 --> 00:01:00,000
+A landscape feature can hold a very different story below its surface.

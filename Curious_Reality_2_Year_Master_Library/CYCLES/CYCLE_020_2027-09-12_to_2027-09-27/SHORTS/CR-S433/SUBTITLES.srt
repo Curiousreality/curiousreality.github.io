@@ -1,0 +1,39 @@
+1
+00:00:00,000 --> 00:00:06,000
+Traceroute can reveal some routers that respond along a path.
+
+2
+00:00:06,000 --> 00:00:12,000
+It sends probes with a small hop limit first.
+
+3
+00:00:12,000 --> 00:00:18,000
+The first router reduces that limit to zero.
+
+4
+00:00:18,000 --> 00:00:24,000
+The probe expires and may trigger a time-exceeded message.
+
+5
+00:00:24,000 --> 00:00:30,000
+The next probe starts with a larger limit.
+
+6
+00:00:30,000 --> 00:00:36,000
+Each response reveals a hop that answered.
+
+7
+00:00:36,000 --> 00:00:42,000
+Some routers do not answer or are hidden by tunnels.
+
+8
+00:00:42,000 --> 00:00:48,000
+Load balancing can show different paths.
+
+9
+00:00:48,000 --> 00:00:54,000
+A missing line does not prove a broken cable.
+
+10
+00:00:54,000 --> 00:01:00,000
+Traceroute is a probing tool, not a complete network map.

@@ -1,0 +1,39 @@
+1
+00:00:00,000 --> 00:00:06,000
+A refrigerator does not create cold inside a box; it moves heat out of it.
+
+2
+00:00:06,000 --> 00:00:12,000
+Here is the question: How Does a Refrigerator Remove Heat From Its Interior?
+
+3
+00:00:12,000 --> 00:00:18,000
+Low-pressure refrigerant evaporates in the evaporator and absorbs heat from cabinet air and food. A compressor raises the vapour pressure and temperature. The condenser then rejects heat to the kitchen, and a metering device drops the pressure again.
+
+4
+00:00:18,000 --> 00:00:24,000
+The next step in the mechanism is what makes the effect possible: The same sealed fluid repeats the loop, carrying energy from the cold compartment to the warmer room.
+
+5
+00:00:24,000 --> 00:00:30,000
+In a close-up, the key evidence is the physical path itself, not an invented visual effect.
+
+6
+00:00:30,000 --> 00:00:36,000
+The important limit is that the outcome changes with real-world conditions and design.
+
+7
+00:00:36,000 --> 00:00:42,000
+Do not confuse the visible result with the underlying cause: Different models use different airflow and heat-exchanger layouts, but the vapor-compression principle is common. The fridge is a heat pump built around a box.
+
+8
+00:00:42,000 --> 00:00:48,000
+A labelled diagram can make the hidden process visible, but it must remain an explanatory model.
+
+9
+00:00:48,000 --> 00:00:54,000
+The broader lesson is that low-pressure refrigerant evaporates in the evaporator and absorbs heat from cabinet air and food.
+
+10
+00:00:54,000 --> 00:01:00,000
+Remember the distinction: Different models use different airflow and heat-exchanger layouts, but the vapor-compression principle is common. The fridge is a heat pump built around a box.

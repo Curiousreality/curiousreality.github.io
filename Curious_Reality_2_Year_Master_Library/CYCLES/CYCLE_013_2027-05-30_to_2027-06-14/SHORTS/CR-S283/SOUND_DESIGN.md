@@ -1,0 +1,1 @@
+Narration-led. Restrained laboratory/industrial ambience, measured mechanical or instrument sounds where supported. No continuous music required, no exaggerated sci-fi tones, alarms or fake data sonification.

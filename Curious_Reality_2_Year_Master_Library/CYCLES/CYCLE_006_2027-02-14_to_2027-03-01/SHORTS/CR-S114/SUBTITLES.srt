@@ -1,0 +1,39 @@
+1
+00:00:00,000 --> 00:00:06,000
+A gecko can climb glass without glue, suction cups, or sticky liquid.
+
+2
+00:00:06,000 --> 00:00:12,000
+Look closely at its toes: they carry millions of microscopic hairs.
+
+3
+00:00:12,000 --> 00:00:18,000
+Each hair branches into even smaller tips.
+
+4
+00:00:18,000 --> 00:00:24,000
+The tips approach the surface so closely that weak intermolecular attractions add up.
+
+5
+00:00:24,000 --> 00:00:30,000
+This dry adhesion is linked to van der Waals forces.
+
+6
+00:00:30,000 --> 00:00:36,000
+One tiny contact is weak, but huge numbers act together.
+
+7
+00:00:36,000 --> 00:00:42,000
+The toe hairs also angle and peel away as the animal steps.
+
+8
+00:00:42,000 --> 00:00:48,000
+That lets a gecko attach and detach rapidly.
+
+9
+00:00:48,000 --> 00:00:54,000
+The effect is not a vacuum suction trick.
+
+10
+00:00:54,000 --> 00:01:00,000
+It is a carefully structured contact system, scaled from the microscopic up.

@@ -1,0 +1,39 @@
+1
+00:00:00,000 --> 00:00:06,000
+BGP is a protocol for exchanging network reachability between Autonomous Systems.
+
+2
+00:00:06,000 --> 00:00:12,000
+One network advertises which IP prefixes it can reach.
+
+3
+00:00:12,000 --> 00:00:18,000
+The advertisement carries attributes about the route.
+
+4
+00:00:18,000 --> 00:00:24,000
+AS_PATH shows the AS sequence associated with the route.
+
+5
+00:00:24,000 --> 00:00:30,000
+NEXT_HOP identifies a next-hop router address.
+
+6
+00:00:30,000 --> 00:00:36,000
+Other attributes support policy and selection.
+
+7
+00:00:36,000 --> 00:00:42,000
+BGP does not carry every packet itself.
+
+8
+00:00:42,000 --> 00:00:48,000
+It helps build the routes used by forwarding equipment.
+
+9
+00:00:48,000 --> 00:00:54,000
+The data plane forwards; BGP exchanges control information.
+
+10
+00:00:54,000 --> 00:01:00,000
+BGP is the internet’s inter-network reachability protocol.

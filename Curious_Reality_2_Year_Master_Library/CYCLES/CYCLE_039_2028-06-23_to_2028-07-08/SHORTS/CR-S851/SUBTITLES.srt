@@ -1,0 +1,39 @@
+1
+00:00:00,000 --> 00:00:06,000
+Why Are Electronic Shelf Labels So Efficient?
+
+2
+00:00:06,000 --> 00:00:12,000
+The hidden clue is a price can stay visible for long periods.
+
+3
+00:00:12,000 --> 00:00:18,000
+Bistability removes the need to refresh an unchanged label continuously.
+
+4
+00:00:18,000 --> 00:00:24,000
+The evidence is specific: E Ink says the image requires power when updated but not while maintained.
+
+5
+00:00:24,000 --> 00:00:30,000
+This matters because the low-hold-power benefit applies to the display image, not the communications system.
+
+6
+00:00:30,000 --> 00:00:36,000
+A common misconception is the label never needs electricity.
+
+7
+00:00:36,000 --> 00:00:42,000
+The important limit is wireless updates and store infrastructure still consume energy elsewhere; another error is the shelf label is a passive printed sticker.
+
+8
+00:00:42,000 --> 00:00:48,000
+Engineers or researchers test this by tracking energy during a label update and during a long unchanged period; they also check measuring update activity and standby power in a label system.
+
+9
+00:00:48,000 --> 00:00:54,000
+The result is not magic or a perfect system; it is a physical process with measurable trade-offs and operating conditions.
+
+10
+00:00:54,000 --> 00:01:00,000
+The takeaway: infrequent changes make bistable e-paper especially useful.

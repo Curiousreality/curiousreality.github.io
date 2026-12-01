@@ -1,0 +1,39 @@
+1
+00:00:00,000 --> 00:00:06,000
+A stream of sand can begin suddenly and then settle into stillness.
+
+2
+00:00:06,000 --> 00:00:12,000
+The flow slows as the slope changes and the available driving force is reduced.
+
+3
+00:00:12,000 --> 00:00:18,000
+Grain contacts rebuild and the moving layer comes to rest.
+
+4
+00:00:18,000 --> 00:00:24,000
+As grains settle, the conditions that sustain the sound can disappear.
+
+5
+00:00:24,000 --> 00:00:30,000
+Granular avalanche observations show flow and deposition as linked stages.
+
+6
+00:00:30,000 --> 00:00:36,000
+The stopping process differs by slope and material condition.
+
+7
+00:00:36,000 --> 00:00:42,000
+A careful comparison keeps the setup and its limits visible: The stopping process differs by slope and material condition.
+
+8
+00:00:42,000 --> 00:00:48,000
+The end of the sound is part of the same physical event as its beginning.
+
+9
+00:00:48,000 --> 00:00:54,000
+A wide field recording location
+
+10
+00:00:54,000 --> 00:01:00,000
+The dune surface after the flow stops

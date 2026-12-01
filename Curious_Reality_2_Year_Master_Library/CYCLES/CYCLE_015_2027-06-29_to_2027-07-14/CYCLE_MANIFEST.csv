@@ -1,0 +1,24 @@
+﻿package_id,type,title,relationship,status,long_form_anchor
+CR-L015,LONG_FORM,How Do Deep-Sea Animals Survive Enormous Pressure?,ANCHOR,PACKAGED,CR-L015
+CR-S309,SHORT,Why Does Pressure Rise So Quickly Underwater?,STANDALONE,PACKAGED,
+CR-S310,SHORT,Can a Fish Be Crushed by Deep-Sea Pressure?,LONG_RELATED,PACKAGED,CR-L015
+CR-S311,SHORT,What Does High Pressure Do to a Protein?,STANDALONE,PACKAGED,
+CR-S312,SHORT,Why Do Deep-Sea Animals Need Flexible Cell Membranes?,STANDALONE,PACKAGED,
+CR-S313,SHORT,"What Is TMAO, and Why Does It Matter in the Deep Ocean?",LONG_RELATED,PACKAGED,CR-L015
+CR-S314,SHORT,How Deep Have Scientists Found Hadal Snailfish?,STANDALONE,PACKAGED,
+CR-S315,SHORT,Why Is the Deep Ocean So Cold and Dark?,STANDALONE,PACKAGED,
+CR-S316,SHORT,How Can a Comb Jelly Keep Its Membranes Working Under Pressure?,LONG_RELATED,PACKAGED,CR-L015
+CR-S317,SHORT,Do Deep-Sea Animals Have Special DNA Repair Systems?,STANDALONE,PACKAGED,
+CR-S318,SHORT,Why Are Some Deep-Sea Fish So Soft-Bodied?,STANDALONE,PACKAGED,
+CR-S319,SHORT,Can Microbes Grow at Crushing Ocean Pressures?,LONG_RELATED,PACKAGED,CR-L015
+CR-S320,SHORT,What Is a Piezolyte?,STANDALONE,PACKAGED,
+CR-S321,SHORT,Does Pressure Affect Every Deep-Sea Species the Same Way?,STANDALONE,PACKAGED,
+CR-S322,SHORT,How Do Scientists Study Animals Without Removing Deep-Sea Pressure?,LONG_RELATED,PACKAGED,CR-L015
+CR-S323,SHORT,Why Can TMAO Become a Problem at Extreme Depth?,STANDALONE,PACKAGED,
+CR-S324,SHORT,Do Deep-Sea Animals Need More DHA in Their Membranes?,STANDALONE,PACKAGED,
+CR-S325,SHORT,What Happens to an Enzyme in a Pressure Chamber?,LONG_RELATED,PACKAGED,CR-L015
+CR-S326,SHORT,Why Is the Hadal Zone Different from the Abyssal Plain?,STANDALONE,PACKAGED,
+CR-S327,SHORT,Can a Deep-Sea Animal Move to Shallow Water?,STANDALONE,PACKAGED,
+CR-S328,SHORT,What Makes a Hadal Snailfish Different from a Shallow Fish?,LONG_RELATED,PACKAGED,CR-L015
+CR-S329,SHORT,Why Does Pressure Matter to Life Even When Water Cannot Be Compressed Much?,STANDALONE,PACKAGED,
+CR-S330,SHORT,Can Deep-Sea Life Survive Without a Pressure Shield?,STANDALONE,PACKAGED,

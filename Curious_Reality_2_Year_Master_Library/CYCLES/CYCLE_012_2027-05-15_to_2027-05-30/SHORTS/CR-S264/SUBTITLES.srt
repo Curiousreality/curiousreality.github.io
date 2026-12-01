@@ -1,0 +1,39 @@
+1
+00:00:00,000 --> 00:00:06,000
+Hummingbird hovering is energetically expensive.
+
+2
+00:00:06,000 --> 00:00:12,000
+But the bird is not wasting every bit of energy.
+
+3
+00:00:12,000 --> 00:00:18,000
+Its wingbeat is tuned around the inertia of the wing.
+
+4
+00:00:18,000 --> 00:00:24,000
+Muscles activate before the wing reverses direction.
+
+5
+00:00:24,000 --> 00:00:30,000
+Elastic recoil can return some stored energy.
+
+6
+00:00:30,000 --> 00:00:36,000
+The bird also uses force on both strokes.
+
+7
+00:00:36,000 --> 00:00:42,000
+These features help reduce some aerodynamic and mechanical losses.
+
+8
+00:00:42,000 --> 00:00:48,000
+They do not make hovering cheap.
+
+9
+00:00:48,000 --> 00:00:54,000
+They make a demanding flight mode workable.
+
+10
+00:00:54,000 --> 00:01:00,000
+Efficiency is not the same as low energy use.

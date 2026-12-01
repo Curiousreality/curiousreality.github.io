@@ -1,0 +1,39 @@
+1
+00:00:00,000 --> 00:00:06,000
+The probe sends a short sound pulse into the body.
+
+2
+00:00:06,000 --> 00:00:12,000
+A tissue boundary reflects part of the wave.
+
+3
+00:00:12,000 --> 00:00:18,000
+The echo returns to the probe.
+
+4
+00:00:18,000 --> 00:00:24,000
+The scanner measures the round-trip time.
+
+5
+00:00:24,000 --> 00:00:30,000
+It estimates depth using an assumed sound speed.
+
+6
+00:00:30,000 --> 00:00:36,000
+The calculation divides the travel distance by two.
+
+7
+00:00:36,000 --> 00:00:42,000
+The speed varies somewhat among tissues.
+
+8
+00:00:42,000 --> 00:00:48,000
+So the displayed depth is an approximation.
+
+9
+00:00:48,000 --> 00:00:54,000
+Many echoes create a depth profile.
+
+10
+00:00:54,000 --> 00:01:00,000
+Ultrasound turns waiting time into a position estimate.

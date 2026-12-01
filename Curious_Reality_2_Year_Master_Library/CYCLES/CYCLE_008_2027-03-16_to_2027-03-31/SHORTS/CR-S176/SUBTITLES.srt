@@ -1,0 +1,39 @@
+1
+00:00:00,000 --> 00:00:06,000
+A sprite can be gone before you finish blinking.
+
+2
+00:00:06,000 --> 00:00:12,000
+Scientists therefore use instruments that record much faster than ordinary cameras.
+
+3
+00:00:12,000 --> 00:00:18,000
+High-speed cameras capture the shape and motion.
+
+4
+00:00:18,000 --> 00:00:24,000
+Photometers measure how brightness changes over time.
+
+5
+00:00:24,000 --> 00:00:30,000
+Radio instruments detect electrical signals.
+
+6
+00:00:30,000 --> 00:00:36,000
+Satellites and the International Space Station provide views from above.
+
+7
+00:00:36,000 --> 00:00:42,000
+Each instrument sees a different part of the event.
+
+8
+00:00:42,000 --> 00:00:48,000
+Combining measurements helps scientists distinguish sprites, jets, elves and halos.
+
+9
+00:00:48,000 --> 00:00:54,000
+A single photograph cannot reveal every detail.
+
+10
+00:00:54,000 --> 00:01:00,000
+To study a millisecond flash, researchers need many kinds of evidence.

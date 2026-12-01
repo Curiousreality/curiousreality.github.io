@@ -1,0 +1,39 @@
+1
+00:00:00,000 --> 00:00:06,000
+A grayscale scan shows anatomy from returning echoes.
+
+2
+00:00:06,000 --> 00:00:12,000
+Colour Doppler adds information from moving blood cells.
+
+3
+00:00:12,000 --> 00:00:18,000
+The system estimates Doppler shifts across many sample locations.
+
+4
+00:00:18,000 --> 00:00:24,000
+It overlays a colour map on the image.
+
+5
+00:00:24,000 --> 00:00:30,000
+The map often encodes direction relative to the probe.
+
+6
+00:00:30,000 --> 00:00:36,000
+It does not mean red blood is painted red and blue blood blue.
+
+7
+00:00:36,000 --> 00:00:42,000
+Colour depends on the display convention and scale.
+
+8
+00:00:42,000 --> 00:00:48,000
+Flow angle and velocity affect the signal.
+
+9
+00:00:48,000 --> 00:00:54,000
+The overlay adds motion data to anatomy.
+
+10
+00:00:54,000 --> 00:01:00,000
+It is colour-coded measurement, not colour photography.

@@ -1,0 +1,39 @@
+1
+00:00:00,000 --> 00:00:06,000
+A drop can land on a lotus leaf and roll away almost like a bead.
+
+2
+00:00:06,000 --> 00:00:12,000
+The surface is not smooth under a microscope.
+
+3
+00:00:12,000 --> 00:00:18,000
+Tiny bumps, plus waxy chemistry, make contact with the water difficult.
+
+4
+00:00:18,000 --> 00:00:24,000
+The droplet sits on a small fraction of the leaf’s surface.
+
+5
+00:00:24,000 --> 00:00:30,000
+It forms a rounded shape rather than spreading into a film.
+
+6
+00:00:30,000 --> 00:00:36,000
+When it rolls, it can pick up loose dust particles.
+
+7
+00:00:36,000 --> 00:00:42,000
+This is the basis of the lotus effect, a model for self-cleaning materials.
+
+8
+00:00:42,000 --> 00:00:48,000
+But the exact wetting behaviour depends on species and surface condition.
+
+9
+00:00:48,000 --> 00:00:54,000
+Damage, contamination, and pressure can change how the leaf repels water.
+
+10
+00:00:54,000 --> 00:01:00,000
+A leaf’s cleanliness is not magic; it is surface engineering built by biology.

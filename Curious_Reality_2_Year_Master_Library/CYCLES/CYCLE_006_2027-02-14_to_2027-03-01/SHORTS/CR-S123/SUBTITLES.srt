@@ -1,0 +1,39 @@
+1
+00:00:00,000 --> 00:00:06,000
+Most liquids contract as they cool, but water behaves unusually near freezing.
+
+2
+00:00:06,000 --> 00:00:12,000
+As it cools toward four degrees Celsius, water becomes denser.
+
+3
+00:00:12,000 --> 00:00:18,000
+Below that, the density begins to decrease.
+
+4
+00:00:18,000 --> 00:00:24,000
+When water freezes, hydrogen bonds hold molecules in an open crystal structure.
+
+5
+00:00:24,000 --> 00:00:30,000
+That structure takes up more space than the liquid did.
+
+6
+00:00:30,000 --> 00:00:36,000
+So ice is less dense and floats.
+
+7
+00:00:36,000 --> 00:00:42,000
+Freezing water expands by about nine percent, which can crack containers.
+
+8
+00:00:42,000 --> 00:00:48,000
+This behaviour also helps lakes freeze from the top down.
+
+9
+00:00:48,000 --> 00:00:54,000
+Liquid water can remain underneath, insulating aquatic life.
+
+10
+00:00:54,000 --> 00:01:00,000
+The familiar ice cube reveals a rare molecular arrangement.

@@ -1,0 +1,39 @@
+1
+00:00:00,000 --> 00:00:06,000
+The grayscale is a display choice.
+
+2
+00:00:06,000 --> 00:00:12,000
+It maps echo strength to shades of gray.
+
+3
+00:00:12,000 --> 00:00:18,000
+Strong echoes can appear bright.
+
+4
+00:00:18,000 --> 00:00:24,000
+Weak echoes can appear dark.
+
+5
+00:00:24,000 --> 00:00:30,000
+The scanner adjusts gain and compression to fit a display range.
+
+6
+00:00:30,000 --> 00:00:36,000
+The image is not a natural colour view of organs.
+
+7
+00:00:36,000 --> 00:00:42,000
+Different settings can change contrast.
+
+8
+00:00:42,000 --> 00:00:48,000
+A bright spot does not automatically mean a hard object.
+
+9
+00:00:48,000 --> 00:00:54,000
+The grayscale represents processed signal amplitude.
+
+10
+00:00:54,000 --> 00:01:00,000
+The screen is showing an engineered map of echoes.

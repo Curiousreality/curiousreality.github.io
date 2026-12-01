@@ -1,0 +1,39 @@
+1
+00:00:00,000 --> 00:00:06,000
+Earth’s magnetic field has weakened in modern measurements, but that is not a countdown.
+
+2
+00:00:06,000 --> 00:00:12,000
+Does weakening prove a reversal is about to happen?
+
+3
+00:00:12,000 --> 00:00:18,000
+The USGS reports a decline of roughly ten percent in average surface intensity since the 1830s.
+
+4
+00:00:18,000 --> 00:00:24,000
+Paleomagnetic records show the field can change strength without reversing.
+
+5
+00:00:24,000 --> 00:00:30,000
+The modern decline is not by itself a reliable forecast.
+
+6
+00:00:30,000 --> 00:00:36,000
+The field may strengthen or continue changing.
+
+7
+00:00:36,000 --> 00:00:42,000
+Scientists cannot predict an imminent reversal from the present trend alone.
+
+8
+00:00:42,000 --> 00:00:48,000
+Do not treat a short modern measurement record as a timer for a geological event.
+
+9
+00:00:48,000 --> 00:00:54,000
+A weakening field is a real observation, not proof that a reversal is imminent.
+
+10
+00:00:54,000 --> 00:01:00,000
+Magnetometer time-series with gradual decline and a clear separation between measurement and prediction. The key is the mechanism, not a dramatic shortcut.

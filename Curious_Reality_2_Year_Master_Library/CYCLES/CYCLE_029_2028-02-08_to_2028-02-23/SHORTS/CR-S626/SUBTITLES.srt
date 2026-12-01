@@ -1,0 +1,39 @@
+1
+00:00:00,000 --> 00:00:06,000
+A dune can slowly travel across a landscape even though the grains are tiny.
+
+2
+00:00:06,000 --> 00:00:12,000
+Wind lifts or rolls grains, which are deposited on the downwind side of the dune.
+
+3
+00:00:12,000 --> 00:00:18,000
+Saltation and surface creep transport sand and gradually shift the dune form.
+
+4
+00:00:18,000 --> 00:00:24,000
+Grains rise, travel and land; impacts can launch other grains into motion.
+
+5
+00:00:24,000 --> 00:00:30,000
+Geomorphology describes dune migration as the movement of sediment by wind.
+
+6
+00:00:30,000 --> 00:00:36,000
+Migration speed varies widely with wind, sediment supply, moisture and vegetation.
+
+7
+00:00:36,000 --> 00:00:42,000
+A careful comparison keeps the setup and its limits visible: Migration speed varies widely with wind, sediment supply, moisture and vegetation.
+
+8
+00:00:42,000 --> 00:00:48,000
+A dune moves because its grains are continually rearranged.
+
+9
+00:00:48,000 --> 00:00:54,000
+A wide field recording location
+
+10
+00:00:54,000 --> 00:01:00,000
+The dune surface after the flow stops

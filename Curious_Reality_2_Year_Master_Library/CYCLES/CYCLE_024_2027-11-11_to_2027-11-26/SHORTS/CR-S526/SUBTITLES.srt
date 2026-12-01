@@ -1,0 +1,39 @@
+1
+00:00:00,000 --> 00:00:06,000
+A sharp clap can cut through headphones even when a steady engine drone fades away.
+
+2
+00:00:06,000 --> 00:00:12,000
+Here is the question: Why Can a Sudden Bang Escape Noise Cancellation?
+
+3
+00:00:12,000 --> 00:00:18,000
+A transient arrives quickly and contains energy across many frequencies. Microphones, processing and speaker output have finite latency, so the system may not generate the right opposing waveform before the bang reaches the ear.
+
+4
+00:00:18,000 --> 00:00:24,000
+The next step in the mechanism is what makes the effect possible: ANC is most effective for the noise patterns and frequency range its controller can track.
+
+5
+00:00:24,000 --> 00:00:30,000
+In a close-up, the key evidence is the physical path itself, not an invented visual effect.
+
+6
+00:00:30,000 --> 00:00:36,000
+The important limit is that the outcome changes with real-world conditions and design.
+
+7
+00:00:36,000 --> 00:00:42,000
+Do not confuse the visible result with the underlying cause: The faster the surprise, the harder it is to predict.
+
+8
+00:00:42,000 --> 00:00:48,000
+A labelled diagram can make the hidden process visible, but it must remain an explanatory model.
+
+9
+00:00:48,000 --> 00:00:54,000
+The broader lesson is that a transient arrives quickly and contains energy across many frequencies.
+
+10
+00:00:54,000 --> 00:01:00,000
+Remember the distinction: The faster the surprise, the harder it is to predict.

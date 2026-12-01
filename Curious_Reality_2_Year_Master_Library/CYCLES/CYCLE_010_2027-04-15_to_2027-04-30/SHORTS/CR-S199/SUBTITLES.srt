@@ -1,0 +1,39 @@
+1
+00:00:00,000 --> 00:00:06,000
+Deep lake water can hold carbon dioxide that you cannot see.
+
+2
+00:00:06,000 --> 00:00:12,000
+At depth, the pressure is much higher than at the surface.
+
+3
+00:00:12,000 --> 00:00:18,000
+That pressure helps keep more gas dissolved in the water.
+
+4
+00:00:18,000 --> 00:00:24,000
+When the water rises, the surrounding pressure falls.
+
+5
+00:00:24,000 --> 00:00:30,000
+The water may then contain more gas than it can keep dissolved.
+
+6
+00:00:30,000 --> 00:00:36,000
+Carbon dioxide begins to form bubbles.
+
+7
+00:00:36,000 --> 00:00:42,000
+The bubbles make the rising mixture more buoyant.
+
+8
+00:00:42,000 --> 00:00:48,000
+That can speed up the ascent and release still more gas.
+
+9
+00:00:48,000 --> 00:00:54,000
+This feedback is central to the limnic-eruption mechanism.
+
+10
+00:00:54,000 --> 00:01:00,000
+The danger begins below the surface, long before a visible cloud forms.

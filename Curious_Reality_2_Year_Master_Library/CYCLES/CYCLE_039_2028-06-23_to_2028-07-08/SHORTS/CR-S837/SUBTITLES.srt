@@ -1,0 +1,39 @@
+1
+00:00:00,000 --> 00:00:06,000
+What Makes E Ink Different From an LCD?
+
+2
+00:00:06,000 --> 00:00:12,000
+The hidden clue is a reflective page rather than an emitted backlight.
+
+3
+00:00:12,000 --> 00:00:18,000
+E Ink moves charged pigment particles to form a visible pattern.
+
+4
+00:00:18,000 --> 00:00:24,000
+The evidence is specific: E Ink’s technical description shows black and white particles moving inside capsules under an electric field.
+
+5
+00:00:24,000 --> 00:00:30,000
+This matters because reflective readability depends on the available ambient light and panel stack.
+
+6
+00:00:30,000 --> 00:00:36,000
+A common misconception is all electronic screens make images in the same way.
+
+7
+00:00:36,000 --> 00:00:42,000
+The important limit is the screen can use ambient light rather than creating the viewing light itself; another error is an E Ink panel is just a dim LCD.
+
+8
+00:00:42,000 --> 00:00:48,000
+Engineers or researchers test this by comparing the optical path and power use of an LCD backlight with an electrophoretic panel; they also check measuring reflected light and the electrical activity required to update each display.
+
+9
+00:00:48,000 --> 00:00:54,000
+The result is not magic or a perfect system; it is a physical process with measurable trade-offs and operating conditions.
+
+10
+00:00:54,000 --> 00:01:00,000
+The takeaway: the screen reflects a material arrangement instead of continuously emitting a picture.

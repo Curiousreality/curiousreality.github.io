@@ -1,0 +1,39 @@
+1
+00:00:00,000 --> 00:00:06,000
+A screen needs to estimate both horizontal and vertical position.
+
+2
+00:00:06,000 --> 00:00:12,000
+So projected-capacitive sensors arrange conductive lines in two directions.
+
+3
+00:00:12,000 --> 00:00:18,000
+One layer carries transmitter electrodes; another carries receiver electrodes.
+
+4
+00:00:18,000 --> 00:00:24,000
+The layers cross but remain electrically insulated.
+
+5
+00:00:24,000 --> 00:00:30,000
+Each crossing creates a measurable coupling point.
+
+6
+00:00:30,000 --> 00:00:36,000
+The controller scans the combinations, not every display pixel.
+
+7
+00:00:36,000 --> 00:00:42,000
+A touch changes several nearby crossing measurements.
+
+8
+00:00:42,000 --> 00:00:48,000
+The pattern reveals the X and Y region.
+
+9
+00:00:48,000 --> 00:00:54,000
+Signal processing estimates the centre between sensor nodes.
+
+10
+00:00:54,000 --> 00:01:00,000
+The invisible grid turns a fingertip into coordinates.

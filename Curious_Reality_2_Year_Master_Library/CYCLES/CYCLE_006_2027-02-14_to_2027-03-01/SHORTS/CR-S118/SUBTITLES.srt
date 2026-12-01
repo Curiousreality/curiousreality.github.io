@@ -1,0 +1,39 @@
+1
+00:00:00,000 --> 00:00:06,000
+Why does cooling glass not always turn it into a crystal?
+
+2
+00:00:06,000 --> 00:00:12,000
+Crystals need atoms or molecules to organize into repeating patterns.
+
+3
+00:00:12,000 --> 00:00:18,000
+That usually requires enough time and mobility to rearrange.
+
+4
+00:00:18,000 --> 00:00:24,000
+But cool a suitable liquid quickly, and it can bypass crystallization.
+
+5
+00:00:24,000 --> 00:00:30,000
+The liquid becomes supercooled, then its structural motion slows sharply.
+
+6
+00:00:30,000 --> 00:00:36,000
+The arrangement is trapped before a long-range crystal lattice can form.
+
+7
+00:00:36,000 --> 00:00:42,000
+This route produces a glass: disordered, rigid, and out of equilibrium.
+
+8
+00:00:42,000 --> 00:00:48,000
+Cooling rate and composition decide whether crystallization wins.
+
+9
+00:00:48,000 --> 00:00:54,000
+Different liquids need very different conditions to form a glass.
+
+10
+00:00:54,000 --> 00:01:00,000
+The key is not freezing disorder; it is preventing the order from forming.

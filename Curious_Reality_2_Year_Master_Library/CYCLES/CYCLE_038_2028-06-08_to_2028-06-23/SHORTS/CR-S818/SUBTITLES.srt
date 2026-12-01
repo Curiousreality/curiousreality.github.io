@@ -1,0 +1,39 @@
+1
+00:00:00,000 --> 00:00:06,000
+What Is a Light-Year Really Measuring?
+
+2
+00:00:06,000 --> 00:00:12,000
+The clue is the distance light travels in one year.
+
+3
+00:00:12,000 --> 00:00:18,000
+A light-year is a distance unit, not a duration unit.
+
+4
+00:00:18,000 --> 00:00:24,000
+Evidence: NASA defines it using light speed and the time interval of one year.
+
+5
+00:00:24,000 --> 00:00:30,000
+That is why the effect can be measured, not guessed from appearance.
+
+6
+00:00:30,000 --> 00:00:36,000
+Important limit: the name contains the word year, but the quantity measures length.
+
+7
+00:00:36,000 --> 00:00:42,000
+The result still depends on the exact mission or observation conditions.
+
+8
+00:00:42,000 --> 00:00:48,000
+Researchers compare the physical model with measured behaviour.
+
+9
+00:00:48,000 --> 00:00:54,000
+The evidence supports this mechanism, not every possible case.
+
+10
+00:00:54,000 --> 00:01:00,000
+Takeaway: the unit links astronomical distance to the travel time of light.

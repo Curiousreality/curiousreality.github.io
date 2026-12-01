@@ -1,0 +1,6 @@
+# CR-L013 — Thumbnail design
+
+**Concept:** A bent Nitinol wire caught mid-recovery beside a precision heating stage, with the crystal mechanism hinted at through a small labelled cutaway.
+**Text:** No text preferred. An optional two- or three-word test may be developed only if it improves instant comprehension.
+**Composition:** One dominant object/process, one supporting contextual element, strong depth and mobile-screen readability. Cinematic documentary, photorealistic materials, high contrast, no clutter, no arrow/circle tricks, no logo or watermark.
+**Generation prompt:** 16:9 premium photorealistic Curious Reality Natural Discovery documentary thumbnail. A bent Nitinol wire caught mid-recovery beside a precision heating stage, with the crystal mechanism hinted at through a small labelled cutaway.. Precisely rendered NiTi wire or a small engineered metal component with visible controlled deformation and a simple heating element in an authentic materials laboratory. Dramatic but physically plausible directional light, charcoal/forest-green background, warm ivory highlights, clear focal silhouette, crisp material texture, controlled negative space, visually intelligible at mobile size. No fantasy electricity, flames, explosion, excessive text, arrows, circles, logos, watermark or fake branding.

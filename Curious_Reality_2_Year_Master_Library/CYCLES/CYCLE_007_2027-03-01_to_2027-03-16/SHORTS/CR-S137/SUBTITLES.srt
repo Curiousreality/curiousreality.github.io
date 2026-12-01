@@ -1,0 +1,39 @@
+1
+00:00:00,000 --> 00:00:06,000
+Inside a thundercloud, ice particles can exchange electrical charge when they collide.
+
+2
+00:00:06,000 --> 00:00:12,000
+A soft graupel particle and a smaller ice crystal move through mixed-phase air.
+
+3
+00:00:12,000 --> 00:00:18,000
+They touch, exchange charge, then separate.
+
+4
+00:00:18,000 --> 00:00:24,000
+The sign of the transfer is not always the same.
+
+5
+00:00:24,000 --> 00:00:30,000
+Temperature and the amount of supercooled liquid water can change the result.
+
+6
+00:00:30,000 --> 00:00:36,000
+Updrafts carry some particles upward while larger particles fall more slowly.
+
+7
+00:00:36,000 --> 00:00:42,000
+Opposite charges can become separated across the cloud.
+
+8
+00:00:42,000 --> 00:00:48,000
+This is one important pathway for thunderstorm electrification.
+
+9
+00:00:48,000 --> 00:00:54,000
+It is not the only process, and it does not work identically in every storm.
+
+10
+00:00:54,000 --> 00:01:00,000
+A cloud’s electricity grows from many tiny interactions.

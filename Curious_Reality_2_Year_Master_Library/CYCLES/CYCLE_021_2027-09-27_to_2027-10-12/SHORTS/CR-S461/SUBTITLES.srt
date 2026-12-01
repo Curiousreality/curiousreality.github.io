@@ -1,0 +1,39 @@
+1
+00:00:00,000 --> 00:00:06,000
+Two compasses in different countries can point in different angles from true north.
+
+2
+00:00:06,000 --> 00:00:12,000
+What changes from place to place?
+
+3
+00:00:12,000 --> 00:00:18,000
+A compass aligns with the local magnetic field vector, which varies across Earth.
+
+4
+00:00:18,000 --> 00:00:24,000
+The field is not perfectly uniform.
+
+5
+00:00:24,000 --> 00:00:30,000
+Magnetic declination changes with geographic location.
+
+6
+00:00:30,000 --> 00:00:36,000
+Local geological magnetic anomalies can add regional variation.
+
+7
+00:00:36,000 --> 00:00:42,000
+Navigation maps correct for location and date.
+
+8
+00:00:42,000 --> 00:00:48,000
+The compass is useful, but it is not a universal true-north arrow.
+
+9
+00:00:48,000 --> 00:00:54,000
+A compass reads a field direction at your location, not a fixed global line.
+
+10
+00:00:54,000 --> 00:01:00,000
+Two field compass bearings at separate locations on a world map, with local declination arcs. The key is the mechanism, not a dramatic shortcut.

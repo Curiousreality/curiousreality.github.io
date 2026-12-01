@@ -1,0 +1,39 @@
+1
+00:00:00,000 --> 00:00:06,000
+An ice cube floats because solid water is less dense than liquid water.
+
+2
+00:00:06,000 --> 00:00:12,000
+As water freezes, molecules form a lattice held by hydrogen bonds.
+
+3
+00:00:12,000 --> 00:00:18,000
+The structure leaves more open space between molecules.
+
+4
+00:00:18,000 --> 00:00:24,000
+The same mass occupies a larger volume.
+
+5
+00:00:24,000 --> 00:00:30,000
+That lowers the density of the solid.
+
+6
+00:00:30,000 --> 00:00:36,000
+It is unusual; many substances become denser when they solidify.
+
+7
+00:00:36,000 --> 00:00:42,000
+In lakes, floating ice forms a surface layer rather than sinking away.
+
+8
+00:00:42,000 --> 00:00:48,000
+That surface can slow heat loss from the water below.
+
+9
+00:00:48,000 --> 00:00:54,000
+The behaviour is linked to water’s molecular geometry and hydrogen bonding.
+
+10
+00:00:54,000 --> 00:01:00,000
+A floating cube is a clue to the structure hidden inside ice.

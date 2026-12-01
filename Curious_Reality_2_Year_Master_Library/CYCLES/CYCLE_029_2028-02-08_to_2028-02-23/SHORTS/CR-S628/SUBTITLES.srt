@@ -1,0 +1,39 @@
+1
+00:00:00,000 --> 00:00:06,000
+The top of an avalanche is visible, but the important motion continues below the surface.
+
+2
+00:00:06,000 --> 00:00:12,000
+Grains form layers with different velocities and contact histories.
+
+3
+00:00:12,000 --> 00:00:18,000
+Shear and collision zones develop as layers slide past each other.
+
+4
+00:00:18,000 --> 00:00:24,000
+A grain may roll, slide, collide, briefly jam and move again.
+
+5
+00:00:24,000 --> 00:00:30,000
+Granular-flow models analyse these interactions at the particle and bulk scales.
+
+6
+00:00:30,000 --> 00:00:36,000
+A simplified animation cannot capture every grain trajectory in a real dune.
+
+7
+00:00:36,000 --> 00:00:42,000
+A careful comparison keeps the setup and its limits visible: A simplified animation cannot capture every grain trajectory in a real dune.
+
+8
+00:00:42,000 --> 00:00:48,000
+The avalanche is a dense interacting system, not a smooth liquid sheet.
+
+9
+00:00:48,000 --> 00:00:54,000
+A wide field recording location
+
+10
+00:00:54,000 --> 00:01:00,000
+The dune surface after the flow stops

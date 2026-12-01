@@ -1,0 +1,39 @@
+1
+00:00:00,000 --> 00:00:06,000
+Magma is not always crystal-free liquid. Crystals alter the mixture, not just its appearance.
+
+2
+00:00:06,000 --> 00:00:12,000
+Mineral crystals can be suspended in melt. Crystals alter the mixture, not just its appearance.
+
+3
+00:00:12,000 --> 00:00:18,000
+As crystal content rises, particles interact more. Crystals alter the mixture, not just its appearance.
+
+4
+00:00:18,000 --> 00:00:24,000
+The mixture can resist flow. Crystals alter the mixture, not just its appearance.
+
+5
+00:00:24,000 --> 00:00:30,000
+Crystals can also change the path of gas bubbles. Crystals alter the mixture, not just its appearance.
+
+6
+00:00:30,000 --> 00:00:36,000
+Their effect depends on size and abundance. Crystals alter the mixture, not just its appearance.
+
+7
+00:00:36,000 --> 00:00:42,000
+Magma storage conditions influence crystallinity. Crystals alter the mixture, not just its appearance.
+
+8
+00:00:42,000 --> 00:00:48,000
+A crystal-rich magma behaves differently from a clear melt. Crystals alter the mixture, not just its appearance.
+
+9
+00:00:48,000 --> 00:00:54,000
+The solid fraction matters. Crystals alter the mixture, not just its appearance.
+
+10
+00:00:54,000 --> 00:01:00,000
+A volcano contains a moving mixture, not just liquid rock. Crystals alter the mixture, not just its appearance.

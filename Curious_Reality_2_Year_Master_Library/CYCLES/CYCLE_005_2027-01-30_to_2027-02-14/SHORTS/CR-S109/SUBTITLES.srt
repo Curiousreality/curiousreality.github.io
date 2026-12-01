@@ -1,0 +1,39 @@
+1
+00:00:00,000 --> 00:00:06,000
+A funnel full of powder can stop flowing even when there is material above the opening.
+
+2
+00:00:06,000 --> 00:00:12,000
+Particles can form a stable arch across the outlet.
+
+3
+00:00:12,000 --> 00:00:18,000
+The grains press against one another and the funnel walls.
+
+4
+00:00:18,000 --> 00:00:24,000
+Friction can support the weight above the opening.
+
+5
+00:00:24,000 --> 00:00:30,000
+The flow stops until the arch collapses or is disturbed.
+
+6
+00:00:30,000 --> 00:00:36,000
+This is called bridging or arching.
+
+7
+00:00:36,000 --> 00:00:42,000
+The risk depends on outlet size, particle shape, cohesion, and moisture.
+
+8
+00:00:42,000 --> 00:00:48,000
+Engineers design hoppers to reduce these blockages.
+
+9
+00:00:48,000 --> 00:00:54,000
+The powder is not necessarily sticky; a contact network can be enough.
+
+10
+00:00:54,000 --> 00:01:00,000
+A tiny opening can turn flowing grains into a temporary structure.

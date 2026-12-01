@@ -1,0 +1,39 @@
+1
+00:00:00,000 --> 00:00:06,000
+A finger near the edge can be harder to locate precisely.
+
+2
+00:00:06,000 --> 00:00:12,000
+The electrode pattern may end or change geometry there.
+
+3
+00:00:12,000 --> 00:00:18,000
+The electric field has fewer neighbouring nodes to compare.
+
+4
+00:00:18,000 --> 00:00:24,000
+The controller may use edge compensation algorithms.
+
+5
+00:00:24,000 --> 00:00:30,000
+Cover glass shape and bezel design also matter.
+
+6
+00:00:30,000 --> 00:00:36,000
+The contact area can extend beyond the active sensor region.
+
+7
+00:00:36,000 --> 00:00:42,000
+Different devices solve the boundary problem differently.
+
+8
+00:00:42,000 --> 00:00:48,000
+A reported edge coordinate is an estimate from available data.
+
+9
+00:00:48,000 --> 00:00:54,000
+The edge is a boundary condition for the sensor.
+
+10
+00:00:54,000 --> 00:01:00,000
+Touch accuracy depends on the whole panel design.

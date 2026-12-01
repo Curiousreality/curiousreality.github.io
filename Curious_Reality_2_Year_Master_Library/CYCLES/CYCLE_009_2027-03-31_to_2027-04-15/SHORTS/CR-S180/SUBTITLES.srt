@@ -1,0 +1,39 @@
+1
+00:00:00,000 --> 00:00:06,000
+Some underwater lakes begin with salt buried beneath the ocean floor.
+
+2
+00:00:06,000 --> 00:00:12,000
+In parts of the Gulf region, thick salt deposits formed from ancient seawater that evaporated.
+
+3
+00:00:12,000 --> 00:00:18,000
+Later sediments buried those deposits.
+
+4
+00:00:18,000 --> 00:00:24,000
+Salt can slowly deform and move under pressure.
+
+5
+00:00:24,000 --> 00:00:30,000
+Seawater entering fractures can dissolve some of it.
+
+6
+00:00:30,000 --> 00:00:36,000
+The resulting fluid becomes much saltier than the ocean.
+
+7
+00:00:36,000 --> 00:00:42,000
+It can migrate upward through pathways in the sediment.
+
+8
+00:00:42,000 --> 00:00:48,000
+When it reaches the seabed, the dense brine flows downhill.
+
+9
+00:00:48,000 --> 00:00:54,000
+A depression can collect it into a pool.
+
+10
+00:00:54,000 --> 00:01:00,000
+An ancient salt layer can help create a modern underwater lake.

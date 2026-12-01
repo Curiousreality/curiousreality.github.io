@@ -1,0 +1,39 @@
+1
+00:00:00,000 --> 00:00:06,000
+MRI and CT can both create cross-sectional images.
+
+2
+00:00:06,000 --> 00:00:12,000
+But they measure different physical signals.
+
+3
+00:00:12,000 --> 00:00:18,000
+CT uses X-rays and measures their attenuation through the body.
+
+4
+00:00:18,000 --> 00:00:24,000
+MRI measures signals from nuclear magnetization after RF excitation.
+
+5
+00:00:24,000 --> 00:00:30,000
+MRI often gives strong soft-tissue contrast.
+
+6
+00:00:30,000 --> 00:00:36,000
+CT is fast and especially useful for many bone and acute assessment questions.
+
+7
+00:00:36,000 --> 00:00:42,000
+Neither is automatically better for every case.
+
+8
+00:00:42,000 --> 00:00:48,000
+Choice depends on the clinical question and patient factors.
+
+9
+00:00:48,000 --> 00:00:54,000
+The images may look similar as slices.
+
+10
+00:00:54,000 --> 00:01:00,000
+Their underlying measurement physics is completely different.

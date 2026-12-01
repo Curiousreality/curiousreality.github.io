@@ -1,0 +1,46 @@
+﻿cycle,package_id,format,title,required_files,missing_files,visual_rows,expected_visual_rows,status,relationship
+33,CR-S705,short,What Actually Pulls Water Up a Tree?,13,,60,60,PASS,STANDALONE
+33,CR-S706,short,Why Do Leaves Have Tiny Adjustable Pores?,13,,60,60,PASS,LONG_RELATED
+33,CR-S707,short,How Can Water Stay Connected Under Tension?,13,,60,60,PASS,STANDALONE
+33,CR-S708,short,What Is Xylem Inside a Tree?,13,,60,60,PASS,STANDALONE
+33,CR-S709,short,Can a Water Bubble Block a Tree’s Plumbing?,13,,60,60,PASS,LONG_RELATED
+33,CR-S710,short,Why Do Trees Close Their Stomata During Drought?,13,,60,60,PASS,STANDALONE
+33,CR-S711,short,Why Can a Tall Tree Have Smaller Leaves Near the Top?,13,,60,60,PASS,STANDALONE
+33,CR-S712,short,Why Is “Suction” Only a Simplified Explanation of Water Rise?,13,,60,60,PASS,LONG_RELATED
+33,CR-S713,short,What Do Tree Rings Reveal About Water Stress?,13,,60,60,PASS,STANDALONE
+33,CR-S714,short,What Is a Tree’s Water Potential?,13,,60,60,PASS,STANDALONE
+33,CR-S715,short,Why Can Drought Kill a Tree Even Before It Runs Out of Soil Water?,13,,60,60,PASS,LONG_RELATED
+33,CR-S716,short,How Do Trees Cool Themselves?,13,,60,60,PASS,STANDALONE
+33,CR-S717,short,Why Do Some Trees Survive Drought Better Than Others?,13,,60,60,PASS,STANDALONE
+33,CR-S718,short,What Are Xylem Pit Membranes?,13,,60,60,PASS,LONG_RELATED
+33,CR-S719,short,Why Does a Leaf Lose Water Through Stomata?,13,,60,60,PASS,STANDALONE
+33,CR-S720,short,Can a Tree Move Water at Night?,13,,60,60,PASS,STANDALONE
+33,CR-S721,short,What Happens When a Tree’s Xylem Gets Frozen?,13,,60,60,PASS,LONG_RELATED
+33,CR-S722,short,Why Are the Xylem Cells Dead?,13,,60,60,PASS,STANDALONE
+33,CR-S723,short,How Does Water Travel From Soil Into a Root?,13,,60,60,PASS,STANDALONE
+33,CR-S724,short,Why Do Leaves Droop When a Plant Loses Water?,13,,60,60,PASS,LONG_RELATED
+33,CR-S725,short,Can a Tree Repair an Embolized Xylem Vessel?,13,,60,60,PASS,STANDALONE
+33,CR-S726,short,Why Do Tall Trees Have a Limit?,13,,60,60,PASS,STANDALONE
+33,CR-L033,long,How Can Water Reach the Top of a Giant Tree?,13,,600,600,PASS,ANCHOR
+33,CR-S705,short,What Actually Pulls Water Up a Tree?,13,,60,60,PASS,STANDALONE
+33,CR-S706,short,Why Do Leaves Have Tiny Adjustable Pores?,13,,60,60,PASS,LONG_RELATED
+33,CR-S707,short,How Can Water Stay Connected Under Tension?,13,,60,60,PASS,STANDALONE
+33,CR-S708,short,What Is Xylem Inside a Tree?,13,,60,60,PASS,STANDALONE
+33,CR-S709,short,Can a Water Bubble Block a Tree’s Plumbing?,13,,60,60,PASS,LONG_RELATED
+33,CR-S710,short,Why Do Trees Close Their Stomata During Drought?,13,,60,60,PASS,STANDALONE
+33,CR-S711,short,Why Can a Tall Tree Have Smaller Leaves Near the Top?,13,,60,60,PASS,STANDALONE
+33,CR-S712,short,Why Is “Suction” Only a Simplified Explanation of Water Rise?,13,,60,60,PASS,LONG_RELATED
+33,CR-S713,short,What Do Tree Rings Reveal About Water Stress?,13,,60,60,PASS,STANDALONE
+33,CR-S714,short,What Is a Tree’s Water Potential?,13,,60,60,PASS,STANDALONE
+33,CR-S715,short,Why Can Drought Kill a Tree Even Before It Runs Out of Soil Water?,13,,60,60,PASS,LONG_RELATED
+33,CR-S716,short,How Do Trees Cool Themselves?,13,,60,60,PASS,STANDALONE
+33,CR-S717,short,Why Do Some Trees Survive Drought Better Than Others?,13,,60,60,PASS,STANDALONE
+33,CR-S718,short,What Are Xylem Pit Membranes?,13,,60,60,PASS,LONG_RELATED
+33,CR-S719,short,Why Does a Leaf Lose Water Through Stomata?,13,,60,60,PASS,STANDALONE
+33,CR-S720,short,Can a Tree Move Water at Night?,13,,60,60,PASS,STANDALONE
+33,CR-S721,short,What Happens When a Tree’s Xylem Gets Frozen?,13,,60,60,PASS,LONG_RELATED
+33,CR-S722,short,Why Are the Xylem Cells Dead?,13,,60,60,PASS,STANDALONE
+33,CR-S723,short,How Does Water Travel From Soil Into a Root?,13,,60,60,PASS,STANDALONE
+33,CR-S724,short,Why Do Leaves Droop When a Plant Loses Water?,13,,60,60,PASS,LONG_RELATED
+33,CR-S725,short,Can a Tree Repair an Embolized Xylem Vessel?,13,,60,60,PASS,STANDALONE
+33,CR-S726,short,Why Do Tall Trees Have a Limit?,13,,60,60,PASS,STANDALONE

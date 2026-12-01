@@ -1,0 +1,39 @@
+1
+00:00:00,000 --> 00:00:06,000
+A fingertip is not a mathematical point.
+
+2
+00:00:06,000 --> 00:00:12,000
+Its contact area spreads across nearby electrodes.
+
+3
+00:00:12,000 --> 00:00:18,000
+The electric field also extends through the cover glass.
+
+4
+00:00:18,000 --> 00:00:24,000
+That means several nodes can change together.
+
+5
+00:00:24,000 --> 00:00:30,000
+The controller reads a spatial pattern rather than one on-off switch.
+
+6
+00:00:30,000 --> 00:00:36,000
+The strongest response may not be exactly at the centre.
+
+7
+00:00:36,000 --> 00:00:42,000
+Interpolation estimates a more stable coordinate.
+
+8
+00:00:42,000 --> 00:00:48,000
+Contact angle and skin condition affect the pattern.
+
+9
+00:00:48,000 --> 00:00:54,000
+This is why touch coordinates are calculated.
+
+10
+00:00:54,000 --> 00:01:00,000
+A finger is an area of interaction, not a single pixel.

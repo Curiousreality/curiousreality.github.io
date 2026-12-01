@@ -1,0 +1,7 @@
+# CR-L021 — Thumbnail design
+
+**Concept:** A dramatic but scientifically restrained Earth cutaway: the surface globe stays fixed while the magnetic field lines around it show an elegant, partially reorganized pattern with a few competing poles; a narrow illuminated outer-core layer reveals liquid-metal motion, no geographic poles visibly swapping and no apocalypse.
+**Text:** No text preferred; optional maximum 2–3 words only if essential to comprehension.
+**Composition:** One unmistakable focal subject, one supporting clue, controlled negative space, high contrast, mobile legibility and premium documentary restraint.
+**Style:** Photorealistic industrial/electronics or paleomagnetic evidence documentary, not science-fiction UI.
+**Full generation prompt:** 16:9 premium photorealistic Curious Reality Natural Discovery documentary thumbnail. A dramatic but scientifically restrained Earth cutaway: the surface globe stays fixed while the magnetic field lines around it show an elegant, partially reorganized pattern with a few competing poles; a narrow illuminated outer-core layer reveals liquid-metal motion, no geographic poles visibly swapping and no apocalypse.. Use accurate real-world materials and physically/logically plausible geometry, one dominant focal subject, cinematic but natural directional lighting, restrained deep forest green/charcoal background with warm ivory highlights, controlled depth, simple composition readable at mobile size. No clutter, arrows, circles, fake text, invented UI, logos or watermark.

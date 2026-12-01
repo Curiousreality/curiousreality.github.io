@@ -1,0 +1,24 @@
+﻿cycle,package_id,format,title,required_files,missing_files,visual_rows,expected_visual_rows,narration_words,structural_status,relationship
+CYCLE_037,CR-L037,long,How Can Sunlight Push a Spacecraft?,13,,600,600,1407,PASS,ANCHOR
+CYCLE_037,CR-S793,short,How Can Light Push Something Without Wind?,13,,60,60,148,PASS,LONG_RELATED
+CYCLE_037,CR-S794,short,Why Do Solar Sails Need to Be So Large?,13,,60,60,159,PASS,STANDALONE
+CYCLE_037,CR-S795,short,Does a Photon Really Have Momentum?,13,,60,60,149,PASS,STANDALONE
+CYCLE_037,CR-S796,short,What Happens When Light Reflects Off a Sail?,13,,60,60,158,PASS,LONG_RELATED
+CYCLE_037,CR-S797,short,How Can a Spacecraft Steer With a Solar Sail?,13,,60,60,153,PASS,STANDALONE
+CYCLE_037,CR-S798,short,Will a Solar Sail Keep Accelerating Forever?,13,,60,60,147,PASS,STANDALONE
+CYCLE_037,CR-S799,short,How Did Japan’s IKAROS Prove Solar Sailing Works?,13,,60,60,148,PASS,LONG_RELATED
+CYCLE_037,CR-S800,short,What Did NASA’s ACS3 Mission Actually Demonstrate?,13,,60,60,152,PASS,STANDALONE
+CYCLE_037,CR-S801,short,Do Solar Sails Need Rocket Fuel?,13,,60,60,143,PASS,STANDALONE
+CYCLE_037,CR-S802,short,Are Solar Sails Powered by Solar Panels?,13,,60,60,158,PASS,LONG_RELATED
+CYCLE_037,CR-S803,short,How Does Distance From the Sun Change Sail Thrust?,13,,60,60,159,PASS,STANDALONE
+CYCLE_037,CR-S804,short,Can a Solar Sail Move Against the Sun’s Pull?,13,,60,60,155,PASS,STANDALONE
+CYCLE_037,CR-S805,short,What Happens When a Solar Sail Enters Earth’s Shadow?,13,,60,60,151,PASS,LONG_RELATED
+CYCLE_037,CR-S806,short,Why Must a Solar Sail Be Extremely Lightweight?,13,,60,60,152,PASS,STANDALONE
+CYCLE_037,CR-S807,short,Can Sunlight Change a Spacecraft’s Orbit?,13,,60,60,141,PASS,STANDALONE
+CYCLE_037,CR-S808,short,Is Solar Wind the Same as Solar-Sail Propulsion?,13,,60,60,161,PASS,LONG_RELATED
+CYCLE_037,CR-S809,short,Can a Solar Sail Be Turned Like a Boat Sail?,13,,60,60,154,PASS,STANDALONE
+CYCLE_037,CR-S810,short,Why Is Deploying a Sail in Space So Difficult?,13,,60,60,151,PASS,STANDALONE
+CYCLE_037,CR-S811,short,Can a Solar Sail Reach Other Stars?,13,,60,60,153,PASS,LONG_RELATED
+CYCLE_037,CR-S812,short,What Is a Laser-Pushed Lightsail?,13,,60,60,151,PASS,STANDALONE
+CYCLE_037,CR-S813,short,Could Solar Sails Help Monitor the Sun?,13,,60,60,149,PASS,STANDALONE
+CYCLE_037,CR-S814,short,What Limits a Real Solar Sail Mission?,13,,60,60,160,PASS,STANDALONE

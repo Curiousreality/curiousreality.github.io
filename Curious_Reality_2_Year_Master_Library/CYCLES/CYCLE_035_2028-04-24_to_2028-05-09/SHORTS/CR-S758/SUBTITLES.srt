@@ -1,0 +1,39 @@
+1
+00:00:00,000 --> 00:00:06,000
+An eruption injects hot gas and particles into the air. The column entrains air as it rises.
+
+2
+00:00:06,000 --> 00:00:12,000
+The mixture can be less dense than the surrounding atmosphere. The column entrains air as it rises.
+
+3
+00:00:12,000 --> 00:00:18,000
+It rises and entrains more air. The column entrains air as it rises.
+
+4
+00:00:18,000 --> 00:00:24,000
+The plume cools as it expands. The column entrains air as it rises.
+
+5
+00:00:24,000 --> 00:00:30,000
+Convection carries ash upward. The column entrains air as it rises.
+
+6
+00:00:30,000 --> 00:00:36,000
+The height depends on eruption strength and atmospheric conditions. The column entrains air as it rises.
+
+7
+00:00:36,000 --> 00:00:42,000
+Wind can tilt the column. The column entrains air as it rises.
+
+8
+00:00:42,000 --> 00:00:48,000
+The plume may spread when it reaches neutral buoyancy. The column entrains air as it rises.
+
+9
+00:00:48,000 --> 00:00:54,000
+Its motion shapes where charging happens. The column entrains air as it rises.
+
+10
+00:00:54,000 --> 00:01:00,000
+Volcanic lightning follows a moving cloud, not a static chimney. The column entrains air as it rises.

@@ -1,0 +1,39 @@
+1
+00:00:00,000 --> 00:00:06,000
+Carbon dioxide can come from deep inside the Earth.
+
+2
+00:00:06,000 --> 00:00:12,000
+Magma and mantle-related processes can release carbon-bearing gases.
+
+3
+00:00:12,000 --> 00:00:18,000
+Those gases can move through fractures and permeable rock.
+
+4
+00:00:18,000 --> 00:00:24,000
+Groundwater may carry some of the gas toward the surface.
+
+5
+00:00:24,000 --> 00:00:30,000
+When the water enters a lake, pressure can keep carbon dioxide dissolved.
+
+6
+00:00:30,000 --> 00:00:36,000
+Scientists study carbon and helium isotopes to trace possible sources.
+
+7
+00:00:36,000 --> 00:00:42,000
+At Lake Nyos, isotope evidence supported a deep geological origin.
+
+8
+00:00:42,000 --> 00:00:48,000
+The route and rate can vary from one site to another.
+
+9
+00:00:48,000 --> 00:00:54,000
+A gas source does not by itself explain a sudden release.
+
+10
+00:00:54,000 --> 00:01:00,000
+It explains how the hidden reservoir may be supplied.

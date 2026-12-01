@@ -1,0 +1,39 @@
+1
+00:00:00,000 --> 00:00:06,000
+Functional MRI is often described as watching the brain think.
+
+2
+00:00:06,000 --> 00:00:12,000
+But it does not directly record neurons firing.
+
+3
+00:00:12,000 --> 00:00:18,000
+A common method measures blood-oxygenation-related signal changes.
+
+4
+00:00:18,000 --> 00:00:24,000
+Neural activity can change local blood flow and oxygen balance.
+
+5
+00:00:24,000 --> 00:00:30,000
+That changes the magnetic properties of blood.
+
+6
+00:00:30,000 --> 00:00:36,000
+The scanner detects a small signal difference over time.
+
+7
+00:00:36,000 --> 00:00:42,000
+Researchers infer activity indirectly from this response.
+
+8
+00:00:42,000 --> 00:00:48,000
+Timing is slower than an electrical spike.
+
+9
+00:00:48,000 --> 00:00:54,000
+Motion and physiology can also affect the signal.
+
+10
+00:00:54,000 --> 00:01:00,000
+fMRI is a powerful proxy, not a direct neural microphone.

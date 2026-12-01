@@ -1,0 +1,18 @@
+{
+  "cycle": "010",
+  "long_form_packages": 1,
+  "short_packages": 22,
+  "package_dirs": 23,
+  "required_files_per_package": 13,
+  "package_files": 299,
+  "long_visual_rows": 600,
+  "short_visual_rows_min": 60,
+  "short_visual_rows_max": 60,
+  "missing_files": [],
+  "empty_files": [],
+  "placeholder_hits": [],
+  "status": "WRITTEN_PACKAGE_COMPLETE; DUPLICATE/RIGHTS/RENDER QA OPEN",
+  "long_related_shorts": 7,
+  "standalone_shorts": 15,
+  "relationship_audit": "corrected to 7 long-related and 15 standalone according to three-Short rule"
+}

@@ -1,0 +1,39 @@
+1
+00:00:00,000 --> 00:00:06,000
+Why Can the Moon Look Bigger in a Photograph Than in Person — the surprising part is easier to miss than it looks.
+
+2
+00:00:06,000 --> 00:00:12,000
+The key mechanism is Framing, crop, telephoto focal length and foreground context alter the image..
+
+3
+00:00:12,000 --> 00:00:18,000
+A telephoto lens narrows the field of view.
+
+4
+00:00:18,000 --> 00:00:24,000
+A photographer can select a crop that enlarges the Moon in the frame.
+
+5
+00:00:24,000 --> 00:00:30,000
+Foreground buildings and mountains create a scale comparison.
+
+6
+00:00:30,000 --> 00:00:36,000
+It is more specific than the idea that Photographs always reproduce perceived angular size exactly..
+
+7
+00:00:36,000 --> 00:00:42,000
+A photograph can be visually compelling without representing naked-eye scale faithfully.
+
+8
+00:00:42,000 --> 00:00:48,000
+When the relevant condition changes, the result can change too.
+
+9
+00:00:48,000 --> 00:00:54,000
+That is why researchers separate the mechanism from the conditions under which it was measured.
+
+10
+00:00:54,000 --> 00:01:00,000
+Once you see Framing, crop, telephoto focal length and foreground context alter the image., the original question makes much more sense.

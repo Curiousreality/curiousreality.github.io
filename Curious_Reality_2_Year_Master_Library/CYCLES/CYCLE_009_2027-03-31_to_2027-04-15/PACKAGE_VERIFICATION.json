@@ -1,0 +1,42 @@
+{
+  "cycle": "009",
+  "long_form": "CR-L009",
+  "short_packages": 22,
+  "total_written_packages": 23,
+  "long_visual_rows": 600,
+  "short_visual_rows": [
+    60
+  ],
+  "short_word_counts": {
+    "CR-S177": 60,
+    "CR-S178": 60,
+    "CR-S179": 60,
+    "CR-S180": 60,
+    "CR-S181": 60,
+    "CR-S182": 60,
+    "CR-S183": 60,
+    "CR-S184": 60,
+    "CR-S185": 60,
+    "CR-S186": 60,
+    "CR-S187": 60,
+    "CR-S188": 60,
+    "CR-S189": 60,
+    "CR-S190": 60,
+    "CR-S191": 60,
+    "CR-S192": 60,
+    "CR-S193": 60,
+    "CR-S194": 60,
+    "CR-S195": 60,
+    "CR-S196": 60,
+    "CR-S197": 60,
+    "CR-S198": 60
+  },
+  "placeholder_count": 0,
+  "missing_required_files": [],
+  "package_files_before_verification": 302,
+  "zip_entries": 303,
+  "zip_integrity": "PASS",
+  "zip_sha256": "f6008f4d01778eb28d099b775bb4d103af967f512f6abc1e3c7140efe89c6ef1",
+  "zip_bytes": 312134,
+  "package_files": 303
+}

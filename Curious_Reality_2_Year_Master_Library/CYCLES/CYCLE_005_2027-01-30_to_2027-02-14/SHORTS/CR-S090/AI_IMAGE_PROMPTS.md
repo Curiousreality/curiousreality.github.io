@@ -1,0 +1,31 @@
+# CR-S090 — AI image prompts
+
+### Scene 01
+SCENE 01 | 16:9 landscape. Premium Curious Reality cinematic documentary frame. Depict A stream of dry sand builds a conical mound on a flat surface. The idea being explained is: Pour sand onto a table and it does not spread into a perfectly flat liquid. Use physically faithful grain sizes, gravity, collisions, friction, fluid/air behaviour and natural scale. Controlled composition, tactile macro detail or wide environmental shot as appropriate, realistic light and materials. Scientific reconstructions must read as explanatory CGI, not real microscopy. No text, UI, arrows, logo, watermark, or decorative labels.
+
+### Scene 02
+SCENE 02 | 16:9 landscape. Premium Curious Reality cinematic documentary frame. Depict Macro view shows irregular grains resting against one another. The idea being explained is: It builds a mound with a stable slope. Use physically faithful grain sizes, gravity, collisions, friction, fluid/air behaviour and natural scale. Controlled composition, tactile macro detail or wide environmental shot as appropriate, realistic light and materials. Scientific reconstructions must read as explanatory CGI, not real microscopy. No text, UI, arrows, logo, watermark, or decorative labels.
+
+### Scene 03
+SCENE 03 | 16:9 landscape. Premium Curious Reality cinematic documentary frame. Depict The pile grows steeper as grains arrive at the peak. The idea being explained is: Add more grains, and the slope can become steeper for a while. Use physically faithful grain sizes, gravity, collisions, friction, fluid/air behaviour and natural scale. Controlled composition, tactile macro detail or wide environmental shot as appropriate, realistic light and materials. Scientific reconstructions must read as explanatory CGI, not real microscopy. No text, UI, arrows, logo, watermark, or decorative labels.
+
+### Scene 04
+SCENE 04 | 16:9 landscape. Premium Curious Reality cinematic documentary frame. Depict The surface reaches a critical slope and a small avalanche begins. The idea being explained is: Eventually, a small avalanche carries grains down the surface. Use physically faithful grain sizes, gravity, collisions, friction, fluid/air behaviour and natural scale. Controlled composition, tactile macro detail or wide environmental shot as appropriate, realistic light and materials. Scientific reconstructions must read as explanatory CGI, not real microscopy. No text, UI, arrows, logo, watermark, or decorative labels.
+
+### Scene 05
+SCENE 05 | 16:9 landscape. Premium Curious Reality cinematic documentary frame. Depict The avalanche settles and reveals a shallower stable angle. The idea being explained is: The pile settles at a lower angle called the angle of repose. Use physically faithful grain sizes, gravity, collisions, friction, fluid/air behaviour and natural scale. Controlled composition, tactile macro detail or wide environmental shot as appropriate, realistic light and materials. Scientific reconstructions must read as explanatory CGI, not real microscopy. No text, UI, arrows, logo, watermark, or decorative labels.
+
+### Scene 06
+SCENE 06 | 16:9 landscape. Premium Curious Reality cinematic documentary frame. Depict Two piles of rounded and angular grains show different slopes. The idea being explained is: That angle depends on grain shape, roughness, friction, and moisture. Use physically faithful grain sizes, gravity, collisions, friction, fluid/air behaviour and natural scale. Controlled composition, tactile macro detail or wide environmental shot as appropriate, realistic light and materials. Scientific reconstructions must read as explanatory CGI, not real microscopy. No text, UI, arrows, logo, watermark, or decorative labels.
+
+### Scene 07
+SCENE 07 | 16:9 landscape. Premium Curious Reality cinematic documentary frame. Depict Contact points between grains appear in a scientific cutaway. The idea being explained is: Rounded beads behave differently from angular sand grains. Use physically faithful grain sizes, gravity, collisions, friction, fluid/air behaviour and natural scale. Controlled composition, tactile macro detail or wide environmental shot as appropriate, realistic light and materials. Scientific reconstructions must read as explanatory CGI, not real microscopy. No text, UI, arrows, logo, watermark, or decorative labels.
+
+### Scene 08
+SCENE 08 | 16:9 landscape. Premium Curious Reality cinematic documentary frame. Depict A local disturbance breaks several contacts and releases a thin flow. The idea being explained is: The pile is stable because contacts between grains support one another. Use physically faithful grain sizes, gravity, collisions, friction, fluid/air behaviour and natural scale. Controlled composition, tactile macro detail or wide environmental shot as appropriate, realistic light and materials. Scientific reconstructions must read as explanatory CGI, not real microscopy. No text, UI, arrows, logo, watermark, or decorative labels.
+
+### Scene 09
+SCENE 09 | 16:9 landscape. Premium Curious Reality cinematic documentary frame. Depict The pile stabilizes when the flow stops. The idea being explained is: When gravity overcomes that contact network, a local flow begins. Use physically faithful grain sizes, gravity, collisions, friction, fluid/air behaviour and natural scale. Controlled composition, tactile macro detail or wide environmental shot as appropriate, realistic light and materials. Scientific reconstructions must read as explanatory CGI, not real microscopy. No text, UI, arrows, logo, watermark, or decorative labels.
+
+### Scene 10
+SCENE 10 | 16:9 landscape. Premium Curious Reality cinematic documentary frame. Depict Final side profile shows the angle measured from the horizontal. The idea being explained is: A sandpile has a limit, but the limit is built from millions of contacts. Use physically faithful grain sizes, gravity, collisions, friction, fluid/air behaviour and natural scale. Controlled composition, tactile macro detail or wide environmental shot as appropriate, realistic light and materials. Scientific reconstructions must read as explanatory CGI, not real microscopy. No text, UI, arrows, logo, watermark, or decorative labels.

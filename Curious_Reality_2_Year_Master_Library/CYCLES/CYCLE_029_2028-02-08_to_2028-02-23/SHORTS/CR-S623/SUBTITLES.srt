@@ -1,0 +1,39 @@
+1
+00:00:00,000 --> 00:00:06,000
+If sand is common, why does only a small number of dunes seem to sing?
+
+2
+00:00:06,000 --> 00:00:12,000
+The sound needs a particular combination of granular material and flow conditions.
+
+3
+00:00:12,000 --> 00:00:18,000
+Not every sand deposit produces the coherent acoustic emission reported in singing dunes.
+
+4
+00:00:18,000 --> 00:00:24,000
+Grain properties, layer motion and contact conditions influence whether vibrations reinforce one another.
+
+5
+00:00:24,000 --> 00:00:30,000
+The research literature compares specific sites and controlled test conditions.
+
+6
+00:00:30,000 --> 00:00:36,000
+No single universal grain-size or moisture rule should be invented.
+
+7
+00:00:36,000 --> 00:00:42,000
+A careful comparison keeps the setup and its limits visible: No single universal grain-size or moisture rule should be invented.
+
+8
+00:00:42,000 --> 00:00:48,000
+A rare material behaviour can depend on a narrow set of conditions.
+
+9
+00:00:48,000 --> 00:00:54,000
+A wide field recording location
+
+10
+00:00:54,000 --> 00:01:00,000
+The dune surface after the flow stops

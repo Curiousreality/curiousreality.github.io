@@ -1,0 +1,39 @@
+1
+00:00:00,000 --> 00:00:06,000
+Some mountain valleys look like giant rounded troughs.
+
+2
+00:00:06,000 --> 00:00:12,000
+How can moving ice reshape a valley?
+
+3
+00:00:12,000 --> 00:00:18,000
+A glacier can erode its bed and sides as it moves through a mountain valley.
+
+4
+00:00:18,000 --> 00:00:24,000
+Rock fragments embedded in the ice abrade the bedrock.
+
+5
+00:00:24,000 --> 00:00:30,000
+Ice can pluck loosened rock from fractures.
+
+6
+00:00:30,000 --> 00:00:36,000
+Repeated movement widens and deepens the valley.
+
+7
+00:00:36,000 --> 00:00:42,000
+Over long timescales the valley can develop a broad U-shaped cross-section.
+
+8
+00:00:42,000 --> 00:00:48,000
+Not every U-shaped valley has the same geological history; other processes can contribute.
+
+9
+00:00:48,000 --> 00:00:54,000
+Glacial erosion is a slow process with a large landscape-scale effect.
+
+10
+00:00:54,000 --> 00:01:00,000
+Matched mountain valley cross-section changing from narrow V to broad U-shaped glacial trough. The key is the mechanism, not a dramatic shortcut.

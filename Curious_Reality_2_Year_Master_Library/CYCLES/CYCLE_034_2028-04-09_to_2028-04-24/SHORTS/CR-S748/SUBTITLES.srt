@@ -1,0 +1,39 @@
+1
+00:00:00,000 --> 00:00:06,000
+A root extends from its tip. The tip combines sensing, protection and growth.
+
+2
+00:00:06,000 --> 00:00:12,000
+Cells divide in the meristem near the apex. The tip combines sensing, protection and growth.
+
+3
+00:00:12,000 --> 00:00:18,000
+New cells then elongate behind it. The tip combines sensing, protection and growth.
+
+4
+00:00:18,000 --> 00:00:24,000
+The cap protects the growing end. The tip combines sensing, protection and growth.
+
+5
+00:00:24,000 --> 00:00:30,000
+Gravity sensing occurs near the tip in many roots. The tip combines sensing, protection and growth.
+
+6
+00:00:30,000 --> 00:00:36,000
+The elongation zone turns the signal into curvature. The tip combines sensing, protection and growth.
+
+7
+00:00:36,000 --> 00:00:42,000
+Different regions have different jobs. The tip combines sensing, protection and growth.
+
+8
+00:00:42,000 --> 00:00:48,000
+The root grows forward while sensing and bending. The tip combines sensing, protection and growth.
+
+9
+00:00:48,000 --> 00:00:54,000
+Its tip is a moving frontier. The tip combines sensing, protection and growth.
+
+10
+00:00:54,000 --> 00:01:00,000
+The architecture makes growth directional. The tip combines sensing, protection and growth.

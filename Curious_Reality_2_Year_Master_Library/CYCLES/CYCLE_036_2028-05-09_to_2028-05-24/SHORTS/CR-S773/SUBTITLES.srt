@@ -1,0 +1,39 @@
+1
+00:00:00,000 --> 00:00:06,000
+Deep underground, pressure can keep gases dissolved in magma. The pathway depends on ascent and conduit conditions.
+
+2
+00:00:06,000 --> 00:00:12,000
+As magma rises, pressure falls. The pathway depends on ascent and conduit conditions.
+
+3
+00:00:12,000 --> 00:00:18,000
+Dissolved volatiles begin to exsolve. The pathway depends on ascent and conduit conditions.
+
+4
+00:00:18,000 --> 00:00:24,000
+Bubbles nucleate and grow. The pathway depends on ascent and conduit conditions.
+
+5
+00:00:24,000 --> 00:00:30,000
+They can expand as pressure keeps dropping. The pathway depends on ascent and conduit conditions.
+
+6
+00:00:30,000 --> 00:00:36,000
+Gas may escape or remain trapped. The pathway depends on ascent and conduit conditions.
+
+7
+00:00:36,000 --> 00:00:42,000
+The pathway depends on viscosity and conduit conditions. The pathway depends on ascent and conduit conditions.
+
+8
+00:00:42,000 --> 00:00:48,000
+Bubble growth can help drive ascent. The pathway depends on ascent and conduit conditions.
+
+9
+00:00:48,000 --> 00:00:54,000
+Magma is a changing mixture. The pathway depends on ascent and conduit conditions.
+
+10
+00:00:54,000 --> 00:01:00,000
+Pressure release changes what was dissolved into bubbles. The pathway depends on ascent and conduit conditions.

@@ -1,0 +1,39 @@
+1
+00:00:00,000 --> 00:00:06,000
+Metal can disturb the magnetic field around it.
+
+2
+00:00:06,000 --> 00:00:12,000
+MRI depends on carefully controlled field conditions.
+
+3
+00:00:12,000 --> 00:00:18,000
+A local distortion changes proton precession and signal behaviour.
+
+4
+00:00:18,000 --> 00:00:24,000
+The image can stretch, darken or lose detail nearby.
+
+5
+00:00:24,000 --> 00:00:30,000
+Some materials also heat or move under specific MRI conditions.
+
+6
+00:00:30,000 --> 00:00:36,000
+The exact risk depends on the device and its labelling.
+
+7
+00:00:36,000 --> 00:00:42,000
+MRI teams screen implants and metal before scanning.
+
+8
+00:00:42,000 --> 00:00:48,000
+Not every metal object behaves the same way.
+
+9
+00:00:48,000 --> 00:00:54,000
+An artifact is an image problem; an unsafe implant is a separate safety issue.
+
+10
+00:00:54,000 --> 00:01:00,000
+Metal changes the field the image depends on.

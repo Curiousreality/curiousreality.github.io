@@ -1,0 +1,39 @@
+1
+00:00:00,000 --> 00:00:06,000
+Sand moves across a vibrating plate even though the grains are not tied to the wave.
+
+2
+00:00:06,000 --> 00:00:12,000
+Large local motion repeatedly shakes and ejects particles from antinode regions.
+
+3
+00:00:12,000 --> 00:00:18,000
+Particles tend to accumulate in the relatively quiet nodal regions.
+
+4
+00:00:18,000 --> 00:00:24,000
+Friction, collisions and air movement influence how quickly particles migrate.
+
+5
+00:00:24,000 --> 00:00:30,000
+Harvard and Iowa demonstrations describe the migration of sand to nodal lines.
+
+6
+00:00:30,000 --> 00:00:36,000
+Very fine powder can respond to air currents in ways that complicate the simple picture.
+
+7
+00:00:36,000 --> 00:00:42,000
+A careful comparison keeps the setup and its limits visible: Very fine powder can respond to air currents in ways that complicate the simple picture.
+
+8
+00:00:42,000 --> 00:00:48,000
+The plate moves the particles until a visible pattern appears.
+
+9
+00:00:48,000 --> 00:00:54,000
+A real experimental setup with clear labels
+
+10
+00:00:54,000 --> 00:01:00,000
+The plate returning to rest

@@ -1,0 +1,39 @@
+1
+00:00:00,000 --> 00:00:06,000
+Some lightning flashes appear to blink along the same channel.
+
+2
+00:00:06,000 --> 00:00:12,000
+A flash can contain more than one return stroke.
+
+3
+00:00:12,000 --> 00:00:18,000
+The first stepped leader establishes a conductive path.
+
+4
+00:00:18,000 --> 00:00:24,000
+The bright return stroke travels upward and illuminates it.
+
+5
+00:00:24,000 --> 00:00:30,000
+For a brief moment, the channel can remain conductive.
+
+6
+00:00:30,000 --> 00:00:36,000
+A later dart leader may then follow the existing route.
+
+7
+00:00:36,000 --> 00:00:42,000
+Another return stroke lights the channel again.
+
+8
+00:00:42,000 --> 00:00:48,000
+The sequence can repeat, creating a flicker.
+
+9
+00:00:48,000 --> 00:00:54,000
+Not every flash has multiple strokes.
+
+10
+00:00:54,000 --> 00:01:00,000
+The flicker is a series of electrical events using a channel that has already formed.

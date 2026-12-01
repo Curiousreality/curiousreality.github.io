@@ -1,0 +1,39 @@
+1
+00:00:00,000 --> 00:00:06,000
+Dry sand and damp sand can behave like different materials.
+
+2
+00:00:06,000 --> 00:00:12,000
+A little water forms tiny bridges between neighbouring grains.
+
+3
+00:00:12,000 --> 00:00:18,000
+Surface tension in those bridges pulls grains together.
+
+4
+00:00:18,000 --> 00:00:24,000
+That cohesion can increase the stability of a sandpile.
+
+5
+00:00:24,000 --> 00:00:30,000
+But as moisture increases further, water can fill the spaces between grains.
+
+6
+00:00:30,000 --> 00:00:36,000
+The way forces are carried through the mixture changes.
+
+7
+00:00:36,000 --> 00:00:42,000
+The flow depends on grain shape, water content, packing, and stress.
+
+8
+00:00:42,000 --> 00:00:48,000
+There is no single wet-sand behaviour for every moisture level.
+
+9
+00:00:48,000 --> 00:00:54,000
+The same grains can pour, hold a slope, or lose strength in different conditions.
+
+10
+00:00:54,000 --> 00:01:00,000
+Water changes the network of forces that controls the pile.

@@ -1,0 +1,19 @@
+{
+  "cycle": 29,
+  "packages": 23,
+  "long_form": 1,
+  "shorts": 22,
+  "required_files_per_package": 13,
+  "required_files": 299,
+  "visual_rows": 1920,
+  "scenes": "40 Long / 10 per Short",
+  "prompt_pairs": "40 Long / 10 per Short",
+  "placeholder_files": 0,
+  "audit": "PASS",
+  "specialist_review": "PENDING",
+  "channel_duplicate_review": "PENDING",
+  "render_review": "PENDING",
+  "topic_specific_research_and_motion_patch": "PASS",
+  "zip_integrity": "PASS",
+  "sha256": "51305d6df09b882811e276aa29af321049b951a06c0bb3106b8d15fe79b283dd"
+}

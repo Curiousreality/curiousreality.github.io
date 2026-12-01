@@ -1,0 +1,39 @@
+1
+00:00:00,000 --> 00:00:06,000
+A volcanic plume is not one uniform cloud. The plume changes from base to umbrella.
+
+2
+00:00:06,000 --> 00:00:12,000
+Near the vent is the gas-thrust region. The plume changes from base to umbrella.
+
+3
+00:00:12,000 --> 00:00:18,000
+Above it rises a convective column. The plume changes from base to umbrella.
+
+4
+00:00:18,000 --> 00:00:24,000
+Higher up, an umbrella cloud can spread outward. The plume changes from base to umbrella.
+
+5
+00:00:24,000 --> 00:00:30,000
+USGS describes electrical activity in all three regions. The plume changes from base to umbrella.
+
+6
+00:00:30,000 --> 00:00:36,000
+Particle populations and flow differ by height. The plume changes from base to umbrella.
+
+7
+00:00:36,000 --> 00:00:42,000
+So the discharge patterns can differ too. The plume changes from base to umbrella.
+
+8
+00:00:42,000 --> 00:00:48,000
+Some flashes are close to the vent. The plume changes from base to umbrella.
+
+9
+00:00:48,000 --> 00:00:54,000
+Others form higher in the plume. The plume changes from base to umbrella.
+
+10
+00:00:54,000 --> 00:01:00,000
+The location tells part of the story. The plume changes from base to umbrella.

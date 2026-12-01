@@ -1,0 +1,39 @@
+1
+00:00:00,000 --> 00:00:06,000
+A sealed fizzy drink stays quiet until you open it.
+
+2
+00:00:06,000 --> 00:00:12,000
+Opening the cap suddenly lowers the pressure above the liquid.
+
+3
+00:00:12,000 --> 00:00:18,000
+The liquid may now contain more dissolved gas than is stable at that pressure.
+
+4
+00:00:18,000 --> 00:00:24,000
+Gas begins to leave the liquid as bubbles.
+
+5
+00:00:24,000 --> 00:00:30,000
+The same broad physics matters in gas-rich deep lake water.
+
+6
+00:00:30,000 --> 00:00:36,000
+As deep water rises, pressure decreases.
+
+7
+00:00:36,000 --> 00:00:42,000
+If it becomes supersaturated, bubbles can form.
+
+8
+00:00:42,000 --> 00:00:48,000
+The scale and setting are very different from a drink bottle.
+
+9
+00:00:48,000 --> 00:00:54,000
+But the pressure change helps explain the mechanism.
+
+10
+00:00:54,000 --> 00:01:00,000
+Bubbles are the visible sign that dissolved gas is escaping.

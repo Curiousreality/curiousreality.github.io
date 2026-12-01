@@ -1,0 +1,39 @@
+1
+00:00:00,000 --> 00:00:06,000
+Why Can We Never See a Star as It Is Now?
+
+2
+00:00:06,000 --> 00:00:12,000
+The clue is the finite speed of light across interstellar space.
+
+3
+00:00:12,000 --> 00:00:18,000
+The star’s latest emitted photons have not yet reached earth.
+
+4
+00:00:18,000 --> 00:00:24,000
+Evidence: NASA explains that even nearby stars are observed years after their light leaves.
+
+5
+00:00:24,000 --> 00:00:30,000
+That is why the effect can be measured, not guessed from appearance.
+
+6
+00:00:30,000 --> 00:00:36,000
+Important limit: the time delay depends on distance and is unavoidable.
+
+7
+00:00:36,000 --> 00:00:42,000
+The result still depends on the exact mission or observation conditions.
+
+8
+00:00:42,000 --> 00:00:48,000
+Researchers compare the physical model with measured behaviour.
+
+9
+00:00:48,000 --> 00:00:54,000
+The evidence supports this mechanism, not every possible case.
+
+10
+00:00:54,000 --> 00:01:00,000
+Takeaway: every astronomical view is a record of a past emission event.

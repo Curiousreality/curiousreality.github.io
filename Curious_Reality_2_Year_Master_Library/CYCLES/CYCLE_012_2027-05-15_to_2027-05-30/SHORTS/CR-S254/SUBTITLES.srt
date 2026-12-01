@@ -1,0 +1,39 @@
+1
+00:00:00,000 --> 00:00:06,000
+A hummingbird does not drink nectar through a tiny straw.
+
+2
+00:00:06,000 --> 00:00:12,000
+Its tongue tip changes shape as it enters and leaves liquid.
+
+3
+00:00:12,000 --> 00:00:18,000
+High-speed video shows the tip opening and closing.
+
+4
+00:00:18,000 --> 00:00:24,000
+The moving tongue traps nectar in its grooves.
+
+5
+00:00:24,000 --> 00:00:30,000
+Researchers found that fluid and air forces help drive the shape change.
+
+6
+00:00:30,000 --> 00:00:36,000
+This mechanism does not require the bird to actively pump each closure.
+
+7
+00:00:36,000 --> 00:00:42,000
+It differs from the older capillary-tube explanation.
+
+8
+00:00:42,000 --> 00:00:48,000
+The tongue is a flexible fluid-trapping device.
+
+9
+00:00:48,000 --> 00:00:54,000
+That design helps the bird collect liquid quickly.
+
+10
+00:00:54,000 --> 00:01:00,000
+A feeding tool can be powered by the fluid it collects.

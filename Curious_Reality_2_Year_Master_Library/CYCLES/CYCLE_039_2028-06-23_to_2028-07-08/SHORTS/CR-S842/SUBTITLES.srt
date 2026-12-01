@@ -1,0 +1,39 @@
+1
+00:00:00,000 --> 00:00:06,000
+Does E Ink Consume Zero Electricity?
+
+2
+00:00:06,000 --> 00:00:12,000
+The hidden clue is the difference between holding an image and updating it.
+
+3
+00:00:12,000 --> 00:00:18,000
+The electrophoretic image is bistable but electrical updates still require energy.
+
+4
+00:00:18,000 --> 00:00:24,000
+The evidence is specific: E Ink says power is consumed during image updates and not to maintain an unchanged image.
+
+5
+00:00:24,000 --> 00:00:30,000
+This matters because the zero-hold-power claim applies to the displayed image, not the whole device.
+
+6
+00:00:30,000 --> 00:00:36,000
+A common misconception is an e-reader needs no battery while it displays a page.
+
+7
+00:00:36,000 --> 00:00:42,000
+The important limit is the device processor, radio and optional front light can still use power; another error is the whole product is energy-free.
+
+8
+00:00:42,000 --> 00:00:48,000
+Engineers or researchers test this by measuring panel update energy separately from system and illumination power; they also check logging power for page refresh, sleep, wireless activity and front-light operation.
+
+9
+00:00:48,000 --> 00:00:54,000
+The result is not magic or a perfect system; it is a physical process with measurable trade-offs and operating conditions.
+
+10
+00:00:54,000 --> 00:01:00,000
+The takeaway: E Ink saves energy when the page changes infrequently.

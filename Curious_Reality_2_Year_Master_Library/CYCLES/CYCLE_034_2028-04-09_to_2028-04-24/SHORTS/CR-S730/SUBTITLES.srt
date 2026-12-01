@@ -1,0 +1,39 @@
+1
+00:00:00,000 --> 00:00:06,000
+Auxin is a plant hormone involved in growth. Transport polarity creates an asymmetric signal.
+
+2
+00:00:06,000 --> 00:00:12,000
+Gravity sensing can change where it is transported. Transport polarity creates an asymmetric signal.
+
+3
+00:00:12,000 --> 00:00:18,000
+Transport proteins help redistribute it between cells. Transport polarity creates an asymmetric signal.
+
+4
+00:00:18,000 --> 00:00:24,000
+The lower and upper sides receive different amounts. Transport polarity creates an asymmetric signal.
+
+5
+00:00:24,000 --> 00:00:30,000
+Cells respond by changing elongation. Transport polarity creates an asymmetric signal.
+
+6
+00:00:30,000 --> 00:00:36,000
+That difference bends the organ. Transport polarity creates an asymmetric signal.
+
+7
+00:00:36,000 --> 00:00:42,000
+Auxin is not a simple steering chemical. Transport polarity creates an asymmetric signal.
+
+8
+00:00:42,000 --> 00:00:48,000
+Its effect depends on tissue and concentration. Transport polarity creates an asymmetric signal.
+
+9
+00:00:48,000 --> 00:00:54,000
+The hormone carries part of the signal. Transport polarity creates an asymmetric signal.
+
+10
+00:00:54,000 --> 00:01:00,000
+Growth turns the signal into shape. Transport polarity creates an asymmetric signal.

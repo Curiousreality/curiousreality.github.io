@@ -1,0 +1,39 @@
+1
+00:00:00,000 --> 00:00:06,000
+Ash particles are not identical. Particle size changes collision behaviour.
+
+2
+00:00:06,000 --> 00:00:12,000
+They differ in size, shape and surface. Particle size changes collision behaviour.
+
+3
+00:00:12,000 --> 00:00:18,000
+Collisions can transfer charge between them. Particle size changes collision behaviour.
+
+4
+00:00:18,000 --> 00:00:24,000
+Different sizes may move at different speeds. Particle size changes collision behaviour.
+
+5
+00:00:24,000 --> 00:00:30,000
+That can separate charge spatially. Particle size changes collision behaviour.
+
+6
+00:00:30,000 --> 00:00:36,000
+The pattern depends on the material and environment. Particle size changes collision behaviour.
+
+7
+00:00:36,000 --> 00:00:42,000
+There is no single charge rule for all ash. Particle size changes collision behaviour.
+
+8
+00:00:42,000 --> 00:00:48,000
+The plume is a mixture of particles. Particle size changes collision behaviour.
+
+9
+00:00:48,000 --> 00:00:54,000
+Tiny differences can build a large electric field. Particle size changes collision behaviour.
+
+10
+00:00:54,000 --> 00:01:00,000
+Particle physics scales up into lightning. Particle size changes collision behaviour.

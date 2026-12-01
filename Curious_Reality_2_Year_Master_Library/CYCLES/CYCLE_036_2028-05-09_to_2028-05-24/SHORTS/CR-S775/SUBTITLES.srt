@@ -1,0 +1,39 @@
+1
+00:00:00,000 --> 00:00:06,000
+Magma contains dissolved gases. Gas pressure interacts with melt resistance.
+
+2
+00:00:06,000 --> 00:00:12,000
+As pressure falls, gas forms bubbles. Gas pressure interacts with melt resistance.
+
+3
+00:00:12,000 --> 00:00:18,000
+If bubbles escape, pressure can be relieved. Gas pressure interacts with melt resistance.
+
+4
+00:00:18,000 --> 00:00:24,000
+If they are trapped, pressure can build. Gas pressure interacts with melt resistance.
+
+5
+00:00:24,000 --> 00:00:30,000
+Viscous magma can slow bubble movement. Gas pressure interacts with melt resistance.
+
+6
+00:00:30,000 --> 00:00:36,000
+The gas-rich mixture may fragment. Gas pressure interacts with melt resistance.
+
+7
+00:00:36,000 --> 00:00:42,000
+A rapid expansion drives an explosive eruption. Gas pressure interacts with melt resistance.
+
+8
+00:00:42,000 --> 00:00:48,000
+But gas content is not the only control. Gas pressure interacts with melt resistance.
+
+9
+00:00:48,000 --> 00:00:54,000
+Ascent rate and conduit matter too. Gas pressure interacts with melt resistance.
+
+10
+00:00:54,000 --> 00:01:00,000
+An eruption can be driven by trapped gas. Gas pressure interacts with melt resistance.

@@ -1,0 +1,39 @@
+1
+00:00:00,000 --> 00:00:06,000
+Wi-Fi connects your device wirelessly to a local access point.
+
+2
+00:00:06,000 --> 00:00:12,000
+The access point may connect to a home router.
+
+3
+00:00:12,000 --> 00:00:18,000
+The router then forwards traffic toward an internet provider.
+
+4
+00:00:18,000 --> 00:00:24,000
+A Wi-Fi connection can work even when internet service is down.
+
+5
+00:00:24,000 --> 00:00:30,000
+The local wireless link and the global network are different layers.
+
+6
+00:00:30,000 --> 00:00:36,000
+Your device can talk to a printer over Wi-Fi without internet.
+
+7
+00:00:36,000 --> 00:00:42,000
+The router needs an upstream connection for outside access.
+
+8
+00:00:42,000 --> 00:00:48,000
+A Wi-Fi icon does not prove the internet is reachable.
+
+9
+00:00:48,000 --> 00:00:54,000
+Local connectivity and internet connectivity are separate states.
+
+10
+00:00:54,000 --> 00:01:00,000
+Wi-Fi is the access link, not the whole internet.

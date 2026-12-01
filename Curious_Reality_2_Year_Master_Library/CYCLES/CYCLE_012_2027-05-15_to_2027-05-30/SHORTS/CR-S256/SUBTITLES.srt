@@ -1,0 +1,39 @@
+1
+00:00:00,000 --> 00:00:06,000
+Can a hummingbird hover where the air is thin? Yes—but the physics becomes less forgiving.
+
+2
+00:00:06,000 --> 00:00:12,000
+Air density and oxygen availability are separate variables, and researchers have experimentally separated them.
+
+3
+00:00:12,000 --> 00:00:18,000
+When air density was lowered while oxygen partial pressure was held steady, hummingbirds increased wing-stroke amplitude substantially.
+
+4
+00:00:18,000 --> 00:00:24,000
+Wingbeat frequency rose only slightly in that hypodense, normoxic experiment.
+
+5
+00:00:24,000 --> 00:00:30,000
+When oxygen was reduced while air density stayed normal, the birds instead reduced wingbeat frequency and eventually could not produce enough lift.
+
+6
+00:00:30,000 --> 00:00:36,000
+A field study compared forty-three hummingbird species along roughly four thousand metres of elevation in the Peruvian Andes.
+
+7
+00:00:36,000 --> 00:00:42,000
+At higher elevations, the birds had relatively larger wings and used greater stroke amplitudes during free hovering.
+
+8
+00:00:42,000 --> 00:00:48,000
+These adjustments helped keep the estimated minimum aerodynamic power needed for hovering broadly similar across elevations.
+
+9
+00:00:48,000 --> 00:00:54,000
+But the extra power available for demanding maneuvers declined with elevation in the study.
+
+10
+00:00:54,000 --> 00:00:60,000
+So hummingbirds can hover in thin air, but compensating for the atmosphere can leave less reserve for acceleration and difficult flight.

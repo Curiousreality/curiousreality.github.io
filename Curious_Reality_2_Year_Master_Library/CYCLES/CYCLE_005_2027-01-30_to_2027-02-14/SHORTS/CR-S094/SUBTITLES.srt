@@ -1,0 +1,39 @@
+1
+00:00:00,000 --> 00:00:06,000
+Watch a soap bubble closely and a dark patch may appear before it bursts.
+
+2
+00:00:06,000 --> 00:00:12,000
+The patch is not necessarily dirt or a hole.
+
+3
+00:00:12,000 --> 00:00:18,000
+As liquid drains, some parts of the film become extremely thin.
+
+4
+00:00:18,000 --> 00:00:24,000
+Light reflects from both sides of that film.
+
+5
+00:00:24,000 --> 00:00:30,000
+At very small thicknesses, the reflected waves can cancel across visible wavelengths.
+
+6
+00:00:30,000 --> 00:00:36,000
+With little reflected light returning, the region looks dark.
+
+7
+00:00:36,000 --> 00:00:42,000
+The film is still there, but it is becoming very thin.
+
+8
+00:00:42,000 --> 00:00:48,000
+Gravity and surface-tension-driven flow change the thickness over time.
+
+9
+00:00:48,000 --> 00:00:54,000
+The colour pattern is an optical map of a changing liquid film.
+
+10
+00:00:54,000 --> 00:01:00,000
+The bubble’s final dark patch is a clue to wave interference, not a black pigment.

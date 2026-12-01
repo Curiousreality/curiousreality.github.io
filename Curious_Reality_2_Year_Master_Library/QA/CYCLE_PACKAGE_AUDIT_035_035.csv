@@ -1,0 +1,24 @@
+﻿cycle,package_id,format,title,required_files,missing_files,visual_rows,expected_visual_rows,narration_words,structural_status,relationship
+35,CR-L035,long,Why Can a Volcanic Eruption Produce Lightning?,13,,600,600,1362,PASS,ANCHOR
+35,CR-S753,short,Where Does Lightning Form in a Volcanic Plume?,13,,60,60,161,PASS,LONG_RELATED
+35,CR-S756,short,What Is Near-Vent Volcanic Lightning?,13,,60,60,168,PASS,LONG_RELATED
+35,CR-S770,short,Can Volcanic Lightning Happen During Small Eruptions?,13,,60,60,173,PASS,STANDALONE
+35,CR-S759,short,Can Charged Ash Particles Clump Together?,13,,60,60,148,PASS,LONG_RELATED
+35,CR-S754,short,Can Volcanic Lightning Help Monitor an Eruption?,13,,60,60,145,PASS,STANDALONE
+35,CR-S766,short,Why Do Ash Particles Have Different Electrical Charges?,13,,60,60,138,PASS,STANDALONE
+35,CR-S764,short,Can Volcanic Lightning Occur Without a Thunderstorm?,13,,60,60,148,PASS,STANDALONE
+35,CR-S751,short,How Can Ash Particles Create Static Electricity?,13,,60,60,144,PASS,STANDALONE
+35,CR-S763,short,Why Is Volcanic Lightning Hard to Predict?,13,,60,60,154,PASS,STANDALONE
+35,CR-S761,short,Can Lightning Change Volcanic Ash?,13,,60,60,158,PASS,STANDALONE
+35,CR-S749,short,Why Does Lightning Appear Inside a Volcanic Ash Cloud?,13,,60,60,181,PASS,STANDALONE
+35,CR-S765,short,How Do Scientists Detect Lightning Inside Ash?,13,,60,60,132,PASS,LONG_RELATED
+35,CR-S755,short,Why Do Some Eruptions Produce No Visible Lightning?,13,,60,60,168,PASS,STANDALONE
+35,CR-S767,short,What Is the Gas-Thrust Region of an Eruption?,13,,60,60,134,PASS,STANDALONE
+35,CR-S769,short,Why Can Volcanic Ash Stay in the Air?,13,,60,60,156,PASS,STANDALONE
+35,CR-S752,short,Does Volcanic Lightning Need Ice?,13,,60,60,148,PASS,STANDALONE
+35,CR-S762,short,What Is the Difference Between Fracto- and Tribo-Electrification?,13,,60,60,144,PASS,LONG_RELATED
+35,CR-S757,short,What Is Ice Charging in a Volcanic Plume?,13,,60,60,157,PASS,STANDALONE
+35,CR-S750,short,What Is Fracto-Electrification in a Volcano?,13,,60,60,141,PASS,LONG_RELATED
+35,CR-S768,short,Does Volcanic Lightning Mean an Eruption Is Getting Bigger?,13,,60,60,167,PASS,LONG_RELATED
+35,CR-S760,short,What Is an Ash Umbrella Cloud?,13,,60,60,153,PASS,STANDALONE
+35,CR-S758,short,Why Does an Ash Plume Rise So High?,13,,60,60,165,PASS,STANDALONE

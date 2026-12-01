@@ -1,0 +1,39 @@
+1
+00:00:00,000 --> 00:00:06,000
+Why Does a Shape-Memory Wire Need Electricity — the surprising part is easier to miss than it looks.
+
+2
+00:00:06,000 --> 00:00:12,000
+The key mechanism is Joule heating of a resistive actuator.
+
+3
+00:00:12,000 --> 00:00:18,000
+An electric current can heat a thin shape-memory wire through resistance.
+
+4
+00:00:18,000 --> 00:00:24,000
+Crossing its transformation range changes the alloy phase and shape.
+
+5
+00:00:24,000 --> 00:00:30,000
+The wire converts supplied electrical energy into mechanical work.
+
+6
+00:00:30,000 --> 00:00:36,000
+It is more specific than the idea that a self-powered metal that creates energy.
+
+7
+00:00:36,000 --> 00:00:42,000
+Cooling and resetting may be slower than heating, depending on geometry and airflow.
+
+8
+00:00:42,000 --> 00:00:48,000
+When the relevant condition changes, the result can change too.
+
+9
+00:00:48,000 --> 00:00:54,000
+That is why researchers separate the mechanism from the conditions under which it was measured.
+
+10
+00:00:54,000 --> 00:01:00,000
+Once you see Joule heating of a resistive actuator, the original question makes much more sense.

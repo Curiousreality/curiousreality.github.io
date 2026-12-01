@@ -1,0 +1,31 @@
+1
+00:00:00,000 --> 00:00:08,000
+What Happens When a Crack Breaks a Microcapsule? What Happens When a Crack Breaks a Microcapsule.
+
+2
+00:00:08,000 --> 00:00:15,000
+Begin with microcapsule rupture in polymer cutaway. Show the real subject clearly before adding any explanatory cutaway.
+
+3
+00:00:15,000 --> 00:00:22,000
+Then move to microcapsule rupture in polymer cutaway. Follow the same feature through the change; do not substitute a generic science montage.
+
+4
+00:00:22,000 --> 00:00:30,000
+One more detail changes the picture: A crack can rupture embedded capsules and release a liquid agent that fills the damaged region.
+
+5
+00:00:30,000 --> 00:00:38,000
+The important limit is this: A second point sharpens the explanation: The agent can be depleted and may not restore full original strength.
+
+6
+00:00:38,000 --> 00:00:45,000
+That boundary matters because a result observed in one setting should not automatically be applied to every species, material or environment.
+
+7
+00:00:45,000 --> 00:00:52,000
+The takeaway is a specific mechanism supported under stated conditions—not a universal rule.
+
+8
+00:00:52,000 --> 00:00:60,000
+That is why what happens when a crack breaks a microcapsule is worth a closer look. What related question should we investigate next?

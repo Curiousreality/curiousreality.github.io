@@ -1,0 +1,39 @@
+1
+00:00:00,000 --> 00:00:06,000
+Salt crystals often grow into cubes, even when no one shapes them.
+
+2
+00:00:06,000 --> 00:00:12,000
+The reason is hidden in their atomic arrangement.
+
+3
+00:00:12,000 --> 00:00:18,000
+Sodium and chloride ions organize into a repeating cubic crystal lattice.
+
+4
+00:00:18,000 --> 00:00:24,000
+The lattice has symmetry in three dimensions.
+
+5
+00:00:24,000 --> 00:00:30,000
+As a crystal grows, its external faces reflect that internal arrangement.
+
+6
+00:00:30,000 --> 00:00:36,000
+Growth conditions can change the size and shape of the crystal.
+
+7
+00:00:36,000 --> 00:00:42,000
+But the cubic structure is a property of the material’s repeating pattern.
+
+8
+00:00:42,000 --> 00:00:48,000
+A salt crystal is not a tiny manufactured box.
+
+9
+00:00:48,000 --> 00:00:54,000
+Its geometry emerges as ions add to an ordered lattice.
+
+10
+00:00:54,000 --> 00:01:00,000
+The cube is the visible signature of invisible symmetry.

@@ -1,0 +1,39 @@
+1
+00:00:00,000 --> 00:00:06,000
+A blue jet and a red sprite can both appear above a thunderstorm, but they begin in different places.
+
+2
+00:00:06,000 --> 00:00:12,000
+A blue jet starts at the top of the cloud.
+
+3
+00:00:12,000 --> 00:00:18,000
+It travels upward into the stratosphere.
+
+4
+00:00:18,000 --> 00:00:24,000
+A sprite usually appears much higher, in the mesosphere.
+
+5
+00:00:24,000 --> 00:00:30,000
+Sprites are often triggered by powerful lightning below.
+
+6
+00:00:30,000 --> 00:00:36,000
+Their colours are also different: blue jets look blue, while sprites are commonly red.
+
+7
+00:00:36,000 --> 00:00:42,000
+Their shapes and timing differ too.
+
+8
+00:00:42,000 --> 00:00:48,000
+The two events should never be shown as one continuous bolt without evidence.
+
+9
+00:00:48,000 --> 00:00:54,000
+One rises from the cloud top.
+
+10
+00:00:54,000 --> 00:01:00,000
+The other lights up the upper atmosphere after a lightning discharge.

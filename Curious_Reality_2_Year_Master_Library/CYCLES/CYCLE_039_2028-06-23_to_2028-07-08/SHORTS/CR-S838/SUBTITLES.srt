@@ -1,0 +1,39 @@
+1
+00:00:00,000 --> 00:00:06,000
+Why Does an E-Ink Page Stay Visible With Power Off?
+
+2
+00:00:06,000 --> 00:00:12,000
+The hidden clue is the position of pigment particles after an update.
+
+3
+00:00:12,000 --> 00:00:18,000
+Bistability lets the particles remain in their visible arrangement after the drive field is removed.
+
+4
+00:00:18,000 --> 00:00:24,000
+The evidence is specific: E Ink states that no power is needed to maintain the image once it has been updated.
+
+5
+00:00:24,000 --> 00:00:30,000
+This matters because only the image-holding requirement of the display layer is zero; other device functions are separate.
+
+6
+00:00:30,000 --> 00:00:36,000
+A common misconception is the whole e-reader has literally zero power use.
+
+7
+00:00:36,000 --> 00:00:42,000
+The important limit is the device electronics may still consume energy even when the display image holds; another error is the screen stores the page in a powered memory chip.
+
+8
+00:00:42,000 --> 00:00:48,000
+Engineers or researchers test this by turning off the controller after a page update and observing the stable optical pattern; they also check observing the panel while separating display-layer power from processor and front-light power.
+
+9
+00:00:48,000 --> 00:00:54,000
+The result is not magic or a perfect system; it is a physical process with measurable trade-offs and operating conditions.
+
+10
+00:00:54,000 --> 00:01:00,000
+The takeaway: the page stays because the particles stay where the waveform placed them.

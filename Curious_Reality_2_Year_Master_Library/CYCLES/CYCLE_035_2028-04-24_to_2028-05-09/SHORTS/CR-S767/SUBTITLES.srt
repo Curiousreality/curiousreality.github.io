@@ -1,0 +1,39 @@
+1
+00:00:00,000 --> 00:00:06,000
+The gas-thrust region is close to the vent. Near-vent turbulence is especially intense.
+
+2
+00:00:06,000 --> 00:00:12,000
+Hot gas and fragments rush outward. Near-vent turbulence is especially intense.
+
+3
+00:00:12,000 --> 00:00:18,000
+The plume is dense and turbulent. Near-vent turbulence is especially intense.
+
+4
+00:00:18,000 --> 00:00:24,000
+Magma fragmentation and collisions are intense. Near-vent turbulence is especially intense.
+
+5
+00:00:24,000 --> 00:00:30,000
+Electrical activity can occur there. Near-vent turbulence is especially intense.
+
+6
+00:00:30,000 --> 00:00:36,000
+The region changes quickly after ejection. Near-vent turbulence is especially intense.
+
+7
+00:00:36,000 --> 00:00:42,000
+It feeds the rising convective column. Near-vent turbulence is especially intense.
+
+8
+00:00:42,000 --> 00:00:48,000
+The plume has distinct layers. Near-vent turbulence is especially intense.
+
+9
+00:00:48,000 --> 00:00:54,000
+Near-vent signals can be brief. Near-vent turbulence is especially intense.
+
+10
+00:00:54,000 --> 00:01:00,000
+The first stage of plume electrification begins close to the crater. Near-vent turbulence is especially intense.

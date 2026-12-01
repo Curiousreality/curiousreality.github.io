@@ -1,0 +1,39 @@
+1
+00:00:00,000 --> 00:00:06,000
+A dragonfly does not grow wings while flying.
+
+2
+00:00:06,000 --> 00:00:12,000
+The transformation begins when its final nymph climbs out of the water.
+
+3
+00:00:12,000 --> 00:00:18,000
+The old outer skin splits.
+
+4
+00:00:18,000 --> 00:00:24,000
+The adult body emerges from the exuvia.
+
+5
+00:00:24,000 --> 00:00:30,000
+Its wings are initially soft and folded.
+
+6
+00:00:30,000 --> 00:00:36,000
+Fluid pressure helps expand the wings and body structures.
+
+7
+00:00:36,000 --> 00:00:42,000
+The wings then dry and harden.
+
+8
+00:00:42,000 --> 00:00:48,000
+Only after this process can the adult fly effectively.
+
+9
+00:00:48,000 --> 00:00:54,000
+The empty nymphal skin may remain attached to a reed.
+
+10
+00:00:54,000 --> 00:01:00,000
+A complete aerial hunter emerges from an aquatic stage.

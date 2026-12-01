@@ -1,0 +1,39 @@
+1
+00:00:00,000 --> 00:00:06,000
+A water strider can stand on a pond without sinking.
+
+2
+00:00:06,000 --> 00:00:12,000
+Its feet do not pierce the surface under ordinary conditions.
+
+3
+00:00:12,000 --> 00:00:18,000
+Water molecules attract one another, creating surface tension.
+
+4
+00:00:18,000 --> 00:00:24,000
+The surface resists being stretched like a very thin elastic skin.
+
+5
+00:00:24,000 --> 00:00:30,000
+Long hydrophobic legs spread the insect’s weight over the water.
+
+6
+00:00:30,000 --> 00:00:36,000
+Fine surface hairs also help keep the legs from getting wetted.
+
+7
+00:00:36,000 --> 00:00:42,000
+A sudden splash can break the surface and change the balance.
+
+8
+00:00:42,000 --> 00:00:48,000
+The insect is not walking on solid water.
+
+9
+00:00:48,000 --> 00:00:54,000
+It is exploiting a boundary where water molecules pull together.
+
+10
+00:00:54,000 --> 00:01:00,000
+The pond surface behaves differently from the water just beneath it.

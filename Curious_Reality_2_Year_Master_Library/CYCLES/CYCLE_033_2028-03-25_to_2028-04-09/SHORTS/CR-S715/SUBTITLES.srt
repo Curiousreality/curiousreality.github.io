@@ -1,0 +1,39 @@
+1
+00:00:00,000 --> 00:00:06,000
+A tree can still stand in soil that contains water. Water potential combines pressure, gravity and solutes.
+
+2
+00:00:06,000 --> 00:00:12,000
+But that water may be hard to extract. Water potential combines pressure, gravity and solutes.
+
+3
+00:00:12,000 --> 00:00:18,000
+Soil water potential drops as soil dries. Water potential combines pressure, gravity and solutes.
+
+4
+00:00:18,000 --> 00:00:24,000
+Xylem tension becomes more negative. Water potential combines pressure, gravity and solutes.
+
+5
+00:00:24,000 --> 00:00:30,000
+Cavitation risk can rise. Water potential combines pressure, gravity and solutes.
+
+6
+00:00:30,000 --> 00:00:36,000
+Leaves may close stomata and reduce photosynthesis. Water potential combines pressure, gravity and solutes.
+
+7
+00:00:36,000 --> 00:00:42,000
+Hydraulic failure can damage the water pathway. Water potential combines pressure, gravity and solutes.
+
+8
+00:00:42,000 --> 00:00:48,000
+Different species have different safety margins. Water potential combines pressure, gravity and solutes.
+
+9
+00:00:48,000 --> 00:00:54,000
+Water remaining in soil is not always usable. Water potential combines pressure, gravity and solutes.
+
+10
+00:00:54,000 --> 00:01:00,000
+Drought is about availability, not just presence. Water potential combines pressure, gravity and solutes.

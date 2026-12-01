@@ -1,0 +1,39 @@
+1
+00:00:00,000 --> 00:00:06,000
+Are Solar Sails Powered by Solar Panels?
+
+2
+00:00:06,000 --> 00:00:12,000
+The clue is the difference between light pressure and electricity.
+
+3
+00:00:12,000 --> 00:00:18,000
+A sail uses photon momentum for thrust, while photovoltaic cells convert light into electrical energy.
+
+4
+00:00:18,000 --> 00:00:24,000
+Evidence: NASA distinguishes sunlight pressure from solar power generation in its solar-sail explanation.
+
+5
+00:00:24,000 --> 00:00:30,000
+That is why the effect can be measured, not guessed from appearance.
+
+6
+00:00:30,000 --> 00:00:36,000
+Important limit: a solar sail can carry solar cells, but electricity is not what pushes the sail.
+
+7
+00:00:36,000 --> 00:00:42,000
+The result still depends on the exact mission or observation conditions.
+
+8
+00:00:42,000 --> 00:00:48,000
+Researchers compare the physical model with measured behaviour.
+
+9
+00:00:48,000 --> 00:00:54,000
+The evidence supports this mechanism, not every possible case.
+
+10
+00:00:54,000 --> 00:01:00,000
+Takeaway: the same sunlight can provide both energy and momentum through different mechanisms.

@@ -1,0 +1,39 @@
+1
+00:00:00,000 --> 00:00:06,000
+A pile of grains can flow one moment and hold its shape the next.
+
+2
+00:00:06,000 --> 00:00:12,000
+That switch is called jamming.
+
+3
+00:00:12,000 --> 00:00:18,000
+When grains are loosely packed, they can rearrange and move past one another.
+
+4
+00:00:18,000 --> 00:00:24,000
+As the packing becomes crowded, contacts multiply.
+
+5
+00:00:24,000 --> 00:00:30,000
+Force chains can form through the network of touching grains.
+
+6
+00:00:30,000 --> 00:00:36,000
+The material begins to resist motion and support a load.
+
+7
+00:00:36,000 --> 00:00:42,000
+Shake it, shear it, or reduce the constraints, and the jammed state may change.
+
+8
+00:00:42,000 --> 00:00:48,000
+The details depend on friction, packing, stress, and particle properties.
+
+9
+00:00:48,000 --> 00:00:54,000
+Jamming is not simply sand turning into a new chemical substance.
+
+10
+00:00:54,000 --> 00:01:00,000
+It is a collective change in how many separate grains share forces.

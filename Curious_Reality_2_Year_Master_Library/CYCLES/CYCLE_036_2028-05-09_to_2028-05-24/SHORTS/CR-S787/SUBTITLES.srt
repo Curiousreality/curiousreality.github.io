@@ -1,0 +1,39 @@
+1
+00:00:00,000 --> 00:00:06,000
+High-silica magma is often viscous. The flow slows as heat is lost.
+
+2
+00:00:06,000 --> 00:00:12,000
+It does not spread as far. The flow slows as heat is lost.
+
+3
+00:00:12,000 --> 00:00:18,000
+It can pile up near the vent. The flow slows as heat is lost.
+
+4
+00:00:18,000 --> 00:00:24,000
+Domes and steep-sided structures may form. The flow slows as heat is lost.
+
+5
+00:00:24,000 --> 00:00:30,000
+Fluid basalt flows travel farther. The flow slows as heat is lost.
+
+6
+00:00:30,000 --> 00:00:36,000
+Over time they can build broad shields. The flow slows as heat is lost.
+
+7
+00:00:36,000 --> 00:00:42,000
+Eruption history matters too. The flow slows as heat is lost.
+
+8
+00:00:42,000 --> 00:00:48,000
+One volcano may contain multiple styles. The flow slows as heat is lost.
+
+9
+00:00:48,000 --> 00:00:54,000
+Shape reflects magma and repeated eruptions. The flow slows as heat is lost.
+
+10
+00:00:54,000 --> 00:01:00,000
+A volcano is a record of its past flows. The flow slows as heat is lost.

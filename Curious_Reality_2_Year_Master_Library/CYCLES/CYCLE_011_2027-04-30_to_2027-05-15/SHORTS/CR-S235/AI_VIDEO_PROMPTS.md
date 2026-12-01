@@ -1,0 +1,31 @@
+# CR-S235 — AI video prompts
+
+### Scene 01
+SCENE 01 | Image-to-video. Preserve the exact insect identity, four transparent wings, wing venation and camera angle. Animate adult dragonfly over pond with physically plausible flapping, wing rotation, wake interaction and restrained body motion. Do not make all four wings rigidly synchronized unless the specific takeoff/hover phase calls for it. No wing duplication, body morphing, impossible turns or camera shake.
+
+### Scene 02
+SCENE 02 | Image-to-video. Preserve the exact insect identity, four transparent wings, wing venation and camera angle. Animate time-lapse of aquatic nymph stages with physically plausible flapping, wing rotation, wake interaction and restrained body motion. Do not make all four wings rigidly synchronized unless the specific takeoff/hover phase calls for it. No wing duplication, body morphing, impossible turns or camera shake.
+
+### Scene 03
+SCENE 03 | Image-to-video. Preserve the exact insect identity, four transparent wings, wing venation and camera angle. Animate nymph moulting sequence with physically plausible flapping, wing rotation, wake interaction and restrained body motion. Do not make all four wings rigidly synchronized unless the specific takeoff/hover phase calls for it. No wing duplication, body morphing, impossible turns or camera shake.
+
+### Scene 04
+SCENE 04 | Image-to-video. Preserve the exact insect identity, four transparent wings, wing venation and camera angle. Animate different species and climate habitats with physically plausible flapping, wing rotation, wake interaction and restrained body motion. Do not make all four wings rigidly synchronized unless the specific takeoff/hover phase calls for it. No wing duplication, body morphing, impossible turns or camera shake.
+
+### Scene 05
+SCENE 05 | Image-to-video. Preserve the exact insect identity, four transparent wings, wing venation and camera angle. Animate nymph hunting underwater with physically plausible flapping, wing rotation, wake interaction and restrained body motion. Do not make all four wings rigidly synchronized unless the specific takeoff/hover phase calls for it. No wing duplication, body morphing, impossible turns or camera shake.
+
+### Scene 06
+SCENE 06 | Image-to-video. Preserve the exact insect identity, four transparent wings, wing venation and camera angle. Animate temperature and food variables shown with physically plausible flapping, wing rotation, wake interaction and restrained body motion. Do not make all four wings rigidly synchronized unless the specific takeoff/hover phase calls for it. No wing duplication, body morphing, impossible turns or camera shake.
+
+### Scene 07
+SCENE 07 | Image-to-video. Preserve the exact insect identity, four transparent wings, wing venation and camera angle. Animate late-stage nymph climbs a stem with physically plausible flapping, wing rotation, wake interaction and restrained body motion. Do not make all four wings rigidly synchronized unless the specific takeoff/hover phase calls for it. No wing duplication, body morphing, impossible turns or camera shake.
+
+### Scene 08
+SCENE 08 | Image-to-video. Preserve the exact insect identity, four transparent wings, wing venation and camera angle. Animate final transformation with physically plausible flapping, wing rotation, wake interaction and restrained body motion. Do not make all four wings rigidly synchronized unless the specific takeoff/hover phase calls for it. No wing duplication, body morphing, impossible turns or camera shake.
+
+### Scene 09
+SCENE 09 | Image-to-video. Preserve the exact insect identity, four transparent wings, wing venation and camera angle. Animate adult takes first flight with physically plausible flapping, wing rotation, wake interaction and restrained body motion. Do not make all four wings rigidly synchronized unless the specific takeoff/hover phase calls for it. No wing duplication, body morphing, impossible turns or camera shake.
+
+### Scene 10
+SCENE 10 | Image-to-video. Preserve the exact insect identity, four transparent wings, wing venation and camera angle. Animate life-stage duration timeline marked variable with physically plausible flapping, wing rotation, wake interaction and restrained body motion. Do not make all four wings rigidly synchronized unless the specific takeoff/hover phase calls for it. No wing duplication, body morphing, impossible turns or camera shake.

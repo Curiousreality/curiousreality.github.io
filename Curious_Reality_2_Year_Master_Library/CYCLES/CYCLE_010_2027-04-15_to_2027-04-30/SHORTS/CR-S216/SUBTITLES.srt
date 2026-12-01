@@ -1,0 +1,39 @@
+1
+00:00:00,000 --> 00:00:06,000
+Stratification means water is arranged in layers of different density.
+
+2
+00:00:06,000 --> 00:00:12,000
+A stable arrangement resists vertical mixing.
+
+3
+00:00:12,000 --> 00:00:18,000
+Denser water tends to remain below less dense water.
+
+4
+00:00:18,000 --> 00:00:24,000
+Temperature can create density differences.
+
+5
+00:00:24,000 --> 00:00:30,000
+Dissolved salts and gases can change density too.
+
+6
+00:00:30,000 --> 00:00:36,000
+Lake Nyos had a strong chemical and density structure.
+
+7
+00:00:36,000 --> 00:00:42,000
+That helped keep gas-rich deep water isolated.
+
+8
+00:00:42,000 --> 00:00:48,000
+Wind at the surface does not automatically mix the entire water column.
+
+9
+00:00:48,000 --> 00:00:54,000
+Scientists calculate stability from measured profiles.
+
+10
+00:00:54,000 --> 00:01:00,000
+Stable stratification is one reason a hidden gas reservoir can persist.

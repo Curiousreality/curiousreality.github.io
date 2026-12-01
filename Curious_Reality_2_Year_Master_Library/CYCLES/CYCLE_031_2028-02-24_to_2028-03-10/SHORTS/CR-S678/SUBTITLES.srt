@@ -1,0 +1,39 @@
+1
+00:00:00,000 --> 00:00:06,000
+MRI does not use X-rays to create its image.
+
+2
+00:00:06,000 --> 00:00:12,000
+It uses a strong static magnetic field and radiofrequency energy.
+
+3
+00:00:12,000 --> 00:00:18,000
+Those are non-ionizing forms of energy.
+
+4
+00:00:18,000 --> 00:00:24,000
+That distinction matters, but it does not mean no safety rules apply.
+
+5
+00:00:24,000 --> 00:00:30,000
+The magnetic field can attract ferromagnetic objects.
+
+6
+00:00:30,000 --> 00:00:36,000
+Radiofrequency energy can cause heating under some conditions.
+
+7
+00:00:36,000 --> 00:00:42,000
+Gradient switching can induce sensations and acoustic noise.
+
+8
+00:00:42,000 --> 00:00:48,000
+Implants require device-specific review.
+
+9
+00:00:48,000 --> 00:00:54,000
+MRI safety is about its actual fields, not a blanket label.
+
+10
+00:00:54,000 --> 00:01:00,000
+No X-rays does not mean no precautions.

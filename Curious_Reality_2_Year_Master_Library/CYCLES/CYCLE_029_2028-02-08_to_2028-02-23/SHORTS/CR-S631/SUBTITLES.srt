@@ -1,0 +1,39 @@
+1
+00:00:00,000 --> 00:00:06,000
+The downwind side of a dune can be much steeper than its windward slope.
+
+2
+00:00:06,000 --> 00:00:12,000
+Sand moves over the crest and avalanches down the lee side.
+
+3
+00:00:12,000 --> 00:00:18,000
+The slip face forms as grains are deposited at an angle set by granular stability.
+
+4
+00:00:18,000 --> 00:00:24,000
+Repeated avalanches build layers and reshape the dune.
+
+5
+00:00:24,000 --> 00:00:30,000
+Dune morphology studies document windward transport and lee-side deposition.
+
+6
+00:00:30,000 --> 00:00:36,000
+The exact angle and morphology depend on sand, wind and moisture.
+
+7
+00:00:36,000 --> 00:00:42,000
+A careful comparison keeps the setup and its limits visible: The exact angle and morphology depend on sand, wind and moisture.
+
+8
+00:00:42,000 --> 00:00:48,000
+A dune’s shape records the history of moving grains.
+
+9
+00:00:48,000 --> 00:00:54,000
+A wide field recording location
+
+10
+00:00:54,000 --> 00:01:00,000
+The dune surface after the flow stops

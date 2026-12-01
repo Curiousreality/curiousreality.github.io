@@ -1,0 +1,39 @@
+1
+00:00:00,000 --> 00:00:06,000
+Peel mechanics. Gecko toe pads can detach through a controlled peeling motion rather than simultaneous separation of all contacts.
+
+2
+00:00:06,000 --> 00:00:12,000
+The key is not a single trick; it is peel mechanics.
+
+3
+00:00:12,000 --> 00:00:18,000
+Gecko toe pads can detach through a controlled peeling motion rather than simultaneous separation of all contacts.
+
+4
+00:00:18,000 --> 00:00:24,000
+A closer view of the structure shows how the mechanism works at the relevant scale.
+
+5
+00:00:24,000 --> 00:00:30,000
+Detachment timing depends on toe motion and the experimental or locomotor context.
+
+6
+00:00:30,000 --> 00:00:36,000
+A comparison with a different condition reveals where the explanation applies and where it does not.
+
+7
+00:00:36,000 --> 00:00:42,000
+Peeling reduces the need to break every contact at once.
+
+8
+00:00:42,000 --> 00:00:48,000
+The visible result is produced by several small physical or biological steps working together.
+
+9
+00:00:48,000 --> 00:00:54,000
+That is why the same observation can change when the species, material or environment changes.
+
+10
+00:00:54,000 --> 00:01:00,000
+Once you know what to look for, the hidden mechanism becomes easier to recognize.

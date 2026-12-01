@@ -1,0 +1,39 @@
+1
+00:00:00,000 --> 00:00:06,000
+Water can change a touchscreen even when no finger is there.
+
+2
+00:00:06,000 --> 00:00:12,000
+That is because liquids can alter capacitance too.
+
+3
+00:00:12,000 --> 00:00:18,000
+A water film may bridge or distort parts of the electric field.
+
+4
+00:00:18,000 --> 00:00:24,000
+The controller sees a change in its measured signal.
+
+5
+00:00:24,000 --> 00:00:30,000
+A broad droplet pattern may resemble an actual touch.
+
+6
+00:00:30,000 --> 00:00:36,000
+Rejection algorithms try to distinguish irregular water from a finger.
+
+7
+00:00:36,000 --> 00:00:42,000
+Their success depends on sensor design and software.
+
+8
+00:00:42,000 --> 00:00:48,000
+A 2017 NXP demo tested particular water conditions on one module.
+
+9
+00:00:48,000 --> 00:00:54,000
+That result cannot guarantee every phone behaves the same.
+
+10
+00:00:54,000 --> 00:01:00,000
+Wet-screen errors are a sensing and classification challenge.

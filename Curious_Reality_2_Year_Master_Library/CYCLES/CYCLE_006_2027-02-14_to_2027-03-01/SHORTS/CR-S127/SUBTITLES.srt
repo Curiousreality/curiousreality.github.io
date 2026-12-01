@@ -1,0 +1,39 @@
+1
+00:00:00,000 --> 00:00:06,000
+Some glass becomes stronger not by changing its shape, but by changing its stress.
+
+2
+00:00:06,000 --> 00:00:12,000
+In thermal tempering, a pane is heated and then rapidly cooled.
+
+3
+00:00:12,000 --> 00:00:18,000
+The surfaces cool and stiffen before the warmer core.
+
+4
+00:00:18,000 --> 00:00:24,000
+As the core cools and contracts, it leaves the surfaces in compression.
+
+5
+00:00:24,000 --> 00:00:30,000
+The centre is correspondingly held in tension.
+
+6
+00:00:30,000 --> 00:00:36,000
+That surface compression makes it harder for surface cracks to open.
+
+7
+00:00:36,000 --> 00:00:42,000
+When fully tempered glass fails, it can break into many small pieces.
+
+8
+00:00:42,000 --> 00:00:48,000
+The process depends on thickness, composition, and controlled cooling.
+
+9
+00:00:48,000 --> 00:00:54,000
+Not all strengthened glass is made the same way.
+
+10
+00:00:54,000 --> 00:01:00,000
+The hidden stress pattern is part of the glass’s strength.

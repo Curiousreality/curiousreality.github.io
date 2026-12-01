@@ -1,0 +1,39 @@
+1
+00:00:00,000 --> 00:00:06,000
+Push a swing at the right rhythm and each small push can add more motion.
+
+2
+00:00:06,000 --> 00:00:12,000
+Resonance occurs when periodic forcing couples to a system’s natural frequency.
+
+3
+00:00:12,000 --> 00:00:18,000
+Energy is added efficiently, producing a larger response.
+
+4
+00:00:18,000 --> 00:00:24,000
+A vibrating plate can show a pronounced mode when driven near resonance.
+
+5
+00:00:24,000 --> 00:00:30,000
+OpenStax and university demonstrations explain resonance in oscillating systems.
+
+6
+00:00:30,000 --> 00:00:36,000
+Real systems have damping and finite response; amplitude does not grow without limit.
+
+7
+00:00:36,000 --> 00:00:42,000
+A careful comparison keeps the setup and its limits visible: Real systems have damping and finite response; amplitude does not grow without limit.
+
+8
+00:00:42,000 --> 00:00:48,000
+The timing of the input can matter as much as its strength.
+
+9
+00:00:48,000 --> 00:00:54,000
+A real experimental setup with clear labels
+
+10
+00:00:54,000 --> 00:01:00,000
+The plate returning to rest

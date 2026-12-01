@@ -1,0 +1,39 @@
+1
+00:00:00,000 --> 00:00:06,000
+Most intercontinental data traffic travels through fibre-optic cable systems.
+
+2
+00:00:06,000 --> 00:00:12,000
+Submarine cables carry light signals across ocean floors.
+
+3
+00:00:12,000 --> 00:00:18,000
+Landing stations connect them to terrestrial networks.
+
+4
+00:00:18,000 --> 00:00:24,000
+Routers and providers decide how traffic reaches those cable systems.
+
+5
+00:00:24,000 --> 00:00:30,000
+The physical cable map and IP routing map are not identical.
+
+6
+00:00:30,000 --> 00:00:36,000
+A cable may carry traffic for many networks.
+
+7
+00:00:36,000 --> 00:00:42,000
+Alternative cable systems can provide resilience.
+
+8
+00:00:42,000 --> 00:00:48,000
+Cuts and repairs can affect capacity and latency.
+
+9
+00:00:48,000 --> 00:00:54,000
+The internet is physical infrastructure as well as protocols.
+
+10
+00:00:54,000 --> 00:01:00,000
+Invisible packets depend on very real glass fibres.

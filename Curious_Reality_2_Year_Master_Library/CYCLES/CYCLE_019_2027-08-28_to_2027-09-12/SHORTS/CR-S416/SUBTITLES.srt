@@ -1,0 +1,39 @@
+1
+00:00:00,000 --> 00:00:06,000
+The cover glass separates your finger from the sensor.
+
+2
+00:00:06,000 --> 00:00:12,000
+A thicker dielectric layer changes the electric field coupling.
+
+3
+00:00:12,000 --> 00:00:18,000
+The finger’s signal can become weaker as the distance increases.
+
+4
+00:00:18,000 --> 00:00:24,000
+Electrode geometry and controller sensitivity determine usable thickness.
+
+5
+00:00:24,000 --> 00:00:30,000
+A stronger signal design may improve the margin.
+
+6
+00:00:30,000 --> 00:00:36,000
+But noise and display integration still matter.
+
+7
+00:00:36,000 --> 00:00:42,000
+A different material also changes the dielectric properties.
+
+8
+00:00:42,000 --> 00:00:48,000
+Manufacturers tune the sensor stack for the intended cover.
+
+9
+00:00:48,000 --> 00:00:54,000
+There is no one thickness limit for every design.
+
+10
+00:00:54,000 --> 00:01:00,000
+The sensor must be engineered for the glass above it.

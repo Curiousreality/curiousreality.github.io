@@ -1,0 +1,39 @@
+1
+00:00:00,000 --> 00:00:06,000
+A router may know several networks that contain one destination.
+
+2
+00:00:06,000 --> 00:00:12,000
+A broad route covers a large address range.
+
+3
+00:00:12,000 --> 00:00:18,000
+A more specific prefix covers a smaller range.
+
+4
+00:00:18,000 --> 00:00:24,000
+The router compares the matching prefix lengths.
+
+5
+00:00:24,000 --> 00:00:30,000
+It selects the most specific matching route.
+
+6
+00:00:30,000 --> 00:00:36,000
+For example, a matching slash twenty-four beats slash sixteen.
+
+7
+00:00:36,000 --> 00:00:42,000
+This is called longest-prefix match.
+
+8
+00:00:42,000 --> 00:00:48,000
+It allows broad route summaries and precise exceptions.
+
+9
+00:00:48,000 --> 00:00:54,000
+The rule is defined in internet routing standards.
+
+10
+00:00:54,000 --> 00:01:00,000
+A longer prefix means a more specific destination range.

@@ -1,0 +1,39 @@
+1
+00:00:00,000 --> 00:00:06,000
+Sound travels through tissue as a pressure wave.
+
+2
+00:00:06,000 --> 00:00:12,000
+Each tissue has an acoustic impedance related to density and sound speed.
+
+3
+00:00:12,000 --> 00:00:18,000
+When the wave reaches a boundary, the mismatch matters.
+
+4
+00:00:18,000 --> 00:00:24,000
+A large mismatch can reflect more energy.
+
+5
+00:00:24,000 --> 00:00:30,000
+A smaller mismatch lets more energy pass.
+
+6
+00:00:30,000 --> 00:00:36,000
+That is why tissue boundaries create echoes.
+
+7
+00:00:36,000 --> 00:00:42,000
+The same property explains why bone and air are difficult windows.
+
+8
+00:00:42,000 --> 00:00:48,000
+The echo is not simply about density alone.
+
+9
+00:00:48,000 --> 00:00:54,000
+It depends on the difference between adjoining materials.
+
+10
+00:00:54,000 --> 00:01:00,000
+Ultrasound images are shaped by how materials resist sound motion.

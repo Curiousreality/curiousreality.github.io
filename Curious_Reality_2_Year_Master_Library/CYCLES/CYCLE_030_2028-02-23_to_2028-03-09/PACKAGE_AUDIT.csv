@@ -1,0 +1,24 @@
+﻿cycle,episode_id,format,title,relationship,required_files_present,required_files_total,visual_rows,visual_rows_expected,scene_cards,image_prompts,video_prompts,srt_blocks,missing_files,placeholder,result
+30,CR-L030,LONG_FORM,How Can Sound Make Patterns in Sand?,ANCHOR,13,13,600,600,40,40,40,40,,False,PASS
+30,CR-S639,SHORT,What Is a Chladni Pattern?,STANDALONE,13,13,60,60,10,10,10,10,,False,PASS
+30,CR-S640,SHORT,Why Does Sand Gather Along Nodal Lines?,LONG_RELATED,13,13,60,60,10,10,10,10,,False,PASS
+30,CR-S641,SHORT,What Is a Standing Wave?,STANDALONE,13,13,60,60,10,10,10,10,,False,PASS
+30,CR-S642,SHORT,Why Does a Plate Vibrate at Certain Frequencies?,STANDALONE,13,13,60,60,10,10,10,10,,False,PASS
+30,CR-S643,SHORT,How Does Plate Shape Change the Pattern?,LONG_RELATED,13,13,60,60,10,10,10,10,,False,PASS
+30,CR-S644,SHORT,Can a Bow Make a Metal Plate Sing?,STANDALONE,13,13,60,60,10,10,10,10,,False,PASS
+30,CR-S645,SHORT,What Are Nodes and Antinodes?,STANDALONE,13,13,60,60,10,10,10,10,,False,PASS
+30,CR-S646,SHORT,Why Do Higher Frequencies Make More Complex Patterns?,LONG_RELATED,13,13,60,60,10,10,10,10,,False,PASS
+30,CR-S647,SHORT,How Does a Speaker Make a Plate Move?,STANDALONE,13,13,60,60,10,10,10,10,,False,PASS
+30,CR-S648,SHORT,Why Does the Centre Clamp Matter?,STANDALONE,13,13,60,60,10,10,10,10,,False,PASS
+30,CR-S649,SHORT,How Do Boundary Conditions Shape Vibration?,LONG_RELATED,13,13,60,60,10,10,10,10,,False,PASS
+30,CR-S650,SHORT,Why Do Particles Move Away From Antinodes?,STANDALONE,13,13,60,60,10,10,10,10,,False,PASS
+30,CR-S651,SHORT,Can Rice or Salt Reveal Vibration?,STANDALONE,13,13,60,60,10,10,10,10,,False,PASS
+30,CR-S652,SHORT,What Is Resonance?,LONG_RELATED,13,13,60,60,10,10,10,10,,False,PASS
+30,CR-S653,SHORT,Why Does a Tuning Fork Make a Sound?,STANDALONE,13,13,60,60,10,10,10,10,,False,PASS
+30,CR-S654,SHORT,How Do Strings Form Standing Waves?,STANDALONE,13,13,60,60,10,10,10,10,,False,PASS
+30,CR-S655,SHORT,Why Do Instruments Have Different Harmonics?,LONG_RELATED,13,13,60,60,10,10,10,10,,False,PASS
+30,CR-S656,SHORT,Can Sound Vibrate a Glass?,STANDALONE,13,13,60,60,10,10,10,10,,False,PASS
+30,CR-S657,SHORT,Why Does a Violin Plate Have Resonant Modes?,STANDALONE,13,13,60,60,10,10,10,10,,False,PASS
+30,CR-S658,SHORT,Can Cymatics Show the Shape of Sound?,LONG_RELATED,13,13,60,60,10,10,10,10,,False,PASS
+30,CR-S659,SHORT,Why Does a Drumhead Have Vibration Modes?,STANDALONE,13,13,60,60,10,10,10,10,,False,PASS
+30,CR-S660,SHORT,What Can a Sand Pattern Tell Scientists?,STANDALONE,13,13,60,60,10,10,10,10,,False,PASS

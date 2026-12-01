@@ -1,0 +1,39 @@
+1
+00:00:00,000 --> 00:00:06,000
+Ultrasound gel is not there to make the probe slide.
+
+2
+00:00:06,000 --> 00:00:12,000
+It creates a continuous acoustic path between probe and skin.
+
+3
+00:00:12,000 --> 00:00:18,000
+A pocket of air reflects much of the sound.
+
+4
+00:00:18,000 --> 00:00:24,000
+The gel displaces that air gap.
+
+5
+00:00:24,000 --> 00:00:30,000
+Sound can then enter the body more effectively.
+
+6
+00:00:30,000 --> 00:00:36,000
+The probe sends pulses and listens for returning echoes.
+
+7
+00:00:36,000 --> 00:00:42,000
+Without good coupling, the image can lose signal.
+
+8
+00:00:42,000 --> 00:00:48,000
+That is why even a thin layer matters.
+
+9
+00:00:48,000 --> 00:00:54,000
+The gel is part of the measurement path.
+
+10
+00:00:54,000 --> 00:01:00,000
+It helps the sound get in before the machine can listen.

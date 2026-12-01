@@ -1,0 +1,39 @@
+1
+00:00:00,000 --> 00:00:06,000
+Two steady notes can seem to swell and fade even when neither source is changing its volume.
+
+2
+00:00:06,000 --> 00:00:12,000
+Here is the question: Why Can Two Close Tones Make a Pulsing Sound?
+
+3
+00:00:12,000 --> 00:00:18,000
+When two frequencies are close together, their waves alternately reinforce and oppose one another. The resulting amplitude rises and falls at the difference between the frequencies: acoustic beats.
+
+4
+00:00:18,000 --> 00:00:24,000
+The next step in the mechanism is what makes the effect possible: The effect is easiest to hear when the frequencies are close and similar in loudness.
+
+5
+00:00:24,000 --> 00:00:30,000
+In a close-up, the key evidence is the physical path itself, not an invented visual effect.
+
+6
+00:00:30,000 --> 00:00:36,000
+The important limit is that the outcome changes with real-world conditions and design.
+
+7
+00:00:36,000 --> 00:00:42,000
+Do not confuse the visible result with the underlying cause: Interference can create a pulse from two steady tones.
+
+8
+00:00:42,000 --> 00:00:48,000
+A labelled diagram can make the hidden process visible, but it must remain an explanatory model.
+
+9
+00:00:48,000 --> 00:00:54,000
+The broader lesson is that when two frequencies are close together, their waves alternately reinforce and oppose one another.
+
+10
+00:00:54,000 --> 00:01:00,000
+Remember the distinction: Interference can create a pulse from two steady tones.

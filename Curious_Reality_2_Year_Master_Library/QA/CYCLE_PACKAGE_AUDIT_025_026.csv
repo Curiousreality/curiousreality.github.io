@@ -1,0 +1,47 @@
+﻿cycle,episode_id,format,title,required_files_present,required_files_total,visual_rows,visual_rows_expected,missing_files,structural_result
+25,CR-L025,LONG_FORM,How Do Ant Colonies Coordinate Without a Leader?,13,13,600,600,,PASS
+25,CR-S529,SHORT,Why Do Ants Follow Invisible Trails?,13,13,60,60,,PASS
+25,CR-S530,SHORT,How Do Ants Choose Between Two Food Sources?,13,13,60,60,,PASS
+25,CR-S531,SHORT,Why Do Ants Touch Antennae When They Meet?,13,13,60,60,,PASS
+25,CR-S532,SHORT,Can Ants Remember a Route Home?,13,13,60,60,,PASS
+25,CR-S533,SHORT,How Does Crowding Change an Ant Colony’s Choice?,13,13,60,60,,PASS
+25,CR-S534,SHORT,Do Ant Colonies Have a Leader?,13,13,60,60,,PASS
+25,CR-S535,SHORT,Why Do Ants Walk in Long Lines?,13,13,60,60,,PASS
+25,CR-S536,SHORT,How Do Ants Switch to a Better Food Source?,13,13,60,60,,PASS
+25,CR-S537,SHORT,Why Are Some Ant Workers Much Bigger?,13,13,60,60,,PASS
+25,CR-S538,SHORT,How Do Ants Decide Which Job to Do?,13,13,60,60,,PASS
+25,CR-S539,SHORT,Can Ants Build Roads Through the Forest?,13,13,60,60,,PASS
+25,CR-S540,SHORT,Why Do Ants Carry Leaves Underground?,13,13,60,60,,PASS
+25,CR-S541,SHORT,How Do Ant Colonies Repair a Broken Trail?,13,13,60,60,,PASS
+25,CR-S542,SHORT,What Happens When an Ant Trail Gets Weak?,13,13,60,60,,PASS
+25,CR-S543,SHORT,How Do Ants Find a New Nest?,13,13,60,60,,PASS
+25,CR-S544,SHORT,Why Do Ants Form Bridges With Their Bodies?,13,13,60,60,,PASS
+25,CR-S545,SHORT,Can Ants Choose a Nest by Counting?,13,13,60,60,,PASS
+25,CR-S546,SHORT,Why Do Some Ants Stay Inside the Nest?,13,13,60,60,,PASS
+25,CR-S547,SHORT,How Do Ants Protect Their Fungus Gardens?,13,13,60,60,,PASS
+25,CR-S548,SHORT,Why Do Ant Colonies Sometimes Make Bad Choices?,13,13,60,60,,PASS
+25,CR-S549,SHORT,How Do Ants Share Information Without Talking?,13,13,60,60,,PASS
+25,CR-S550,SHORT,What Does It Mean to Call an Ant Colony a Superorganism?,13,13,60,60,,PASS
+26,CR-L026,LONG_FORM,How Do Termite Mounds Manage Airflow?,13,13,600,600,,PASS
+26,CR-S551,SHORT,How Does a Termite Mound Breathe?,13,13,60,60,,PASS
+26,CR-S552,SHORT,Can Wind Ventilate an Enclosed Termite Mound?,13,13,60,60,,PASS
+26,CR-S553,SHORT,Why Do Termite Mounds Have Such Different Shapes?,13,13,60,60,,PASS
+26,CR-S554,SHORT,How Can Sunlight Change Airflow Inside a Mound?,13,13,60,60,,PASS
+26,CR-S555,SHORT,Where Does Carbon Dioxide Go Inside a Termite Mound?,13,13,60,60,,PASS
+26,CR-S556,SHORT,Do Termite Mounds Keep One Constant Temperature?,13,13,60,60,,PASS
+26,CR-S557,SHORT,What Are the Hidden Channels Inside a Termite Mound?,13,13,60,60,,PASS
+26,CR-S558,SHORT,How Do Termites Build a Strong Earthen Wall?,13,13,60,60,,PASS
+26,CR-S559,SHORT,What Happens Inside a Termite Fungus Garden?,13,13,60,60,,PASS
+26,CR-S560,SHORT,Does Warm Air Always Rise Through a Termite Mound?,13,13,60,60,,PASS
+26,CR-S561,SHORT,Why Does Mound Architecture Change With Climate?,13,13,60,60,,PASS
+26,CR-S562,SHORT,How Do Termite Mounds Exchange Oxygen?,13,13,60,60,,PASS
+26,CR-S563,SHORT,Why Do Some Termite Mounds Have Tall Spires?,13,13,60,60,,PASS
+26,CR-S564,SHORT,Can Wind Make Air Flow Backward Through a Mound?,13,13,60,60,,PASS
+26,CR-S565,SHORT,Why Is a Termite Mound Not an Air Conditioner?,13,13,60,60,,PASS
+26,CR-S566,SHORT,How Do Scientists Measure Airflow Inside a Mound?,13,13,60,60,,PASS
+26,CR-S567,SHORT,Can X-Rays Reveal the Inside of a Termite Mound?,13,13,60,60,,PASS
+26,CR-S568,SHORT,Why Does Wind Direction Matter to a Termite Mound?,13,13,60,60,,PASS
+26,CR-S569,SHORT,What Is the Trade-Off Between Heat and Ventilation?,13,13,60,60,,PASS
+26,CR-S570,SHORT,How Does a Termite Mound Change Over Time?,13,13,60,60,,PASS
+26,CR-S571,SHORT,Can Termite Mounds Inspire Better Buildings?,13,13,60,60,,PASS
+26,CR-S572,SHORT,What Do Scientists Still Not Know About Termite Mounds?,13,13,60,60,,PASS

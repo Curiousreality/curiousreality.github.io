@@ -1,0 +1,39 @@
+1
+00:00:00,000 --> 00:00:06,000
+A brine pool can look like a lake, but its chemistry cannot be judged by sight.
+
+2
+00:00:06,000 --> 00:00:12,000
+Researchers lower instruments that measure conductivity, temperature and pressure.
+
+3
+00:00:12,000 --> 00:00:18,000
+Conductivity helps estimate salinity.
+
+4
+00:00:18,000 --> 00:00:24,000
+A sharp change can reveal the boundary between seawater and brine.
+
+5
+00:00:24,000 --> 00:00:30,000
+Water samplers collect fluid from specific depths.
+
+6
+00:00:30,000 --> 00:00:36,000
+Laboratory tests measure salts, metals and dissolved gases.
+
+7
+00:00:36,000 --> 00:00:42,000
+Some instruments can measure chemicals directly on the seafloor.
+
+8
+00:00:42,000 --> 00:00:48,000
+The sampling position matters because the pool can change over centimetres.
+
+9
+00:00:48,000 --> 00:00:54,000
+Combining images with sensor profiles reveals how the system works.
+
+10
+00:00:54,000 --> 00:01:00,000
+The lake’s invisible chemistry is measured, not guessed.

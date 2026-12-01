@@ -1,0 +1,39 @@
+1
+00:00:00,000 --> 00:00:06,000
+Every dry sandpile settles at a slope that tells a story about its grains.
+
+2
+00:00:06,000 --> 00:00:12,000
+That slope is called the angle of repose.
+
+3
+00:00:12,000 --> 00:00:18,000
+It is measured between the pile surface and the horizontal.
+
+4
+00:00:18,000 --> 00:00:24,000
+Below a stability limit, grains can remain at rest.
+
+5
+00:00:24,000 --> 00:00:30,000
+Add more sand, and the slope can reach a threshold where an avalanche begins.
+
+6
+00:00:30,000 --> 00:00:36,000
+The pile then settles at a lower angle.
+
+7
+00:00:36,000 --> 00:00:42,000
+Grain shape, roughness, friction, and moisture all influence the result.
+
+8
+00:00:42,000 --> 00:00:48,000
+There is no single angle for every type of sand.
+
+9
+00:00:48,000 --> 00:00:54,000
+The angle is a visible summary of many hidden contacts.
+
+10
+00:00:54,000 --> 00:01:00,000
+A simple pile becomes a measurement of granular mechanics.

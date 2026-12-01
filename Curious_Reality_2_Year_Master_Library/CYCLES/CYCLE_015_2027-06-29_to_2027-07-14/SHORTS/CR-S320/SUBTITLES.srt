@@ -1,0 +1,39 @@
+1
+00:00:00,000 --> 00:00:06,000
+What Is a Piezolyte — the surprising part is easier to miss than it looks.
+
+2
+00:00:06,000 --> 00:00:12,000
+The key mechanism is small organic solutes that counter pressure effects on proteins.
+
+3
+00:00:12,000 --> 00:00:18,000
+Piezolytes are small molecules that can counter some effects of hydrostatic pressure on proteins.
+
+4
+00:00:18,000 --> 00:00:24,000
+TMAO is a prominent example in marine animals.
+
+5
+00:00:24,000 --> 00:00:30,000
+A piezolyte does not prevent pressure from reaching the cell.
+
+6
+00:00:30,000 --> 00:00:36,000
+It is more specific than the idea that a piezolyte is a physical pressure shield.
+
+7
+00:00:36,000 --> 00:00:42,000
+It modifies the molecular environment so proteins can function more effectively.
+
+8
+00:00:42,000 --> 00:00:48,000
+When the relevant condition changes, the result can change too.
+
+9
+00:00:48,000 --> 00:00:54,000
+That is why researchers separate the mechanism from the conditions under which it was measured.
+
+10
+00:00:54,000 --> 00:01:00,000
+Once you see small organic solutes that counter pressure effects on proteins, the original question makes much more sense.

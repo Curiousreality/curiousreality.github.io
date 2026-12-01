@@ -1,0 +1,39 @@
+1
+00:00:00,000 --> 00:00:06,000
+What Causes Ghosting on an E-Ink Screen?
+
+2
+00:00:06,000 --> 00:00:12,000
+The hidden clue is faint traces left after an incomplete state transition.
+
+3
+00:00:12,000 --> 00:00:18,000
+Residual particle distributions or incomplete optical clearing can preserve part of the previous image.
+
+4
+00:00:18,000 --> 00:00:24,000
+The evidence is specific: the 2026 waveform review identifies ghosting as an important electrophoretic display challenge.
+
+5
+00:00:24,000 --> 00:00:30,000
+This matters because ghosting is a residual optical artifact, not a perfect image archive.
+
+6
+00:00:30,000 --> 00:00:36,000
+A common misconception is the screen permanently remembers every old page.
+
+7
+00:00:36,000 --> 00:00:42,000
+The important limit is ghosting depends on the panel, waveform, temperature and update history; another error is ghosting is caused by a broken LCD backlight.
+
+8
+00:00:42,000 --> 00:00:48,000
+Engineers or researchers test this by comparing a partial refresh with a full reset on a calibrated panel; they also check measuring residual contrast after successive update cycles.
+
+9
+00:00:48,000 --> 00:00:54,000
+The result is not magic or a perfect system; it is a physical process with measurable trade-offs and operating conditions.
+
+10
+00:00:54,000 --> 00:01:00,000
+The takeaway: a full refresh can reduce residual traces by resetting the optical state.

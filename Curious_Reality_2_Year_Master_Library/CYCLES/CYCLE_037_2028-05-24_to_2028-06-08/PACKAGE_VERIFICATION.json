@@ -1,0 +1,12 @@
+{
+  "cycle": 37,
+  "packages": 23,
+  "long_form": 1,
+  "shorts": 22,
+  "required_files_per_package": 13,
+  "nonempty_file_count": 299,
+  "visual_rows": 1920,
+  "related_shorts": 7,
+  "standalone_shorts": 15,
+  "package_audit": "PASS"
+}

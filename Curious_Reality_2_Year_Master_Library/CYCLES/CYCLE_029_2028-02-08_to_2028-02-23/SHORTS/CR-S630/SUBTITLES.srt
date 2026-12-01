@@ -1,0 +1,39 @@
+1
+00:00:00,000 --> 00:00:06,000
+A grain collision is tiny, but a whole avalanche can become audible.
+
+2
+00:00:06,000 --> 00:00:12,000
+Many repeated contacts can transfer energy into vibrations of grains and their surroundings.
+
+3
+00:00:12,000 --> 00:00:18,000
+Coordinated relative motion can produce a more coherent signal than isolated random impacts.
+
+4
+00:00:18,000 --> 00:00:24,000
+The granular layer excites vibrations that couple to the air and microphone.
+
+5
+00:00:24,000 --> 00:00:30,000
+The dune-song studies connect grain motion with coherent acoustic emission.
+
+6
+00:00:30,000 --> 00:00:36,000
+The exact acoustic pathway is modelled and tested; do not assign every sound to one simple impact.
+
+7
+00:00:36,000 --> 00:00:42,000
+A careful comparison keeps the setup and its limits visible: The exact acoustic pathway is modelled and tested; do not assign every sound to one simple impact.
+
+8
+00:00:42,000 --> 00:00:48,000
+Collective timing can matter more than the strength of one collision.
+
+9
+00:00:48,000 --> 00:00:54,000
+A wide field recording location
+
+10
+00:00:54,000 --> 00:01:00,000
+The dune surface after the flow stops

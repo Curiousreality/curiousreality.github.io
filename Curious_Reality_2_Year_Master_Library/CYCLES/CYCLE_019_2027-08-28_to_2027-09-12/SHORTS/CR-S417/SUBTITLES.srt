@@ -1,0 +1,39 @@
+1
+00:00:00,000 --> 00:00:06,000
+A touch controller cannot know where your finger moves from one reading.
+
+2
+00:00:06,000 --> 00:00:12,000
+It samples the electrode matrix repeatedly.
+
+3
+00:00:12,000 --> 00:00:18,000
+Each scan collects changes across transmitter and receiver lines.
+
+4
+00:00:18,000 --> 00:00:24,000
+Successive scans reveal whether a contact is stationary or moving.
+
+5
+00:00:24,000 --> 00:00:30,000
+Faster scans can improve responsiveness but cost power and processing.
+
+6
+00:00:30,000 --> 00:00:36,000
+The controller balances latency, noise and energy use.
+
+7
+00:00:36,000 --> 00:00:42,000
+Filtering can smooth the position across multiple samples.
+
+8
+00:00:42,000 --> 00:00:48,000
+The device then sends updated coordinates to software.
+
+9
+00:00:48,000 --> 00:00:54,000
+The touch is a changing signal, not a single event.
+
+10
+00:00:54,000 --> 00:01:00,000
+Repeated scanning lets the screen follow motion.

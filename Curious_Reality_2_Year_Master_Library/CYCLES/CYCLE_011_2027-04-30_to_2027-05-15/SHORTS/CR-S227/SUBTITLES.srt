@@ -1,0 +1,39 @@
+1
+00:00:00,000 --> 00:00:06,000
+A dragonfly does not simply chase every insect it sees.
+
+2
+00:00:06,000 --> 00:00:12,000
+It first turns its head toward a potential target.
+
+3
+00:00:12,000 --> 00:00:18,000
+Then it can follow the prey with a smooth gaze movement.
+
+4
+00:00:18,000 --> 00:00:24,000
+Researchers observed rules that help determine whether it launches.
+
+5
+00:00:24,000 --> 00:00:30,000
+The prey’s apparent size and angular speed matter.
+
+6
+00:00:30,000 --> 00:00:36,000
+The dragonfly also times takeoff around a preferred crossing direction.
+
+7
+00:00:36,000 --> 00:00:42,000
+Once airborne, it steers to meet the moving target.
+
+8
+00:00:42,000 --> 00:00:48,000
+Interception is different from following the prey’s current position.
+
+9
+00:00:48,000 --> 00:00:54,000
+The insect must arrive where the prey will be.
+
+10
+00:00:54,000 --> 00:01:00,000
+Its hunting flight combines visual tracking and precise movement.

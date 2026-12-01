@@ -1,0 +1,39 @@
+1
+00:00:00,000 --> 00:00:06,000
+Two fingers create two separate electrical disturbances on the sensor.
+
+2
+00:00:06,000 --> 00:00:12,000
+A mutual-capacitance grid measures transmitter-receiver intersections.
+
+3
+00:00:12,000 --> 00:00:18,000
+Each finger changes the field near a group of nodes.
+
+4
+00:00:18,000 --> 00:00:24,000
+The controller scans many intersections across the panel.
+
+5
+00:00:24,000 --> 00:00:30,000
+It looks for two spatially distinct clusters of change.
+
+6
+00:00:30,000 --> 00:00:36,000
+Those clusters can be converted into separate X/Y positions.
+
+7
+00:00:36,000 --> 00:00:42,000
+The software then tracks both positions over time.
+
+8
+00:00:42,000 --> 00:00:48,000
+That makes a pinch gesture possible.
+
+9
+00:00:48,000 --> 00:00:54,000
+Closely spaced touches and electrical noise still create limits.
+
+10
+00:00:54,000 --> 00:01:00,000
+Multi-touch is a measurement and classification problem, not magic.

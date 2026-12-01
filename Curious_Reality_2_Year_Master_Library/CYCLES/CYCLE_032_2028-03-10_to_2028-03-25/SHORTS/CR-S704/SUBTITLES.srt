@@ -1,0 +1,39 @@
+1
+00:00:00,000 --> 00:00:06,000
+Ultrasound gel often feels cold when it touches skin.
+
+2
+00:00:06,000 --> 00:00:12,000
+The bottle may be stored at room temperature.
+
+3
+00:00:12,000 --> 00:00:18,000
+Skin is warmer than the gel.
+
+4
+00:00:18,000 --> 00:00:24,000
+Heat flows from skin into the gel.
+
+5
+00:00:24,000 --> 00:00:30,000
+The thin layer spreads across the contact area.
+
+6
+00:00:30,000 --> 00:00:36,000
+Some clinics warm gel for comfort.
+
+7
+00:00:36,000 --> 00:00:42,000
+The temperature sensation is not part of the imaging mechanism.
+
+8
+00:00:42,000 --> 00:00:48,000
+Its main job is acoustic coupling.
+
+9
+00:00:48,000 --> 00:00:54,000
+The gel can feel cold and still be doing something very practical.
+
+10
+00:00:54,000 --> 00:01:00,000
+Comfort is secondary to removing the air gap.

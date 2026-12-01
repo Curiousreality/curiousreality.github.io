@@ -1,0 +1,39 @@
+1
+00:00:00,000 --> 00:00:06,000
+Brine pools do not all look like the same dark blue lake.
+
+2
+00:00:06,000 --> 00:00:12,000
+Some appear dark, others greenish or cloudy under ROV lights.
+
+3
+00:00:12,000 --> 00:00:18,000
+Their appearance depends on the lighting, particles, minerals and local chemistry.
+
+4
+00:00:18,000 --> 00:00:24,000
+A camera also changes colour as it moves through deep water.
+
+5
+00:00:24,000 --> 00:00:30,000
+That means colour alone cannot identify a pool’s chemical composition.
+
+6
+00:00:30,000 --> 00:00:36,000
+Researchers collect samples and measure salinity, metals and dissolved gases.
+
+7
+00:00:36,000 --> 00:00:42,000
+A photograph is useful evidence of the visible boundary.
+
+8
+00:00:42,000 --> 00:00:48,000
+It is not a substitute for a chemical analysis.
+
+9
+00:00:48,000 --> 00:00:54,000
+Every site needs its own measurements.
+
+10
+00:00:54,000 --> 00:01:00,000
+The true identity of a brine pool is in its water chemistry, not just its colour.

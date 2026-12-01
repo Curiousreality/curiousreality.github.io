@@ -1,0 +1,39 @@
+1
+00:00:00,000 --> 00:00:06,000
+A tiny scratch can make a strong-looking pane fail far below its ideal strength.
+
+2
+00:00:06,000 --> 00:00:12,000
+Glass is brittle, so it does not usually deform to blunt a crack tip.
+
+3
+00:00:12,000 --> 00:00:18,000
+A surface flaw concentrates stress at its sharp end.
+
+4
+00:00:18,000 --> 00:00:24,000
+If the local tensile stress becomes high enough, a crack can grow.
+
+5
+00:00:24,000 --> 00:00:30,000
+The starting flaw may be too small to notice with the naked eye.
+
+6
+00:00:30,000 --> 00:00:36,000
+Fractography lets scientists read the surface of a broken piece.
+
+7
+00:00:36,000 --> 00:00:42,000
+Patterns can point back toward the fracture origin and the loading conditions.
+
+8
+00:00:42,000 --> 00:00:48,000
+Not every scratch causes failure; flaw size, shape, and stress all matter.
+
+9
+00:00:48,000 --> 00:00:54,000
+That is why edges, handling, and surface damage can matter so much.
+
+10
+00:00:54,000 --> 00:01:00,000
+Strength is not just the glass recipe; it is also the condition of its surface.

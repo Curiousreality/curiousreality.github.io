@@ -1,0 +1,39 @@
+1
+00:00:00,000 --> 00:00:06,000
+A hummingbird does not always remain at its daytime metabolic pace.
+
+2
+00:00:06,000 --> 00:00:12,000
+Some enter torpor during the night.
+
+3
+00:00:12,000 --> 00:00:18,000
+Metabolic rate falls and body temperature usually drops.
+
+4
+00:00:18,000 --> 00:00:24,000
+This reduces the energy needed to stay warm.
+
+5
+00:00:24,000 --> 00:00:30,000
+It is not ordinary sleep.
+
+6
+00:00:30,000 --> 00:00:36,000
+Torpor use relates to energy reserves and environmental conditions.
+
+7
+00:00:36,000 --> 00:00:42,000
+A migrating bird may use it differently from a bird at another time of year.
+
+8
+00:00:42,000 --> 00:00:48,000
+The duration can vary from one night to another.
+
+9
+00:00:48,000 --> 00:00:54,000
+The bird must rewarm before returning to normal activity.
+
+10
+00:00:54,000 --> 00:01:00,000
+Torpor is an energy-saving physiological state.

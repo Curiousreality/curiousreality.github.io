@@ -1,0 +1,39 @@
+1
+00:00:00,000 --> 00:00:06,000
+A glass can vibrate when sound or a mechanical force excites it.
+
+2
+00:00:06,000 --> 00:00:12,000
+The glass has natural modes that depend on shape, thickness and support.
+
+3
+00:00:12,000 --> 00:00:18,000
+At resonance, the vibration amplitude can rise, subject to damping and energy input.
+
+4
+00:00:18,000 --> 00:00:24,000
+A controlled experiment uses a known source and safe measured conditions.
+
+5
+00:00:24,000 --> 00:00:30,000
+General resonance physics explains how structures respond to periodic forcing.
+
+6
+00:00:30,000 --> 00:00:36,000
+Do not imply a glass will shatter from any loud note; that requires specific conditions and sufficient energy.
+
+7
+00:00:36,000 --> 00:00:42,000
+A careful comparison keeps the setup and its limits visible: Do not imply a glass will shatter from any loud note; that requires specific conditions and sufficient energy.
+
+8
+00:00:42,000 --> 00:00:48,000
+Resonance is real, but viral glass-breaking claims are often oversimplified.
+
+9
+00:00:48,000 --> 00:00:54,000
+A real experimental setup with clear labels
+
+10
+00:00:54,000 --> 00:01:00,000
+The plate returning to rest

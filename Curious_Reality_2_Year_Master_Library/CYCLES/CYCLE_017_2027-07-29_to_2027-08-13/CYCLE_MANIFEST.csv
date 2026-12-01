@@ -1,0 +1,24 @@
+﻿package_id,type,title,relationship,status,long_form_anchor
+CR-L017,LONG_FORM,How Can a Satellite Stay in Orbit While Constantly Falling?,ANCHOR,PACKAGED,CR-L017
+CR-S353,SHORT,Why Does a Satellite Not Fall Straight Down?,STANDALONE,PACKAGED,
+CR-S354,SHORT,How Fast Must a Satellite Travel in Low Earth Orbit?,LONG_RELATED,PACKAGED,CR-L017
+CR-S355,SHORT,Why Does the ISS See So Many Sunrises?,STANDALONE,PACKAGED,
+CR-S356,SHORT,What Keeps an Orbiting Satellite Curving Around Earth?,STANDALONE,PACKAGED,
+CR-S357,SHORT,Why Does a Satellite Need a Sideways Launch?,LONG_RELATED,PACKAGED,CR-L017
+CR-S358,SHORT,Why Is the ISS Orbit Tilted 51.6 Degrees?,STANDALONE,PACKAGED,
+CR-S359,SHORT,What Is the Difference Between Perigee and Apogee?,STANDALONE,PACKAGED,
+CR-S360,SHORT,How Can a Tiny Engine Burn Raise an Orbit?,LONG_RELATED,PACKAGED,CR-L017
+CR-S361,SHORT,Does Gravity Exist on the International Space Station?,STANDALONE,PACKAGED,
+CR-S362,SHORT,Why Does the ISS Need Reboosts?,STANDALONE,PACKAGED,
+CR-S363,SHORT,Can Solar Activity Change a Satellite’s Orbit?,LONG_RELATED,PACKAGED,CR-L017
+CR-S364,SHORT,Why Do Satellites Eventually Re-Enter?,STANDALONE,PACKAGED,
+CR-S365,SHORT,What Makes a Satellite Geostationary?,STANDALONE,PACKAGED,
+CR-S366,SHORT,Why Are Geostationary Satellites So Far Away?,LONG_RELATED,PACKAGED,CR-L017
+CR-S367,SHORT,Why Do Geostationary Satellites Drift?,STANDALONE,PACKAGED,
+CR-S368,SHORT,How Fast Is Space Junk Moving?,STANDALONE,PACKAGED,
+CR-S369,SHORT,Why Can a Paint Fleck Damage a Spacecraft?,LONG_RELATED,PACKAGED,CR-L017
+CR-S370,SHORT,How Do Satellites Avoid Colliding With Space Debris?,STANDALONE,PACKAGED,
+CR-S371,SHORT,Why Do Satellites Not All Use the Same Orbit?,STANDALONE,PACKAGED,
+CR-S372,SHORT,What Happens If a Satellite Loses Its Orientation?,LONG_RELATED,PACKAGED,CR-L017
+CR-S373,SHORT,Why Is Space Not Completely Empty?,STANDALONE,PACKAGED,
+CR-S374,SHORT,Can an Orbit Last Forever?,STANDALONE,PACKAGED,

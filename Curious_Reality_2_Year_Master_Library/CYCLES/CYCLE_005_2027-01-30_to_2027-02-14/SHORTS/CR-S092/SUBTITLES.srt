@@ -1,0 +1,39 @@
+1
+00:00:00,000 --> 00:00:06,000
+Wind does not need to carry every sand grain like dust.
+
+2
+00:00:06,000 --> 00:00:12,000
+Many sand-sized grains move in short jumps just above the ground.
+
+3
+00:00:12,000 --> 00:00:18,000
+This movement is called saltation.
+
+4
+00:00:18,000 --> 00:00:24,000
+Airflow starts a grain moving, then gravity curves its path back down.
+
+5
+00:00:24,000 --> 00:00:30,000
+When it lands, it can knock another grain into motion.
+
+6
+00:00:30,000 --> 00:00:36,000
+One impact can trigger more short hops downwind.
+
+7
+00:00:36,000 --> 00:00:42,000
+The process helps build ripples and move dune surfaces.
+
+8
+00:00:42,000 --> 00:00:48,000
+Fine dust behaves differently because it can stay suspended much longer.
+
+9
+00:00:48,000 --> 00:00:54,000
+Grain size changes how wind transports sediment.
+
+10
+00:00:54,000 --> 00:01:00,000
+A desert surface is shaped by a chain reaction of tiny impacts.

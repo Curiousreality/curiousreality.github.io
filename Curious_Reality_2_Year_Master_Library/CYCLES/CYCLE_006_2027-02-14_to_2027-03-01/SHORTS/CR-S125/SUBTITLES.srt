@@ -1,0 +1,39 @@
+1
+00:00:00,000 --> 00:00:06,000
+A hummingbird can hover in one place, even while feeding.
+
+2
+00:00:06,000 --> 00:00:12,000
+Its wings do not simply flap like a small airplane propeller.
+
+3
+00:00:12,000 --> 00:00:18,000
+The wing rotates through a broad figure-eight-like path.
+
+4
+00:00:18,000 --> 00:00:24,000
+Both the downstroke and upstroke can generate lift.
+
+5
+00:00:24,000 --> 00:00:30,000
+In measured Rufous hummingbirds, the downstroke provided about three-quarters of weight support.
+
+6
+00:00:30,000 --> 00:00:36,000
+The upstroke supplied the remaining quarter in that study.
+
+7
+00:00:36,000 --> 00:00:42,000
+That ratio is from a particular species and experiment, not a rule for every hummingbird.
+
+8
+00:00:42,000 --> 00:00:48,000
+The bird constantly adjusts its wing motion to stay in place.
+
+9
+00:00:48,000 --> 00:00:54,000
+Hovering is an active aerodynamic balancing act.
+
+10
+00:00:54,000 --> 00:01:00,000
+It is not motionless flight; it is continuous correction.

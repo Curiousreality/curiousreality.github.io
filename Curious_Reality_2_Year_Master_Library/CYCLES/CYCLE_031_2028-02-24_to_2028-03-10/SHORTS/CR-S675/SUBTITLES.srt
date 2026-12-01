@@ -1,0 +1,39 @@
+1
+00:00:00,000 --> 00:00:06,000
+An MRI scan is not one exposure.
+
+2
+00:00:06,000 --> 00:00:12,000
+It collects many measurements using a timed sequence.
+
+3
+00:00:12,000 --> 00:00:18,000
+Some sequences repeat excitations to fill the required data space.
+
+4
+00:00:18,000 --> 00:00:24,000
+More averages can improve signal-to-noise but take longer.
+
+5
+00:00:24,000 --> 00:00:30,000
+Higher resolution can require more samples.
+
+6
+00:00:30,000 --> 00:00:36,000
+Motion control and patient positioning also matter.
+
+7
+00:00:36,000 --> 00:00:42,000
+Newer methods can shorten some acquisitions.
+
+8
+00:00:42,000 --> 00:00:48,000
+But speed, resolution and signal quality involve trade-offs.
+
+9
+00:00:48,000 --> 00:00:54,000
+Different exams use different protocols.
+
+10
+00:00:54,000 --> 00:01:00,000
+The scan lasts because the image is built from many carefully timed measurements.

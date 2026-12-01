@@ -1,0 +1,39 @@
+1
+00:00:00,000 --> 00:00:06,000
+A tall plume can reach very cold air. Temperature and moisture change the upper plume.
+
+2
+00:00:06,000 --> 00:00:12,000
+Water droplets may freeze into ice particles. Temperature and moisture change the upper plume.
+
+3
+00:00:12,000 --> 00:00:18,000
+Ash can interact with those hydrometeors. Temperature and moisture change the upper plume.
+
+4
+00:00:18,000 --> 00:00:24,000
+Ice collisions can transfer charge. Temperature and moisture change the upper plume.
+
+5
+00:00:24,000 --> 00:00:30,000
+The process resembles some thunderstorm charging. Temperature and moisture change the upper plume.
+
+6
+00:00:30,000 --> 00:00:36,000
+But plume conditions are different. Temperature and moisture change the upper plume.
+
+7
+00:00:36,000 --> 00:00:42,000
+Not every volcano plume reaches this height. Temperature and moisture change the upper plume.
+
+8
+00:00:42,000 --> 00:00:48,000
+Moisture and temperature determine whether ice contributes. Temperature and moisture change the upper plume.
+
+9
+00:00:48,000 --> 00:00:54,000
+It is an additional mechanism, not the whole explanation. Temperature and moisture change the upper plume.
+
+10
+00:00:54,000 --> 00:01:00,000
+Ice can amplify electrification when conditions allow. Temperature and moisture change the upper plume.

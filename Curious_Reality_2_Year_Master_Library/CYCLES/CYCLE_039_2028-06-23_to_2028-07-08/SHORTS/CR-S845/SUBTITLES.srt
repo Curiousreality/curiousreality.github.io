@@ -1,0 +1,39 @@
+1
+00:00:00,000 --> 00:00:06,000
+Why Are E-Ink Screens Slow to Refresh?
+
+2
+00:00:06,000 --> 00:00:12,000
+The hidden clue is physical particles moving through a fluid.
+
+3
+00:00:12,000 --> 00:00:18,000
+The display must move and settle pigment particles rather than simply switching emitted light.
+
+4
+00:00:18,000 --> 00:00:24,000
+The evidence is specific: E Ink’s documentation notes different update modes and the 2026 review examines response time.
+
+5
+00:00:24,000 --> 00:00:30,000
+This matters because response varies with waveform, temperature, colour architecture and panel model.
+
+6
+00:00:30,000 --> 00:00:36,000
+A common misconception is all E Ink panels have exactly one fixed refresh speed.
+
+7
+00:00:36,000 --> 00:00:42,000
+The important limit is some panels and specialised modes can update faster, but constant updates reduce energy efficiency; another error is the controller is simply an old slow processor.
+
+8
+00:00:42,000 --> 00:00:48,000
+Engineers or researchers test this by timing a full update and comparing it with a conventional video frame; they also check measuring optical response time at different temperatures and update modes.
+
+9
+00:00:48,000 --> 00:00:54,000
+The result is not magic or a perfect system; it is a physical process with measurable trade-offs and operating conditions.
+
+10
+00:00:54,000 --> 00:01:00,000
+The takeaway: the limitation comes from material movement as well as electronics.

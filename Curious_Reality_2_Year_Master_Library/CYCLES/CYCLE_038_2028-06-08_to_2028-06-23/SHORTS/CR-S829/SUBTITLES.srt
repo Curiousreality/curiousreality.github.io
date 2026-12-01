@@ -1,0 +1,39 @@
+1
+00:00:00,000 --> 00:00:06,000
+How Do Astronomers Date a Galaxy?
+
+2
+00:00:06,000 --> 00:00:12,000
+The clue is the combination of redshift, spectrum and cosmological modelling.
+
+3
+00:00:12,000 --> 00:00:18,000
+Spectral features reveal redshift, which is converted to lookback time using a model.
+
+4
+00:00:18,000 --> 00:00:24,000
+Evidence: NASA describes redshift measurements as a way to estimate when in cosmic history an object is seen.
+
+5
+00:00:24,000 --> 00:00:30,000
+That is why the effect can be measured, not guessed from appearance.
+
+6
+00:00:30,000 --> 00:00:36,000
+Important limit: photometric estimates can be uncertain and often need spectroscopic confirmation.
+
+7
+00:00:36,000 --> 00:00:42,000
+The result still depends on the exact mission or observation conditions.
+
+8
+00:00:42,000 --> 00:00:48,000
+Researchers compare the physical model with measured behaviour.
+
+9
+00:00:48,000 --> 00:00:54,000
+The evidence supports this mechanism, not every possible case.
+
+10
+00:00:54,000 --> 00:01:00,000
+Takeaway: a galaxy’s light provides a dated observation, not a present-day portrait.

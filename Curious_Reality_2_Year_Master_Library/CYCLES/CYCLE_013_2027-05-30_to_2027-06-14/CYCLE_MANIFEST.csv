@@ -1,0 +1,24 @@
+﻿package_id,type,title,relationship,status,long_form_anchor
+CR-L013,LONG_FORM,How Can a Metal Remember Its Original Shape?,ANCHOR,PACKAGED,CR-L013
+CR-S265,SHORT,Why Does a Bent Metal Wire Straighten When Heated?,STANDALONE,PACKAGED,
+CR-S266,SHORT,What Is Nitinol Made Of?,LONG_RELATED,PACKAGED,CR-L013
+CR-S267,SHORT,What Happens Inside Shape-Memory Metal?,STANDALONE,PACKAGED,
+CR-S268,SHORT,Why Does Nitinol Have a Temperature Range for Recovery?,STANDALONE,PACKAGED,
+CR-S269,SHORT,Can Shape-Memory Metal Remember Two Shapes?,LONG_RELATED,PACKAGED,CR-L013
+CR-S270,SHORT,What Is Superelasticity in Nitinol?,STANDALONE,PACKAGED,
+CR-S271,SHORT,Why Does a Shape-Memory Wire Need Electricity?,STANDALONE,PACKAGED,
+CR-S272,SHORT,How Can Nitinol Move a Valve?,LONG_RELATED,PACKAGED,CR-L013
+CR-S273,SHORT,Why Do Shape-Memory Alloys Have a Hysteresis Loop?,STANDALONE,PACKAGED,
+CR-S274,SHORT,Can Nitinol Be Used Inside the Human Body?,STANDALONE,PACKAGED,
+CR-S275,SHORT,How Does a Self-Expanding Stent Open?,LONG_RELATED,PACKAGED,CR-L013
+CR-S276,SHORT,Why Do Orthodontists Use Nickel-Titanium Wires?,STANDALONE,PACKAGED,
+CR-S277,SHORT,Can Shape-Memory Metal Work Without Heating?,STANDALONE,PACKAGED,
+CR-S278,SHORT,What Limits the Life of a Shape-Memory Wire?,LONG_RELATED,PACKAGED,CR-L013
+CR-S279,SHORT,Why Does Shape-Memory Metal Heat Up and Cool Down Differently?,STANDALONE,PACKAGED,
+CR-S280,SHORT,Can Shape-Memory Alloys Change an Aircraft Wing?,STANDALONE,PACKAGED,
+CR-S281,SHORT,Are All Shape-Memory Alloys Made of Nitinol?,LONG_RELATED,PACKAGED,CR-L013
+CR-S282,SHORT,How Is Nitinol’s Recovery Temperature Tuned?,STANDALONE,PACKAGED,
+CR-S283,SHORT,Why Is 3D-Printed Nitinol Difficult to Make?,STANDALONE,PACKAGED,
+CR-S284,SHORT,What Does a Shape-Memory Alloy Do in a Robot?,LONG_RELATED,PACKAGED,CR-L013
+CR-S285,SHORT,Why Can Shape-Memory Metal Also Absorb Vibration?,STANDALONE,PACKAGED,
+CR-S286,SHORT,What Makes the “Memory” in Metal Real?,STANDALONE,PACKAGED,

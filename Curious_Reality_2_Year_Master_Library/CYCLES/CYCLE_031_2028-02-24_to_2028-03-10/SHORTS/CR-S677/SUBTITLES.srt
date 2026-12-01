@@ -1,0 +1,39 @@
+1
+00:00:00,000 --> 00:00:06,000
+One body part can produce several different MRI appearances.
+
+2
+00:00:06,000 --> 00:00:12,000
+The scanner changes pulse timing and gradient patterns.
+
+3
+00:00:12,000 --> 00:00:18,000
+A T1-weighted sequence emphasizes different signal behaviour than T2-weighted imaging.
+
+4
+00:00:18,000 --> 00:00:24,000
+Diffusion imaging asks a different question.
+
+5
+00:00:24,000 --> 00:00:30,000
+Fat suppression can change contrast again.
+
+6
+00:00:30,000 --> 00:00:36,000
+The anatomy is the same, but the measurement is not.
+
+7
+00:00:36,000 --> 00:00:42,000
+No single sequence shows every property equally well.
+
+8
+00:00:42,000 --> 00:00:48,000
+Radiologists combine sequences to interpret a case.
+
+9
+00:00:48,000 --> 00:00:54,000
+A bright area can mean different things on different sequences.
+
+10
+00:00:54,000 --> 00:01:00,000
+MRI is a family of measurements, not one universal photograph.

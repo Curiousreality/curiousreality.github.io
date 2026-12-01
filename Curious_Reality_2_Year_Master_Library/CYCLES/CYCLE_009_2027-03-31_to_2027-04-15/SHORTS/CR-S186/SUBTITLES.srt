@@ -1,0 +1,39 @@
+1
+00:00:00,000 --> 00:00:06,000
+Water that is too salty for many animals can still contain life.
+
+2
+00:00:06,000 --> 00:00:12,000
+Some microorganisms are adapted to extreme salt concentrations.
+
+3
+00:00:12,000 --> 00:00:18,000
+They use cellular strategies that help balance the osmotic pressure around them.
+
+4
+00:00:18,000 --> 00:00:24,000
+Different brine pools host different microbial communities.
+
+5
+00:00:24,000 --> 00:00:30,000
+Some microbes use chemical energy rather than sunlight.
+
+6
+00:00:30,000 --> 00:00:36,000
+The chemical ingredients vary with the pool.
+
+7
+00:00:36,000 --> 00:00:42,000
+Researchers study enzymes from Red Sea brine organisms because they can function under unusual conditions.
+
+8
+00:00:42,000 --> 00:00:48,000
+But no single microbe lives in every brine lake.
+
+9
+00:00:48,000 --> 00:00:54,000
+The biology must be measured at each site.
+
+10
+00:00:54,000 --> 00:01:00,000
+Extreme water does not mean lifeless water.

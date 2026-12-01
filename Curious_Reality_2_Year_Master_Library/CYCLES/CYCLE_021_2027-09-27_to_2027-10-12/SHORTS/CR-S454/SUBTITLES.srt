@@ -1,0 +1,39 @@
+1
+00:00:00,000 --> 00:00:06,000
+Some animals can use Earth’s magnetic environment as one clue for navigation.
+
+2
+00:00:06,000 --> 00:00:12,000
+How does a magnetic cue help an animal orient?
+
+3
+00:00:12,000 --> 00:00:18,000
+Research across different species has found magnetic sensitivity, but the sensing mechanisms and behaviors are not identical.
+
+4
+00:00:18,000 --> 00:00:24,000
+Some birds use magnetic information as part of a wider navigation system.
+
+5
+00:00:24,000 --> 00:00:30,000
+Magnetic cues can be combined with stars, sunlight, landmarks and smell.
+
+6
+00:00:30,000 --> 00:00:36,000
+Researchers distinguish magnetic compass direction from map-like position information.
+
+7
+00:00:36,000 --> 00:00:42,000
+The biological mechanism remains an active research topic for some species.
+
+8
+00:00:42,000 --> 00:00:48,000
+Do not claim every migrating animal uses the same sensor or relies only on magnetism.
+
+9
+00:00:48,000 --> 00:00:54,000
+Earth’s field can be one navigational cue among several, with species-specific biology.
+
+10
+00:00:54,000 --> 00:01:00,000
+Documentary bird migration scene over a restrained magnetic-inclination visualization labelled as conceptual. The key is the mechanism, not a dramatic shortcut.

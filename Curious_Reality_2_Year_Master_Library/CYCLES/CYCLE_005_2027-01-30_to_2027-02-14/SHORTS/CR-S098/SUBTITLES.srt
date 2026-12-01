@@ -1,0 +1,39 @@
+1
+00:00:00,000 --> 00:00:06,000
+A fine powder can pour freely one day and clump the next.
+
+2
+00:00:06,000 --> 00:00:12,000
+Even a small amount of moisture can change how grains interact.
+
+3
+00:00:12,000 --> 00:00:18,000
+Water vapour can condense in tiny gaps where particles touch.
+
+4
+00:00:18,000 --> 00:00:24,000
+These microscopic liquid bridges create attractive capillary forces.
+
+5
+00:00:24,000 --> 00:00:30,000
+The powder becomes more cohesive and harder to flow.
+
+6
+00:00:30,000 --> 00:00:36,000
+In experiments with fine glass beads, even low moisture contents changed cohesion measurably.
+
+7
+00:00:36,000 --> 00:00:42,000
+The amount of change depends on humidity, particle surfaces, and powder size.
+
+8
+00:00:42,000 --> 00:00:48,000
+This can affect food powders, pharmaceuticals, and industrial handling.
+
+9
+00:00:48,000 --> 00:00:54,000
+It is not just that the powder got wet to the touch.
+
+10
+00:00:54,000 --> 00:01:00,000
+Invisible moisture can change the mechanics of a whole pile.

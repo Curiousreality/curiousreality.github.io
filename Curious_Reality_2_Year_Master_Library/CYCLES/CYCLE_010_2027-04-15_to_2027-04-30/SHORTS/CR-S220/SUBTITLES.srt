@@ -1,0 +1,39 @@
+1
+00:00:00,000 --> 00:00:06,000
+Lake Nyos changed how scientists think about a natural hazard.
+
+2
+00:00:06,000 --> 00:00:12,000
+In 1986, carbon dioxide released from the lake caused more than 1,700 deaths.
+
+3
+00:00:12,000 --> 00:00:18,000
+The gas had been stored dissolved in deep water.
+
+4
+00:00:18,000 --> 00:00:24,000
+The lake surface did not reveal the size of the hidden reservoir.
+
+5
+00:00:24,000 --> 00:00:30,000
+Pressure loss helped the gas escape when deep water rose.
+
+6
+00:00:30,000 --> 00:00:36,000
+The release spread through nearby valleys.
+
+7
+00:00:36,000 --> 00:00:42,000
+Researchers used chemistry, isotopes and depth profiles to understand the event.
+
+8
+00:00:42,000 --> 00:00:48,000
+The exact trigger remains a separate question from the measured gas reservoir.
+
+9
+00:00:48,000 --> 00:00:54,000
+Monitoring now focuses on what instruments reveal below the surface.
+
+10
+00:00:54,000 --> 00:01:00,000
+A calm landscape can still require careful scientific observation.

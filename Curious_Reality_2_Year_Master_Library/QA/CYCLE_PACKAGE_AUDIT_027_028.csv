@@ -1,0 +1,47 @@
+﻿cycle,episode_id,format,title,relationship,required_files_present,required_files_total,visual_rows,visual_rows_expected,scene_cards,scene_expected,image_prompts,video_prompts,srt_blocks,missing_files,result
+27,CR-L027,LONG_FORM,How Can a Gecko Walk on Glass Without Glue?,ANCHOR,13,13,600,600,40,40,40,40,40,,PASS
+27,CR-S573,SHORT,Why Do Geckos Shed Their Skin?,STANDALONE,13,13,60,60,10,10,10,10,10,,PASS
+27,CR-S574,SHORT,How Do Tiny Toe Hairs Create Gecko Grip?,LONG_RELATED,13,13,60,60,10,10,10,10,10,,PASS
+27,CR-S575,SHORT,Why Do Chameleons Change Colour?,STANDALONE,13,13,60,60,10,10,10,10,10,,PASS
+27,CR-S576,SHORT,How Do Tree Frogs Climb Wet Leaves?,STANDALONE,13,13,60,60,10,10,10,10,10,,PASS
+27,CR-S577,SHORT,Why Does Gecko Adhesion Not Need Glue?,LONG_RELATED,13,13,60,60,10,10,10,10,10,,PASS
+27,CR-S578,SHORT,How Can a Beetle Walk on Water?,STANDALONE,13,13,60,60,10,10,10,10,10,,PASS
+27,CR-S579,SHORT,Why Do Geckos Clean Their Feet?,STANDALONE,13,13,60,60,10,10,10,10,10,,PASS
+27,CR-S580,SHORT,What Happens When a Gecko Changes Its Toe Angle?,LONG_RELATED,13,13,60,60,10,10,10,10,10,,PASS
+27,CR-S581,SHORT,How Do Snakes Move Without Legs?,STANDALONE,13,13,60,60,10,10,10,10,10,,PASS
+27,CR-S582,SHORT,Why Do Some Birds Sleep on One Leg?,STANDALONE,13,13,60,60,10,10,10,10,10,,PASS
+27,CR-S583,SHORT,Can Gecko Feet Grip Underwater?,LONG_RELATED,13,13,60,60,10,10,10,10,10,,PASS
+27,CR-S584,SHORT,How Do Octopuses Hold Objects With Their Arms?,STANDALONE,13,13,60,60,10,10,10,10,10,,PASS
+27,CR-S585,SHORT,Why Do Cats Have Rough Tongues?,STANDALONE,13,13,60,60,10,10,10,10,10,,PASS
+27,CR-S586,SHORT,How Do Geckos Release Their Grip So Quickly?,LONG_RELATED,13,13,60,60,10,10,10,10,10,,PASS
+27,CR-S587,SHORT,How Do Starfish Move Without a Brain?,STANDALONE,13,13,60,60,10,10,10,10,10,,PASS
+27,CR-S588,SHORT,Why Do Moths Circle Artificial Lights?,STANDALONE,13,13,60,60,10,10,10,10,10,,PASS
+27,CR-S589,SHORT,Why Are Gecko Toe Pads Covered in Branching Hairs?,LONG_RELATED,13,13,60,60,10,10,10,10,10,,PASS
+27,CR-S590,SHORT,How Do Flies Land Upside Down?,STANDALONE,13,13,60,60,10,10,10,10,10,,PASS
+27,CR-S591,SHORT,Why Can Some Insects Walk on Water?,STANDALONE,13,13,60,60,10,10,10,10,10,,PASS
+27,CR-S592,SHORT,How Does a Gecko Foot Stay Flexible?,LONG_RELATED,13,13,60,60,10,10,10,10,10,,PASS
+27,CR-S593,SHORT,Can Gecko Adhesion Work on Rough Surfaces?,STANDALONE,13,13,60,60,10,10,10,10,10,,PASS
+27,CR-S594,SHORT,Why Do Some Lizards Have Sticky Toe Pads?,STANDALONE,13,13,60,60,10,10,10,10,10,,PASS
+28,CR-L028,LONG_FORM,How Can a Spider Web Be Both Stretchy and Strong?,ANCHOR,13,13,600,600,40,40,40,40,40,,PASS
+28,CR-S595,SHORT,Why Do Spider Webs Shake in the Wind?,STANDALONE,13,13,60,60,10,10,10,10,10,,PASS
+28,CR-S596,SHORT,How Does Dragline Silk Combine Strength and Stretch?,LONG_RELATED,13,13,60,60,10,10,10,10,10,,PASS
+28,CR-S597,SHORT,Why Do Leaves Have Veins?,STANDALONE,13,13,60,60,10,10,10,10,10,,PASS
+28,CR-S598,SHORT,Why Does Dew Form on Thin Threads?,STANDALONE,13,13,60,60,10,10,10,10,10,,PASS
+28,CR-S599,SHORT,What Makes Spider Silk Absorb Energy Before Breaking?,LONG_RELATED,13,13,60,60,10,10,10,10,10,,PASS
+28,CR-S600,SHORT,How Do Spiders Produce Different Kinds of Silk?,STANDALONE,13,13,60,60,10,10,10,10,10,,PASS
+28,CR-S601,SHORT,Why Do Orb Webs Have Radial Lines?,STANDALONE,13,13,60,60,10,10,10,10,10,,PASS
+28,CR-S602,SHORT,How Does a Spider Web Keep Its Shape After Impact?,LONG_RELATED,13,13,60,60,10,10,10,10,10,,PASS
+28,CR-S603,SHORT,Why Do Some Seeds Float Through the Air?,STANDALONE,13,13,60,60,10,10,10,10,10,,PASS
+28,CR-S604,SHORT,How Do Moths Find Flowers at Night?,STANDALONE,13,13,60,60,10,10,10,10,10,,PASS
+28,CR-S605,SHORT,Why Is Spider Silk Protein Folded Into Tiny Crystals?,LONG_RELATED,13,13,60,60,10,10,10,10,10,,PASS
+28,CR-S606,SHORT,How Do Mussels Stick to Wet Rocks?,STANDALONE,13,13,60,60,10,10,10,10,10,,PASS
+28,CR-S607,SHORT,Why Can Some Materials Bounce Back After Stretching?,STANDALONE,13,13,60,60,10,10,10,10,10,,PASS
+28,CR-S608,SHORT,How Can Sticky Silk Catch Prey Without Being a Solid Net?,LONG_RELATED,13,13,60,60,10,10,10,10,10,,PASS
+28,CR-S609,SHORT,Why Do Dragonflies Have Four Wings?,STANDALONE,13,13,60,60,10,10,10,10,10,,PASS
+28,CR-S610,SHORT,How Does a Hummingbird Hover?,STANDALONE,13,13,60,60,10,10,10,10,10,,PASS
+28,CR-S611,SHORT,What Happens When Spider Silk Is Pulled Faster?,LONG_RELATED,13,13,60,60,10,10,10,10,10,,PASS
+28,CR-S612,SHORT,Why Do Bees See Ultraviolet Flower Patterns?,STANDALONE,13,13,60,60,10,10,10,10,10,,PASS
+28,CR-S613,SHORT,How Does a Leaf Roll Water Into Droplets?,STANDALONE,13,13,60,60,10,10,10,10,10,,PASS
+28,CR-S614,SHORT,How Do Spider Web Threads Attach to a Branch?,LONG_RELATED,13,13,60,60,10,10,10,10,10,,PASS
+28,CR-S615,SHORT,Why Do Some Fish Produce Electric Fields?,STANDALONE,13,13,60,60,10,10,10,10,10,,PASS
+28,CR-S616,SHORT,How Does a Snail Build a Shell?,STANDALONE,13,13,60,60,10,10,10,10,10,,PASS

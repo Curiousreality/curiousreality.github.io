@@ -1,0 +1,39 @@
+1
+00:00:00,000 --> 00:00:06,000
+A dragonfly wing is not perfectly flat.
+
+2
+00:00:06,000 --> 00:00:12,000
+Its surface has tiny ridges and valleys.
+
+3
+00:00:12,000 --> 00:00:18,000
+This is called corrugation.
+
+4
+00:00:18,000 --> 00:00:24,000
+The shape changes how the wing resists bending.
+
+5
+00:00:24,000 --> 00:00:30,000
+Veins support the membrane and distribute forces.
+
+6
+00:00:30,000 --> 00:00:36,000
+Some parts stay stiff while other regions can flex.
+
+7
+00:00:36,000 --> 00:00:42,000
+The wing must carry both aerodynamic and inertial loads.
+
+8
+00:00:42,000 --> 00:00:48,000
+Micro-CT and mechanical tests reveal this hidden structure.
+
+9
+00:00:48,000 --> 00:00:54,000
+Corrugation is not just a visual texture.
+
+10
+00:00:54,000 --> 00:01:00,000
+It helps make a light wing mechanically functional.

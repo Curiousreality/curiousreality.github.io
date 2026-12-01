@@ -1,0 +1,6 @@
+# CR-L014 — Thumbnail design
+
+**Concept:** A single premium lithium-ion cell with a restrained, accurate cutaway showing layered electrodes and a thin interface changing over time; no fire or explosion spectacle.
+**Text:** No text preferred. An optional two- or three-word test may be developed only if it improves instant comprehension.
+**Composition:** One dominant object/process, one supporting contextual element, strong depth and mobile-screen readability. Cinematic documentary, photorealistic materials, high contrast, no clutter, no arrow/circle tricks, no logo or watermark.
+**Generation prompt:** 16:9 premium photorealistic Curious Reality Natural Discovery documentary thumbnail. A single premium lithium-ion cell with a restrained, accurate cutaway showing layered electrodes and a thin interface changing over time; no fire or explosion spectacle.. Precisely rendered single lithium-ion battery cell shown as a real industrial object with a restrained, accurate cross-section inset of layered electrodes and separator. Dramatic but physically plausible directional light, charcoal/forest-green background, warm ivory highlights, clear focal silhouette, crisp material texture, controlled negative space, visually intelligible at mobile size. No fantasy electricity, flames, explosion, excessive text, arrows, circles, logos, watermark or fake branding.

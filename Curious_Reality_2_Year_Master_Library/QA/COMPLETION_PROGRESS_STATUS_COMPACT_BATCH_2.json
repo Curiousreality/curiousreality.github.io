@@ -1,0 +1,25 @@
+{
+  "snapshot_date": "2026-12-01",
+  "target": {
+    "long_form": 49,
+    "shorts": 1096,
+    "total": 1145
+  },
+  "completed": {
+    "long_form": 44,
+    "shorts": 968,
+    "total": 1012,
+    "total_percent": 88.38
+  },
+  "remaining": {
+    "long_form": 5,
+    "shorts": 128,
+    "total": 133
+  },
+  "full_detail_packages": 805,
+  "compact_packages": 207,
+  "full_detail_visual_rows": 67200,
+  "compact_visual_scenes": 1710,
+  "schedule_short_slots_existing": 1072,
+  "bonus_short_ids_unassigned": 24
+}

@@ -1,0 +1,39 @@
+1
+00:00:00,000 --> 00:00:06,000
+Carbon dioxide can enter lake water from deep underground.
+
+2
+00:00:06,000 --> 00:00:12,000
+In volcanic regions, gas may move through fractures and groundwater.
+
+3
+00:00:12,000 --> 00:00:18,000
+When it reaches deep water, pressure can keep much of it dissolved.
+
+4
+00:00:18,000 --> 00:00:24,000
+If the lake is strongly layered, the gas-rich water may not reach the surface.
+
+5
+00:00:24,000 --> 00:00:30,000
+New gas can continue entering from below.
+
+6
+00:00:30,000 --> 00:00:36,000
+Over time, the deep layer can become enriched in carbon dioxide.
+
+7
+00:00:36,000 --> 00:00:42,000
+This requires a particular geological and limnological setting.
+
+8
+00:00:42,000 --> 00:00:48,000
+Most lakes do not have this combination of conditions.
+
+9
+00:00:48,000 --> 00:00:54,000
+Measurements at depth are needed to identify it.
+
+10
+00:00:54,000 --> 00:01:00,000
+The surface alone cannot reveal how much gas is dissolved far below.

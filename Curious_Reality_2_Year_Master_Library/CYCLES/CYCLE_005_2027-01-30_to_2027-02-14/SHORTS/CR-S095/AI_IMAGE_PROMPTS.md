@@ -1,0 +1,31 @@
+# CR-S095 — AI image prompts
+
+### Scene 01
+SCENE 01 | 16:9 landscape. Premium Curious Reality cinematic documentary frame. Depict A quiet wet sand flat appears solid at the surface. The idea being explained is: Quicksand can look like solid ground until the grains are disturbed. Use physically faithful grain sizes, gravity, collisions, friction, fluid/air behaviour and natural scale. Controlled composition, tactile macro detail or wide environmental shot as appropriate, realistic light and materials. Scientific reconstructions must read as explanatory CGI, not real microscopy. No text, UI, arrows, logo, watermark, or decorative labels.
+
+### Scene 02
+SCENE 02 | 16:9 landscape. Premium Curious Reality cinematic documentary frame. Depict A close-up reveals a loose sand-water mixture. The idea being explained is: It is usually sand mixed with water in a loose, unstable arrangement. Use physically faithful grain sizes, gravity, collisions, friction, fluid/air behaviour and natural scale. Controlled composition, tactile macro detail or wide environmental shot as appropriate, realistic light and materials. Scientific reconstructions must read as explanatory CGI, not real microscopy. No text, UI, arrows, logo, watermark, or decorative labels.
+
+### Scene 03
+SCENE 03 | 16:9 landscape. Premium Curious Reality cinematic documentary frame. Depict A foot presses gently into the unstable surface in a controlled demonstration. The idea being explained is: The grains support one another through a network of contacts. Use physically faithful grain sizes, gravity, collisions, friction, fluid/air behaviour and natural scale. Controlled composition, tactile macro detail or wide environmental shot as appropriate, realistic light and materials. Scientific reconstructions must read as explanatory CGI, not real microscopy. No text, UI, arrows, logo, watermark, or decorative labels.
+
+### Scene 04
+SCENE 04 | 16:9 landscape. Premium Curious Reality cinematic documentary frame. Depict The grain contact network rearranges and the sample loses stiffness. The idea being explained is: When the mixture is disturbed, that contact network can lose strength. Use physically faithful grain sizes, gravity, collisions, friction, fluid/air behaviour and natural scale. Controlled composition, tactile macro detail or wide environmental shot as appropriate, realistic light and materials. Scientific reconstructions must read as explanatory CGI, not real microscopy. No text, UI, arrows, logo, watermark, or decorative labels.
+
+### Scene 05
+SCENE 05 | 16:9 landscape. Premium Curious Reality cinematic documentary frame. Depict Water and grains move together as the sample flows. The idea being explained is: The sand may behave more like a dense fluid for a time. Use physically faithful grain sizes, gravity, collisions, friction, fluid/air behaviour and natural scale. Controlled composition, tactile macro detail or wide environmental shot as appropriate, realistic light and materials. Scientific reconstructions must read as explanatory CGI, not real microscopy. No text, UI, arrows, logo, watermark, or decorative labels.
+
+### Scene 06
+SCENE 06 | 16:9 landscape. Premium Curious Reality cinematic documentary frame. Depict A transparent box shows pore water between the grains. The idea being explained is: This is a form of liquefaction under stress. Use physically faithful grain sizes, gravity, collisions, friction, fluid/air behaviour and natural scale. Controlled composition, tactile macro detail or wide environmental shot as appropriate, realistic light and materials. Scientific reconstructions must read as explanatory CGI, not real microscopy. No text, UI, arrows, logo, watermark, or decorative labels.
+
+### Scene 07
+SCENE 07 | 16:9 landscape. Premium Curious Reality cinematic documentary frame. Depict A buoyancy comparison shows a submerged object supported in dense mixture. The idea being explained is: It can be difficult to move through, but it is not a bottomless pit. Use physically faithful grain sizes, gravity, collisions, friction, fluid/air behaviour and natural scale. Controlled composition, tactile macro detail or wide environmental shot as appropriate, realistic light and materials. Scientific reconstructions must read as explanatory CGI, not real microscopy. No text, UI, arrows, logo, watermark, or decorative labels.
+
+### Scene 08
+SCENE 08 | 16:9 landscape. Premium Curious Reality cinematic documentary frame. Depict A person remains partially supported at the surface, not disappearing. The idea being explained is: Buoyancy limits how far a person can sink in ordinary quicksand. Use physically faithful grain sizes, gravity, collisions, friction, fluid/air behaviour and natural scale. Controlled composition, tactile macro detail or wide environmental shot as appropriate, realistic light and materials. Scientific reconstructions must read as explanatory CGI, not real microscopy. No text, UI, arrows, logo, watermark, or decorative labels.
+
+### Scene 09
+SCENE 09 | 16:9 landscape. Premium Curious Reality cinematic documentary frame. Depict A safety-focused wide shot shows a cautious observer keeping distance. The idea being explained is: The danger is being trapped and struggling, not being swallowed whole. Use physically faithful grain sizes, gravity, collisions, friction, fluid/air behaviour and natural scale. Controlled composition, tactile macro detail or wide environmental shot as appropriate, realistic light and materials. Scientific reconstructions must read as explanatory CGI, not real microscopy. No text, UI, arrows, logo, watermark, or decorative labels.
+
+### Scene 10
+SCENE 10 | 16:9 landscape. Premium Curious Reality cinematic documentary frame. Depict Final cutaway reveals the changing load path between grains and water. The idea being explained is: The ground changes because water and grains share the load. Use physically faithful grain sizes, gravity, collisions, friction, fluid/air behaviour and natural scale. Controlled composition, tactile macro detail or wide environmental shot as appropriate, realistic light and materials. Scientific reconstructions must read as explanatory CGI, not real microscopy. No text, UI, arrows, logo, watermark, or decorative labels.

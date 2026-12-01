@@ -1,0 +1,39 @@
+1
+00:00:00,000 --> 00:00:06,000
+A hummingbird wing cannot stop instantly at the end of a stroke.
+
+2
+00:00:06,000 --> 00:00:12,000
+It has mass, and that mass must be redirected.
+
+3
+00:00:12,000 --> 00:00:18,000
+Flight muscles begin preparing before the wing reaches the reversal.
+
+4
+00:00:18,000 --> 00:00:24,000
+The pectoralis and supracoracoideus coordinate opposite parts of the cycle.
+
+5
+00:00:24,000 --> 00:00:30,000
+Researchers found early muscle activation around stroke reversal.
+
+6
+00:00:30,000 --> 00:00:36,000
+Elastic structures can store and return some energy.
+
+7
+00:00:36,000 --> 00:00:42,000
+The process is active muscle control, not a passive spring alone.
+
+8
+00:00:42,000 --> 00:00:48,000
+The wing then accelerates in the opposite direction.
+
+9
+00:00:48,000 --> 00:00:54,000
+This happens repeatedly throughout hovering.
+
+10
+00:00:54,000 --> 00:01:00,000
+The reversal is one of the hidden costs of rapid flight.

@@ -1,0 +1,16 @@
+# CR-S801 — Motion graphics
+
+**Core mechanism:** Do Solar Sails Need Rocket Fuel? explained through propellantless thrust after deployment. The package separates the established physical mechanism from limits and mission-specific conditions.
+**Style:** Natural Discovery, Official Palette D (Warm Ivory #F2F0E6; Deep Forest Green #183F35; Natural Green #4F7860; Earthy Orange #DC813F; Charcoal #292B27; Warm Sand #B69A71; Deep Brown #292622)
+**Rule:** diagrams explain evidence; no decorative HUDs or unsupported data. Label all conceptual models as visualizations.
+
+- Scene 01: Do Solar Sails Need Rocket Fuel? explained through propellantless thrust after deployment. The package separates the established physical mechanism from limits and mission-specific conditions.; use restrained labels, clear scale and physically meaningful vectors.
+- Scene 02: Do Solar Sails Need Rocket Fuel? explained through propellantless thrust after deployment. The package separates the established physical mechanism from limits and mission-specific conditions.; use restrained labels, clear scale and physically meaningful vectors.
+- Scene 03: Do Solar Sails Need Rocket Fuel? explained through propellantless thrust after deployment. The package separates the established physical mechanism from limits and mission-specific conditions.; use restrained labels, clear scale and physically meaningful vectors.
+- Scene 04: Do Solar Sails Need Rocket Fuel? explained through propellantless thrust after deployment. The package separates the established physical mechanism from limits and mission-specific conditions.; use restrained labels, clear scale and physically meaningful vectors.
+- Scene 05: Do Solar Sails Need Rocket Fuel? explained through propellantless thrust after deployment. The package separates the established physical mechanism from limits and mission-specific conditions.; use restrained labels, clear scale and physically meaningful vectors.
+- Scene 06: Do Solar Sails Need Rocket Fuel? explained through propellantless thrust after deployment. The package separates the established physical mechanism from limits and mission-specific conditions.; use restrained labels, clear scale and physically meaningful vectors.
+- Scene 07: Do Solar Sails Need Rocket Fuel? explained through propellantless thrust after deployment. The package separates the established physical mechanism from limits and mission-specific conditions.; use restrained labels, clear scale and physically meaningful vectors.
+- Scene 08: Do Solar Sails Need Rocket Fuel? explained through propellantless thrust after deployment. The package separates the established physical mechanism from limits and mission-specific conditions.; use restrained labels, clear scale and physically meaningful vectors.
+- Scene 09: Do Solar Sails Need Rocket Fuel? explained through propellantless thrust after deployment. The package separates the established physical mechanism from limits and mission-specific conditions.; use restrained labels, clear scale and physically meaningful vectors.
+- Scene 10: Do Solar Sails Need Rocket Fuel? explained through propellantless thrust after deployment. The package separates the established physical mechanism from limits and mission-specific conditions.; use restrained labels, clear scale and physically meaningful vectors.

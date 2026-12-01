@@ -1,0 +1,39 @@
+1
+00:00:00,000 --> 00:00:06,000
+The sensor needs conductive electrodes without hiding the display.
+
+2
+00:00:06,000 --> 00:00:12,000
+Transparent conductive materials solve that engineering problem.
+
+3
+00:00:12,000 --> 00:00:18,000
+Indium tin oxide is one widely used option.
+
+4
+00:00:18,000 --> 00:00:24,000
+It conducts electricity while allowing much visible light through.
+
+5
+00:00:24,000 --> 00:00:30,000
+The electrode pattern is designed to limit visible obstruction.
+
+6
+00:00:30,000 --> 00:00:36,000
+Other sensor constructions use different conductors or geometries.
+
+7
+00:00:36,000 --> 00:00:42,000
+The correct choice depends on performance and manufacturing constraints.
+
+8
+00:00:42,000 --> 00:00:48,000
+Conductivity and transparency must be balanced.
+
+9
+00:00:48,000 --> 00:00:54,000
+The invisible sensor is a material engineering achievement.
+
+10
+00:00:54,000 --> 00:01:00,000
+The display remains visible because the conductor is optically transparent.

@@ -1,0 +1,46 @@
+﻿cycle,package_id,format,title,required_files,missing_files,visual_rows,expected_visual_rows,status,relationship
+34,CR-S727,short,What Makes a Root Grow Downward?,13,,60,60,PASS,STANDALONE
+34,CR-S728,short,What Are Statoliths Inside a Plant Cell?,13,,60,60,PASS,LONG_RELATED
+34,CR-S729,short,Why Does a Shoot Grow Up While a Root Grows Down?,13,,60,60,PASS,STANDALONE
+34,CR-S730,short,How Does Auxin Help a Plant Bend?,13,,60,60,PASS,STANDALONE
+34,CR-S731,short,Where Does a Root Sense Gravity?,13,,60,60,PASS,LONG_RELATED
+34,CR-S732,short,Why Do Roots Bend Within Minutes of Being Turned?,13,,60,60,PASS,STANDALONE
+34,CR-S733,short,Why Does a Root Cap Matter?,13,,60,60,PASS,STANDALONE
+34,CR-S734,short,Do Shoots Sense Gravity in the Same Cells as Roots?,13,,60,60,PASS,LONG_RELATED
+34,CR-S735,short,What Happens to Roots in Microgravity?,13,,60,60,PASS,STANDALONE
+34,CR-S736,short,Can a Root Grow Toward Water Instead of Down?,13,,60,60,PASS,STANDALONE
+34,CR-S737,short,Why Do Plant Stems Bend Toward a Window?,13,,60,60,PASS,LONG_RELATED
+34,CR-S738,short,What Is a Plant’s Gravitropic Set-Point Angle?,13,,60,60,PASS,STANDALONE
+34,CR-S739,short,Do Seeds Need Gravity to Germinate?,13,,60,60,PASS,STANDALONE
+34,CR-S740,short,Why Do Roots Usually Grow Away From Light?,13,,60,60,PASS,LONG_RELATED
+34,CR-S741,short,Can a Plant Straighten After It Bends?,13,,60,60,PASS,STANDALONE
+34,CR-S742,short,Why Do Roots Have a Root Cap?,13,,60,60,PASS,STANDALONE
+34,CR-S743,short,What Are PIN Proteins Doing in a Root?,13,,60,60,PASS,LONG_RELATED
+34,CR-S744,short,Why Does a Root Bend Differently From a Stem?,13,,60,60,PASS,STANDALONE
+34,CR-S745,short,How Do Scientists Test Gravity Sensing in Plants?,13,,60,60,PASS,STANDALONE
+34,CR-S746,short,Can a Seedling Tell Up From Down Without Eyes?,13,,60,60,PASS,LONG_RELATED
+34,CR-S747,short,Why Do Roots Branch Instead of Growing as One Long Taproot?,13,,60,60,PASS,STANDALONE
+34,CR-S748,short,Why Does a Root Keep Its Tip at the Front?,13,,60,60,PASS,STANDALONE
+34,CR-L034,long,How Does a Seed Know Which Way Is Down?,13,,600,600,PASS,ANCHOR
+34,CR-S727,short,What Makes a Root Grow Downward?,13,,60,60,PASS,STANDALONE
+34,CR-S728,short,What Are Statoliths Inside a Plant Cell?,13,,60,60,PASS,LONG_RELATED
+34,CR-S729,short,Why Does a Shoot Grow Up While a Root Grows Down?,13,,60,60,PASS,STANDALONE
+34,CR-S730,short,How Does Auxin Help a Plant Bend?,13,,60,60,PASS,STANDALONE
+34,CR-S731,short,Where Does a Root Sense Gravity?,13,,60,60,PASS,LONG_RELATED
+34,CR-S732,short,Why Do Roots Bend Within Minutes of Being Turned?,13,,60,60,PASS,STANDALONE
+34,CR-S733,short,Why Does a Root Cap Matter?,13,,60,60,PASS,STANDALONE
+34,CR-S734,short,Do Shoots Sense Gravity in the Same Cells as Roots?,13,,60,60,PASS,LONG_RELATED
+34,CR-S735,short,What Happens to Roots in Microgravity?,13,,60,60,PASS,STANDALONE
+34,CR-S736,short,Can a Root Grow Toward Water Instead of Down?,13,,60,60,PASS,STANDALONE
+34,CR-S737,short,Why Do Plant Stems Bend Toward a Window?,13,,60,60,PASS,LONG_RELATED
+34,CR-S738,short,What Is a Plant’s Gravitropic Set-Point Angle?,13,,60,60,PASS,STANDALONE
+34,CR-S739,short,Do Seeds Need Gravity to Germinate?,13,,60,60,PASS,STANDALONE
+34,CR-S740,short,Why Do Roots Usually Grow Away From Light?,13,,60,60,PASS,LONG_RELATED
+34,CR-S741,short,Can a Plant Straighten After It Bends?,13,,60,60,PASS,STANDALONE
+34,CR-S742,short,Why Do Roots Have a Root Cap?,13,,60,60,PASS,STANDALONE
+34,CR-S743,short,What Are PIN Proteins Doing in a Root?,13,,60,60,PASS,LONG_RELATED
+34,CR-S744,short,Why Does a Root Bend Differently From a Stem?,13,,60,60,PASS,STANDALONE
+34,CR-S745,short,How Do Scientists Test Gravity Sensing in Plants?,13,,60,60,PASS,STANDALONE
+34,CR-S746,short,Can a Seedling Tell Up From Down Without Eyes?,13,,60,60,PASS,LONG_RELATED
+34,CR-S747,short,Why Do Roots Branch Instead of Growing as One Long Taproot?,13,,60,60,PASS,STANDALONE
+34,CR-S748,short,Why Does a Root Keep Its Tip at the Front?,13,,60,60,PASS,STANDALONE

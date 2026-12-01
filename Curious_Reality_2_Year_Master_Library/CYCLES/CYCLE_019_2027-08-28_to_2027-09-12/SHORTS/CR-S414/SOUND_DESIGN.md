@@ -1,0 +1,1 @@
+Narration-led. Subtle real device handling, tap or network-equipment ambience where justified. No continuous music requirement. No fake electric zaps, modem nostalgia sounds, artificial alarms or data sonification presented as real.

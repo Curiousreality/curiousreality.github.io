@@ -1,0 +1,39 @@
+1
+00:00:00,000 --> 00:00:06,000
+A crystal repeats its atomic pattern, like a grid extending in three dimensions.
+
+2
+00:00:06,000 --> 00:00:12,000
+Most window glass does not.
+
+3
+00:00:12,000 --> 00:00:18,000
+Its atoms still have neighbors and local structure, but no long-range repeating lattice.
+
+4
+00:00:18,000 --> 00:00:24,000
+That makes glass amorphous, not an empty or completely random jumble.
+
+5
+00:00:24,000 --> 00:00:30,000
+The pattern becomes irregular over longer distances, while the material remains densely connected.
+
+6
+00:00:30,000 --> 00:00:36,000
+That network can resist shear and keep a window’s shape.
+
+7
+00:00:36,000 --> 00:00:42,000
+Disorder is about atomic arrangement, not whether the object behaves like a solid.
+
+8
+00:00:42,000 --> 00:00:48,000
+A glass can be mechanically solid without being crystalline.
+
+9
+00:00:48,000 --> 00:00:54,000
+This is why transparent panes can be rigid, even when their atoms are not lined up.
+
+10
+00:00:54,000 --> 00:01:00,000
+The surprise is that order is not the only route to solidity.

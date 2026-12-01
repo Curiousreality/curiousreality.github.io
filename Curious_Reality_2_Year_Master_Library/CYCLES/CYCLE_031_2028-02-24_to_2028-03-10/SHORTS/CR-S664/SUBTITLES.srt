@@ -1,0 +1,39 @@
+1
+00:00:00,000 --> 00:00:06,000
+An MRI image is assembled from many measurements.
+
+2
+00:00:06,000 --> 00:00:12,000
+Those measurements assume the anatomy stays in a consistent position.
+
+3
+00:00:12,000 --> 00:00:18,000
+If you move, data may describe different positions.
+
+4
+00:00:18,000 --> 00:00:24,000
+The mismatch can create blur, ghosting or misregistration.
+
+5
+00:00:24,000 --> 00:00:30,000
+Even small motion can matter for some sequences.
+
+6
+00:00:30,000 --> 00:00:36,000
+Breathing and heartbeat can also create predictable motion.
+
+7
+00:00:36,000 --> 00:00:42,000
+Scanners use timing strategies or correction methods in some exams.
+
+8
+00:00:42,000 --> 00:00:48,000
+But those methods cannot eliminate every motion problem.
+
+9
+00:00:48,000 --> 00:00:54,000
+Staying comfortably still helps the data match the anatomy.
+
+10
+00:00:54,000 --> 00:01:00,000
+The machine is mapping a moving body, so motion changes the map.

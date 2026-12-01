@@ -1,0 +1,39 @@
+1
+00:00:00,000 --> 00:00:06,000
+Why Is the Rising Moon Orange — the surprising part is easier to miss than it looks.
+
+2
+00:00:06,000 --> 00:00:12,000
+The key mechanism is Longer atmospheric path scatters shorter wavelengths more strongly..
+
+3
+00:00:12,000 --> 00:00:18,000
+Moonlight travels through more atmosphere when the Moon is low.
+
+4
+00:00:18,000 --> 00:00:24,000
+More blue light is scattered out of the direct path.
+
+5
+00:00:24,000 --> 00:00:30,000
+The remaining light appears warmer or more reddish.
+
+6
+00:00:30,000 --> 00:00:36,000
+It is more specific than the idea that Orange colour proves the Moon is hotter or closer..
+
+7
+00:00:36,000 --> 00:00:42,000
+Dust and aerosols can deepen the colour.
+
+8
+00:00:42,000 --> 00:00:48,000
+When the relevant condition changes, the result can change too.
+
+9
+00:00:48,000 --> 00:00:54,000
+That is why researchers separate the mechanism from the conditions under which it was measured.
+
+10
+00:00:54,000 --> 00:01:00,000
+Once you see Longer atmospheric path scatters shorter wavelengths more strongly., the original question makes much more sense.

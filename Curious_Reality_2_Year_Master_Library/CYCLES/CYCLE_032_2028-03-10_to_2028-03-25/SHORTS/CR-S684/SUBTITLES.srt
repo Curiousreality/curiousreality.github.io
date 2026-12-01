@@ -1,0 +1,39 @@
+1
+00:00:00,000 --> 00:00:06,000
+Inside many ultrasound probes are piezoelectric elements.
+
+2
+00:00:06,000 --> 00:00:12,000
+An electrical pulse makes the material deform slightly.
+
+3
+00:00:12,000 --> 00:00:18,000
+That movement launches a pressure wave into tissue.
+
+4
+00:00:18,000 --> 00:00:24,000
+The same material reacts when an echo returns.
+
+5
+00:00:24,000 --> 00:00:30,000
+The returning pressure creates a small voltage.
+
+6
+00:00:30,000 --> 00:00:36,000
+The machine converts that voltage into digital data.
+
+7
+00:00:36,000 --> 00:00:42,000
+One component can help transmit and receive.
+
+8
+00:00:42,000 --> 00:00:48,000
+The process repeats thousands of times.
+
+9
+00:00:48,000 --> 00:00:54,000
+The probe is both speaker and microphone.
+
+10
+00:00:54,000 --> 00:01:00,000
+Its hidden crystal-like material makes the image possible.

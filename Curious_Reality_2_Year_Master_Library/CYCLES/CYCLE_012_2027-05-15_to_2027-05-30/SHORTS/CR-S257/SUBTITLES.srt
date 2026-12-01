@@ -1,0 +1,39 @@
+1
+00:00:00,000 --> 00:00:06,000
+A hummingbird is tiny, but its energy use is not.
+
+2
+00:00:06,000 --> 00:00:12,000
+Hovering flight can require very high metabolic power for its size.
+
+3
+00:00:12,000 --> 00:00:18,000
+Nectar provides sugars that can be used during active periods.
+
+4
+00:00:18,000 --> 00:00:24,000
+The bird must replace the energy it spends.
+
+5
+00:00:24,000 --> 00:00:30,000
+Extra energy can be stored as fat.
+
+6
+00:00:30,000 --> 00:00:36,000
+At night, it cannot keep visiting flowers.
+
+7
+00:00:36,000 --> 00:00:42,000
+That creates a problem for a small warm-blooded animal.
+
+8
+00:00:42,000 --> 00:00:48,000
+Food availability, temperature and activity all matter.
+
+9
+00:00:48,000 --> 00:00:54,000
+A hummingbird’s day is organized around both feeding and flight.
+
+10
+00:00:54,000 --> 00:01:00,000
+Frequent nectar visits are part of its energy budget.

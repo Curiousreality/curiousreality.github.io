@@ -1,0 +1,39 @@
+1
+00:00:00,000 --> 00:00:06,000
+A brine pool can look like a quiet lake, but its chemistry can be hostile.
+
+2
+00:00:06,000 --> 00:00:12,000
+The salt concentration may be far above normal seawater.
+
+3
+00:00:12,000 --> 00:00:18,000
+That changes the balance of water and ions across an animal’s cells.
+
+4
+00:00:18,000 --> 00:00:24,000
+Many animals cannot maintain normal cell function in such conditions.
+
+5
+00:00:24,000 --> 00:00:30,000
+Some pools are also low in dissolved oxygen or contain toxic compounds.
+
+6
+00:00:30,000 --> 00:00:36,000
+The exact hazards differ from one brine to another.
+
+7
+00:00:36,000 --> 00:00:42,000
+That does not mean every organism is absent.
+
+8
+00:00:42,000 --> 00:00:48,000
+Microbes adapted to extreme chemistry may live there or at the interface.
+
+9
+00:00:48,000 --> 00:00:54,000
+Larger animals often gather near the edge rather than inside the densest brine.
+
+10
+00:00:54,000 --> 00:01:00,000
+The boundary can be a biological border as well as a physical one.

@@ -1,0 +1,39 @@
+1
+00:00:00,000 --> 00:00:06,000
+An MRI scanner does not have to excite the whole body at once.
+
+2
+00:00:06,000 --> 00:00:12,000
+A slice-selection gradient makes resonance frequency vary with position.
+
+3
+00:00:12,000 --> 00:00:18,000
+The RF pulse is limited to a frequency band.
+
+4
+00:00:18,000 --> 00:00:24,000
+Only a corresponding range of positions is excited strongly.
+
+5
+00:00:24,000 --> 00:00:30,000
+That range forms a slice.
+
+6
+00:00:30,000 --> 00:00:36,000
+Change the pulse frequency or gradient and the slice shifts.
+
+7
+00:00:36,000 --> 00:00:42,000
+Stack many slices to cover a volume.
+
+8
+00:00:42,000 --> 00:00:48,000
+The patient does not need to move between each slice.
+
+9
+00:00:48,000 --> 00:00:54,000
+The gradients create the spatial address.
+
+10
+00:00:54,000 --> 00:01:00,000
+A slice is selected by physics, not by cutting into the body.

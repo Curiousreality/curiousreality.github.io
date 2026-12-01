@@ -1,0 +1,39 @@
+1
+00:00:00,000 --> 00:00:06,000
+The skull makes conventional ultrasound brain imaging difficult in adults.
+
+2
+00:00:06,000 --> 00:00:12,000
+Bone strongly attenuates and distorts the beam.
+
+3
+00:00:12,000 --> 00:00:18,000
+Much of the sound is reflected or absorbed.
+
+4
+00:00:18,000 --> 00:00:24,000
+A useful signal may not reach deep brain structures.
+
+5
+00:00:24,000 --> 00:00:30,000
+Some neonatal examinations use open fontanelles as acoustic windows.
+
+6
+00:00:30,000 --> 00:00:36,000
+Specialized transcranial methods exist but have limitations.
+
+7
+00:00:36,000 --> 00:00:42,000
+The skull is not a transparent window to ultrasound.
+
+8
+00:00:42,000 --> 00:00:48,000
+The acoustic path determines what can be seen.
+
+9
+00:00:48,000 --> 00:00:54,000
+A different access route changes the possibilities.
+
+10
+00:00:54,000 --> 00:01:00,000
+Ultrasound depends on a path for sound to travel and return.

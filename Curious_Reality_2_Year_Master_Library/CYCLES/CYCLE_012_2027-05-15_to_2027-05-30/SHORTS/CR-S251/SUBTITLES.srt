@@ -1,0 +1,39 @@
+1
+00:00:00,000 --> 00:00:06,000
+A hummingbird’s wings beat too quickly for ordinary vision to resolve.
+
+2
+00:00:06,000 --> 00:00:12,000
+But there is no single wingbeat number for every hummingbird.
+
+3
+00:00:12,000 --> 00:00:18,000
+Frequency differs among species and flight tasks.
+
+4
+00:00:18,000 --> 00:00:24,000
+Body size, wing shape and flight conditions all matter.
+
+5
+00:00:24,000 --> 00:00:30,000
+High-speed cameras can count cycles directly.
+
+6
+00:00:30,000 --> 00:00:36,000
+Researchers also measure how the wing moves within each cycle.
+
+7
+00:00:36,000 --> 00:00:42,000
+Frequency alone does not explain lift.
+
+8
+00:00:42,000 --> 00:00:48,000
+Stroke amplitude and angle of attack matter too.
+
+9
+00:00:48,000 --> 00:00:54,000
+A bird may change its wing path without a dramatic frequency change.
+
+10
+00:00:54,000 --> 00:01:00,000
+The full kinematics tell the real story.

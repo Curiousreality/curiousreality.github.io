@@ -1,0 +1,39 @@
+1
+00:00:00,000 --> 00:00:06,000
+A request and its reply do not have to use the same path.
+
+2
+00:00:06,000 --> 00:00:12,000
+Each network makes its own forwarding and routing decisions.
+
+3
+00:00:12,000 --> 00:00:18,000
+BGP policy is configured independently at each Autonomous System.
+
+4
+00:00:18,000 --> 00:00:24,000
+The return destination may match different preferred routes.
+
+5
+00:00:24,000 --> 00:00:30,000
+This creates an asymmetric path.
+
+6
+00:00:30,000 --> 00:00:36,000
+It can affect latency and troubleshooting.
+
+7
+00:00:36,000 --> 00:00:42,000
+Firewalls may also treat asymmetric flows differently.
+
+8
+00:00:42,000 --> 00:00:48,000
+A single traceroute in one direction cannot reveal the reverse path.
+
+9
+00:00:48,000 --> 00:00:54,000
+The internet is distributed, not a single two-way road.
+
+10
+00:00:54,000 --> 00:01:00,000
+Packets can travel out and back through different networks.

@@ -1,0 +1,39 @@
+1
+00:00:00,000 --> 00:00:06,000
+Stars look as if they blink, but most are not flickering on their own.
+
+2
+00:00:06,000 --> 00:00:12,000
+Their light travels through layers of Earth’s atmosphere before reaching you.
+
+3
+00:00:12,000 --> 00:00:18,000
+Air at different temperatures bends the light by slightly different amounts.
+
+4
+00:00:18,000 --> 00:00:24,000
+As those layers shift, the path into your eye changes.
+
+5
+00:00:24,000 --> 00:00:30,000
+A star is so far away that it appears almost like a point.
+
+6
+00:00:30,000 --> 00:00:36,000
+Small changes in its light path become visible as rapid brightness variations.
+
+7
+00:00:36,000 --> 00:00:42,000
+The effect is called atmospheric scintillation.
+
+8
+00:00:42,000 --> 00:00:48,000
+A planet usually appears steadier because its tiny disk averages out some fluctuations.
+
+9
+00:00:48,000 --> 00:00:54,000
+Stars near the horizon often twinkle more because their light crosses more atmosphere.
+
+10
+00:00:54,000 --> 00:01:00,000
+The star is steady; the air is doing the flickering.

@@ -1,0 +1,39 @@
+1
+00:00:00,000 --> 00:00:06,000
+A hummingbird wingbeat is not controlled by a muscle that simply switches on and off.
+
+2
+00:00:06,000 --> 00:00:12,000
+The two main flight muscles have different roles.
+
+3
+00:00:12,000 --> 00:00:18,000
+The pectoralis powers the downstroke.
+
+4
+00:00:18,000 --> 00:00:24,000
+The supracoracoideus contributes to the upstroke.
+
+5
+00:00:24,000 --> 00:00:30,000
+Their activation is timed around the movement of the wing.
+
+6
+00:00:30,000 --> 00:00:36,000
+A 2018 study measured force and muscle activity within each cycle.
+
+7
+00:00:36,000 --> 00:00:42,000
+It found activation ahead of stroke reversal.
+
+8
+00:00:42,000 --> 00:00:48,000
+That timing helps manage wing inertia and elastic recoil.
+
+9
+00:00:48,000 --> 00:00:54,000
+The muscle system must work with the wing’s physical motion.
+
+10
+00:00:54,000 --> 00:01:00,000
+Hovering depends on timing as much as strength.

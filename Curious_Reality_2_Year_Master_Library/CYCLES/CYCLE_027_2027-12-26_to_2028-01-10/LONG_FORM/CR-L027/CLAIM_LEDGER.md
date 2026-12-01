@@ -1,0 +1,10 @@
+| Claim | Classification | Boundary / source |
+|---|---|---|
+| Gecko toe pads contain dense arrays of setae that branch into smaller terminal spatulae. | FACT / CONTEXT-BOUND | Autumn et al. (2002), Evidence for van der Waals adhesion in gecko setae, PNAS 99(19):12252–12256 — see source register; retain study scope. |
+| Experiments support van der Waals interactions as the primary mechanism for dry adhesion of tested gecko setae; suction is not the general explanation. | FACT / CONTEXT-BOUND | Autumn et al. (2000), Adhesive force of a single gecko foot-hair, Nature 405:681–685 — see source register; retain study scope. |
+| Terminal setae allow many close contacts whose adhesive contributions can sum across a toe pad. | FACT / CONTEXT-BOUND | Hansen & Autumn (2005), Evidence for self-cleaning in gecko setae, PNAS 102(2):385–389 — see source register; retain study scope. |
+| Gecko adhesion and friction depend on toe geometry, shear and direction of loading. | FACT / CONTEXT-BOUND | Autumn et al. (2006), Adhesion and friction in gecko toe attachment and detachment, PNAS 103(49):19320–19325 — see source register; retain study scope. |
+| Controlled peeling of the toe pad supports rapid, reversible detachment. | FACT / CONTEXT-BOUND | Higham et al. (2014), Gecko Adhesion as a Model System for Integrative Biology, Annual Review of Ecology, Evolution, and Systematics 45:229–250 — see source register; retain study scope. |
+| Experiments have shown recovery of adhesion after contamination under specific test conditions. | FACT / CONTEXT-BOUND | A molecular dynamics study of humidity and gecko adhesion (2022) — see source register; retain study scope. |
+| Surface roughness, contamination, humidity and wetness can influence performance. | FACT / CONTEXT-BOUND | A molecular dynamics study of humidity and gecko adhesion (2022) — see source register; retain study scope. |
+| Gecko species and toe-pad structures vary; findings from one species or surface must not be generalized universally. | FACT / CONTEXT-BOUND | A molecular dynamics study of humidity and gecko adhesion (2022) — see source register; retain study scope. |

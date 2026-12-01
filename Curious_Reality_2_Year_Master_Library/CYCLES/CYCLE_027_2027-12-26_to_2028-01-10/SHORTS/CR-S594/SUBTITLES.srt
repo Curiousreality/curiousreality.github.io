@@ -1,0 +1,39 @@
+1
+00:00:00,000 --> 00:00:06,000
+Evolutionary convergence and diversity. Several lizard lineages evolved toe-pad structures for climbing, but their structures are not identical.
+
+2
+00:00:06,000 --> 00:00:12,000
+The key is not a single trick; it is evolutionary convergence and diversity.
+
+3
+00:00:12,000 --> 00:00:18,000
+Several lizard lineages evolved toe-pad structures for climbing, but their structures are not identical.
+
+4
+00:00:18,000 --> 00:00:24,000
+A closer view of the structure shows how the mechanism works at the relevant scale.
+
+5
+00:00:24,000 --> 00:00:30,000
+Gecko-specific setae results cannot be generalized to every lizard.
+
+6
+00:00:30,000 --> 00:00:36,000
+A comparison with a different condition reveals where the explanation applies and where it does not.
+
+7
+00:00:36,000 --> 00:00:42,000
+Similar climbing abilities can evolve through different anatomical routes.
+
+8
+00:00:42,000 --> 00:00:48,000
+The visible result is produced by several small physical or biological steps working together.
+
+9
+00:00:48,000 --> 00:00:54,000
+That is why the same observation can change when the species, material or environment changes.
+
+10
+00:00:54,000 --> 00:01:00,000
+Once you know what to look for, the hidden mechanism becomes easier to recognize.

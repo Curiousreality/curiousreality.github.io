@@ -1,0 +1,39 @@
+1
+00:00:00,000 --> 00:00:06,000
+Some lakes mix from top to bottom during seasonal changes.
+
+2
+00:00:06,000 --> 00:00:12,000
+As surface water cools, its density can change.
+
+3
+00:00:12,000 --> 00:00:18,000
+When upper and lower water approach similar densities, wind can help mix them.
+
+4
+00:00:18,000 --> 00:00:24,000
+This process is often called lake turnover.
+
+5
+00:00:24,000 --> 00:00:30,000
+It redistributes oxygen, nutrients and heat.
+
+6
+00:00:30,000 --> 00:00:36,000
+But turnover is not automatically dangerous.
+
+7
+00:00:36,000 --> 00:00:42,000
+A limnic eruption involves a large dissolved-gas reservoir and rapid degassing.
+
+8
+00:00:42,000 --> 00:00:48,000
+Lake Nyos had unusually strong chemical and density layering.
+
+9
+00:00:48,000 --> 00:00:54,000
+Ordinary turnover and a limnic eruption are not the same event.
+
+10
+00:00:54,000 --> 00:01:00,000
+The mechanism must be assessed for each lake.

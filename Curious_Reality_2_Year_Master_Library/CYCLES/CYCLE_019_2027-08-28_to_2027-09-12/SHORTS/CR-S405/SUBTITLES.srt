@@ -1,0 +1,39 @@
+1
+00:00:00,000 --> 00:00:06,000
+A very light touch can produce a weaker electrical change.
+
+2
+00:00:06,000 --> 00:00:12,000
+The controller must decide whether a signal is real or noise.
+
+3
+00:00:12,000 --> 00:00:18,000
+It compares measurements with a baseline and a detection threshold.
+
+4
+00:00:18,000 --> 00:00:24,000
+The threshold helps avoid false touches.
+
+5
+00:00:24,000 --> 00:00:30,000
+If the signal is too small, the contact may not be accepted.
+
+6
+00:00:30,000 --> 00:00:36,000
+Sensor geometry and cover thickness affect sensitivity.
+
+7
+00:00:36,000 --> 00:00:42,000
+Noise from the display can also hide a small signal.
+
+8
+00:00:42,000 --> 00:00:48,000
+Designers balance sensitivity against accidental activation.
+
+9
+00:00:48,000 --> 00:00:54,000
+More sensitivity is not always better.
+
+10
+00:00:54,000 --> 00:01:00,000
+A missed touch can be a deliberate noise-rejection trade-off.

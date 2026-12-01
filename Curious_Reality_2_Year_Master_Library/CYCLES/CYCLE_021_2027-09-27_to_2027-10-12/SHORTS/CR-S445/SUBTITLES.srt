@@ -1,0 +1,39 @@
+1
+00:00:00,000 --> 00:00:06,000
+A volcanic rock can become a compass-like record when it cools.
+
+2
+00:00:06,000 --> 00:00:12,000
+Why does cooling lava preserve the field direction?
+
+3
+00:00:12,000 --> 00:00:18,000
+Lava contains iron-bearing magnetic minerals that respond to the ambient field.
+
+4
+00:00:18,000 --> 00:00:24,000
+While lava is hot, the grains can be thermally randomized.
+
+5
+00:00:24,000 --> 00:00:30,000
+As the rock cools, magnetic moments become more stably aligned.
+
+6
+00:00:30,000 --> 00:00:36,000
+The cooled rock can preserve a remanent magnetization.
+
+7
+00:00:36,000 --> 00:00:42,000
+Multiple lava flows can record changes across time.
+
+8
+00:00:42,000 --> 00:00:48,000
+The result is not a perfect compass needle; later reheating or alteration can overprint the signal.
+
+9
+00:00:48,000 --> 00:00:54,000
+A cooled lava flow can lock in a snapshot of Earth’s magnetic polarity.
+
+10
+00:00:54,000 --> 00:01:00,000
+Basalt lava cooling through a temperature gradient, mineral grains aligning and then preserved in a field sample. The key is the mechanism, not a dramatic shortcut.

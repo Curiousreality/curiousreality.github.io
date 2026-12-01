@@ -1,0 +1,39 @@
+1
+00:00:00,000 --> 00:00:06,000
+Lightning can strike the same place more than once.
+
+2
+00:00:06,000 --> 00:00:12,000
+A previous strike does not leave a permanent shield around a building or tower.
+
+3
+00:00:12,000 --> 00:00:18,000
+Tall exposed structures can be struck repeatedly because they remain prominent targets in a storm’s electric field.
+
+4
+00:00:18,000 --> 00:00:24,000
+A lightning protection system does not prevent a strike.
+
+5
+00:00:24,000 --> 00:00:30,000
+It provides a controlled path for the current.
+
+6
+00:00:30,000 --> 00:00:36,000
+A storm can also produce multiple flashes over the same region.
+
+7
+00:00:36,000 --> 00:00:42,000
+That is why a single successful strike is not proof that the danger has passed.
+
+8
+00:00:42,000 --> 00:00:48,000
+Keep sheltering while the storm is active.
+
+9
+00:00:48,000 --> 00:00:54,000
+The sky does not remember where it struck a moment ago.
+
+10
+00:00:54,000 --> 00:01:00,000
+The next discharge is a new electrical event.

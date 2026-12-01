@@ -1,0 +1,39 @@
+1
+00:00:00,000 --> 00:00:06,000
+B-mode builds a two-dimensional grayscale image.
+
+2
+00:00:06,000 --> 00:00:12,000
+M-mode follows echoes along one chosen line over time.
+
+3
+00:00:12,000 --> 00:00:18,000
+The vertical axis represents depth.
+
+4
+00:00:18,000 --> 00:00:24,000
+The horizontal axis represents time.
+
+5
+00:00:24,000 --> 00:00:30,000
+Moving structures create traces and bands.
+
+6
+00:00:30,000 --> 00:00:36,000
+That can show rapid motion clearly.
+
+7
+00:00:36,000 --> 00:00:42,000
+It does not replace the full anatomical view.
+
+8
+00:00:42,000 --> 00:00:48,000
+The operator chooses the mode for the question.
+
+9
+00:00:48,000 --> 00:00:54,000
+Two modes display echo data differently.
+
+10
+00:00:54,000 --> 00:01:00,000
+One shows a map; the other emphasizes motion along a line.

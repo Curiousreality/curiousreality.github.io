@@ -1,0 +1,39 @@
+1
+00:00:00,000 --> 00:00:06,000
+A low boom is more than a strange noise; it can be a clue about how grains move.
+
+2
+00:00:06,000 --> 00:00:12,000
+The dominant frequency has been linked to the rate of relative grain motion in studied cases.
+
+3
+00:00:12,000 --> 00:00:18,000
+Changes in flow speed and contact rate can alter the sound.
+
+4
+00:00:18,000 --> 00:00:24,000
+Researchers compare acoustic records with grain motion and avalanche conditions.
+
+5
+00:00:24,000 --> 00:00:30,000
+Douady 2006 and Andreotti 2004 report links between frequency and granular motion.
+
+6
+00:00:30,000 --> 00:00:36,000
+Do not infer exact grain size or avalanche speed from audio alone without calibration.
+
+7
+00:00:36,000 --> 00:00:42,000
+A careful comparison keeps the setup and its limits visible: Do not infer exact grain size or avalanche speed from audio alone without calibration.
+
+8
+00:00:42,000 --> 00:00:48,000
+Sound can provide evidence, but it needs other measurements to become an explanation.
+
+9
+00:00:48,000 --> 00:00:54,000
+A wide field recording location
+
+10
+00:00:54,000 --> 00:01:00,000
+The dune surface after the flow stops

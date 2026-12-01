@@ -1,0 +1,39 @@
+1
+00:00:00,000 --> 00:00:06,000
+A bat can catch an insect in darkness using sound.
+
+2
+00:00:06,000 --> 00:00:12,000
+It sends out ultrasonic calls too high for human ears.
+
+3
+00:00:12,000 --> 00:00:18,000
+The sound spreads through the space and bounces off objects.
+
+4
+00:00:18,000 --> 00:00:24,000
+Echoes return with information about distance, direction, and movement.
+
+5
+00:00:24,000 --> 00:00:30,000
+The bat’s brain processes these rapid changes while it flies.
+
+6
+00:00:30,000 --> 00:00:36,000
+As it closes on prey, some species produce a rapid feeding buzz.
+
+7
+00:00:36,000 --> 00:00:42,000
+The calls become tightly spaced as the target gets closer.
+
+8
+00:00:42,000 --> 00:00:48,000
+Different species use different call patterns and hunting strategies.
+
+9
+00:00:48,000 --> 00:00:54,000
+Echolocation does not mean bats see nothing; many use vision too.
+
+10
+00:00:54,000 --> 00:01:00,000
+They build a changing acoustic picture of the world around them.

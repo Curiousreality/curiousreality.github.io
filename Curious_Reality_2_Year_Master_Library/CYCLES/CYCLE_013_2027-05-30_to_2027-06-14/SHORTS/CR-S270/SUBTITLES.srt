@@ -1,0 +1,39 @@
+1
+00:00:00,000 --> 00:00:06,000
+What Is Superelasticity in Nitinol — the surprising part is easier to miss than it looks.
+
+2
+00:00:06,000 --> 00:00:12,000
+The key mechanism is stress-induced martensitic transformation.
+
+3
+00:00:12,000 --> 00:00:18,000
+Above its austenite-finish temperature, some NiTi alloys can transform under stress.
+
+4
+00:00:18,000 --> 00:00:24,000
+The stress creates martensite even without cooling.
+
+5
+00:00:24,000 --> 00:00:30,000
+Unloading can reverse the transformation and recover shape.
+
+6
+00:00:30,000 --> 00:00:36,000
+It is more specific than the idea that the same process as heating a bent wire.
+
+7
+00:00:36,000 --> 00:00:42,000
+This is why a guidewire can bend and spring back within its design window.
+
+8
+00:00:42,000 --> 00:00:48,000
+When the relevant condition changes, the result can change too.
+
+9
+00:00:48,000 --> 00:00:54,000
+That is why researchers separate the mechanism from the conditions under which it was measured.
+
+10
+00:00:54,000 --> 00:01:00,000
+Once you see stress-induced martensitic transformation, the original question makes much more sense.

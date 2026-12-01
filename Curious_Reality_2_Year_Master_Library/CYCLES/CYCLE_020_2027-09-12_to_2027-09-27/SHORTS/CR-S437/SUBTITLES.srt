@@ -1,0 +1,39 @@
+1
+00:00:00,000 --> 00:00:06,000
+A device can have both a MAC address and an IP address.
+
+2
+00:00:06,000 --> 00:00:12,000
+A MAC address is used on a local link.
+
+3
+00:00:12,000 --> 00:00:18,000
+An IP address is used for network-layer delivery across networks.
+
+4
+00:00:18,000 --> 00:00:24,000
+Routers forward IP packets between networks.
+
+5
+00:00:24,000 --> 00:00:30,000
+Link-layer frames carry packets across one network segment.
+
+6
+00:00:30,000 --> 00:00:36,000
+At each hop, link-layer addressing can change.
+
+7
+00:00:36,000 --> 00:00:42,000
+The destination IP can stay the same end to end.
+
+8
+00:00:42,000 --> 00:00:48,000
+These addresses operate at different layers.
+
+9
+00:00:48,000 --> 00:00:54,000
+Confusing them makes networking harder to understand.
+
+10
+00:00:54,000 --> 00:01:00,000
+IP guides network delivery; MAC helps local frame delivery.

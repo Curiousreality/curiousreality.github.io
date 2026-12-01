@@ -1,0 +1,39 @@
+1
+00:00:00,000 --> 00:00:06,000
+An elve can spread outward like a giant ring above a storm.
+
+2
+00:00:06,000 --> 00:00:12,000
+It is created by an electromagnetic pulse from a lightning discharge.
+
+3
+00:00:12,000 --> 00:00:18,000
+The pulse travels upward and reaches the lower ionosphere.
+
+4
+00:00:18,000 --> 00:00:24,000
+It excites molecules across a broad area.
+
+5
+00:00:24,000 --> 00:00:30,000
+The luminous region expands sideways very quickly.
+
+6
+00:00:30,000 --> 00:00:36,000
+The ring can span hundreds of kilometres.
+
+7
+00:00:36,000 --> 00:00:42,000
+Its glow may last less than a millisecond.
+
+8
+00:00:42,000 --> 00:00:48,000
+That short lifetime is why high-speed instruments are essential.
+
+9
+00:00:48,000 --> 00:00:54,000
+An elve is not a cloud of gas moving outward.
+
+10
+00:00:54,000 --> 00:01:00,000
+It is an optical signature of a rapidly expanding electromagnetic effect.

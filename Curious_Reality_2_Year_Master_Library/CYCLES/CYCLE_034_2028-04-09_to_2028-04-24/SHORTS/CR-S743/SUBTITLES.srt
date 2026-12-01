@@ -1,0 +1,39 @@
+1
+00:00:00,000 --> 00:00:06,000
+A root needs to move auxin in a direction. PIN proteins help direct auxin between cells.
+
+2
+00:00:06,000 --> 00:00:12,000
+PIN proteins help transport auxin out of cells. PIN proteins help direct auxin between cells.
+
+3
+00:00:12,000 --> 00:00:18,000
+Their position in the membrane matters. PIN proteins help direct auxin between cells.
+
+4
+00:00:18,000 --> 00:00:24,000
+Gravity signalling can change that polarity. PIN proteins help direct auxin between cells.
+
+5
+00:00:24,000 --> 00:00:30,000
+Auxin then accumulates unevenly across the root. PIN proteins help direct auxin between cells.
+
+6
+00:00:30,000 --> 00:00:36,000
+Growth changes on opposite sides. PIN proteins help direct auxin between cells.
+
+7
+00:00:36,000 --> 00:00:42,000
+PIN proteins are not gravity detectors by themselves. PIN proteins help direct auxin between cells.
+
+8
+00:00:42,000 --> 00:00:48,000
+They help move the signal. PIN proteins help direct auxin between cells.
+
+9
+00:00:48,000 --> 00:00:54,000
+Transport direction becomes important. PIN proteins help direct auxin between cells.
+
+10
+00:00:54,000 --> 00:01:00,000
+Cell membranes help shape the root’s path. PIN proteins help direct auxin between cells.

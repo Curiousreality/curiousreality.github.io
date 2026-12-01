@@ -1,0 +1,159 @@
+1
+00:00:00,000 --> 00:00:15,000
+A satellite above Earth is falling. It is falling every second, pulled by gravity, and yet it can circle the planet for years without striking the ground. The paradox disappears when you understand what an orbit really is.
+
+2
+00:00:15,000 --> 00:00:30,000
+We tend to imagine space as a place where gravity switches off. But gravity does not stop at the edge of the atmosphere. The Moon feels Earth's gravity, the International Space Station feels Earth's gravity, and satellites are constantly being pulled toward the planet.
+
+3
+00:00:30,000 --> 00:00:45,000
+The difference is motion. A satellite does not simply rise and stop. A launch vehicle gives it a large sideways speed. Once its engines stop, inertia carries it forward while gravity continuously bends its path toward Earth.
+
+4
+00:00:45,000 --> 00:01:00,000
+Imagine dropping a ball from a mountain. It falls to the ground. Throw it horizontally and it travels farther before landing. Throw it faster and farther still. If the planet's surface curves away beneath it at the same rate that it falls, the ball keeps missing the ground.
+
+5
+00:01:00,000 --> 00:01:15,000
+That thought experiment is the heart of orbital motion. The satellite is not hovering above one point by cancelling gravity. It is travelling sideways so quickly that its fall follows the curvature of Earth.
+
+6
+00:01:15,000 --> 00:01:30,000
+For a low circular orbit, the required speed is roughly seven to eight kilometres per second, depending on altitude. NASA gives an illustrative value of about seventeen thousand miles per hour at roughly 242 kilometres above Earth.
+
+7
+00:01:30,000 --> 00:01:45,000
+At that speed, a satellite covers a vast distance in minutes. But speed alone is not enough. The direction matters too. A purely upward launch does not create a stable orbit; the vehicle must build the right horizontal velocity.
+
+8
+00:01:45,000 --> 00:02:00,000
+Gravity supplies the inward acceleration that continually changes the satellite's direction. The satellite's velocity vector is always changing, even when its speed in a circular orbit stays nearly constant. Acceleration does not require the object to speed up.
+
+9
+00:02:00,000 --> 00:02:15,000
+This is why the phrase 'centrifugal force holds it up' can mislead. In an inertial frame, gravity is the inward force that curves the path. The satellite is in free fall, not balanced on an invisible platform.
+
+10
+00:02:15,000 --> 00:02:30,000
+A useful visual is a curved line around Earth. At every instant, the satellite moves along a tangent, while gravity pulls it inward. A fraction of a second later, the tangent has rotated. Repeated continuously, those tiny changes make an orbit.
+
+11
+00:02:30,000 --> 00:02:45,000
+The orbit is a trajectory, not a fixed altitude shelf. In an ideal circular orbit, the distance from Earth's centre stays constant. In an elliptical orbit, the satellite moves closer and farther away as its speed changes along the path.
+
+12
+00:02:45,000 --> 00:03:00,000
+Near the low point of an elliptical orbit, called perigee, the satellite travels faster. Near the high point, apogee, it travels more slowly. The same conservation laws connect its speed, altitude and orbital energy.
+
+13
+00:03:00,000 --> 00:03:15,000
+This is why a brief engine burn can change an orbit dramatically. A burn in the direction of travel adds orbital energy and can raise the far side of the path. A burn against the motion removes energy and can lower it.
+
+14
+00:03:15,000 --> 00:03:30,000
+Launch vehicles therefore do not need to push a satellite upward forever. Their crucial task is to place it on the right trajectory and provide the speed needed for the desired orbit. After deployment, the spacecraft mostly follows its natural path.
+
+15
+00:03:30,000 --> 00:03:45,000
+Low Earth orbit is crowded with spacecraft, including Earth-observation satellites, crewed vehicles and the International Space Station. A low orbit is useful because it is relatively close to the surface, but it is not a gravity-free environment.
+
+16
+00:03:45,000 --> 00:04:00,000
+The International Space Station circles Earth roughly every ninety to ninety-three minutes. That means astronauts see many sunrises and sunsets in a single day. They are travelling fast enough to keep falling around Earth rather than down onto it.
+
+17
+00:04:00,000 --> 00:04:15,000
+The station's orbit is inclined about 51.6 degrees to Earth's equator. That geometry lets it pass over many latitudes, but it does not pass over every point on the surface. The planet rotates underneath as the station moves.
+
+18
+00:04:15,000 --> 00:04:30,000
+If gravity were the only force acting, a satellite in a stable orbit could continue for an extremely long time. Real low orbits are not perfectly empty. The upper atmosphere becomes very thin, but it does not disappear completely.
+
+19
+00:04:30,000 --> 00:04:45,000
+A satellite moving through those sparse gas molecules experiences drag. Each tiny interaction removes a little orbital energy. Over time, the orbit can shrink and the spacecraft can descend to denser layers of atmosphere.
+
+20
+00:04:45,000 --> 00:05:00,000
+The amount of drag depends on altitude, spacecraft shape, orientation and atmospheric density. Solar activity can heat and expand the upper atmosphere, increasing density at a given altitude and making drag stronger.
+
+21
+00:05:00,000 --> 00:05:15,000
+This is why space-weather conditions matter to satellite operators. A spacecraft can lose altitude faster during periods of increased atmospheric density. The effect is usually gradual, but it matters for orbit prediction and collision-risk calculations.
+
+22
+00:05:15,000 --> 00:05:30,000
+The International Space Station periodically receives reboosts. A visiting spacecraft or propulsion system supplies a carefully planned change in velocity, raising the orbit and restoring altitude lost through drag.
+
+23
+00:05:30,000 --> 00:05:45,000
+Reboost is not a trick that makes gravity disappear. It adds energy to the orbit. The station continues falling, but its path is moved back to a higher trajectory where drag is less severe.
+
+24
+00:05:45,000 --> 00:06:00,000
+At much higher altitudes, atmospheric drag becomes far smaller. Some satellites use geostationary orbit, a special orbit above the equator with a period matching Earth's rotation relative to the stars.
+
+25
+00:06:00,000 --> 00:06:15,000
+A geostationary satellite appears to remain above nearly the same longitude because it moves around Earth in the same direction and with the same angular rate as the rotating planet. It is not stationary in space; it is synchronised with the ground below.
+
+26
+00:06:15,000 --> 00:06:30,000
+That orbit requires a specific altitude of about thirty-six thousand kilometres above the equator, a circular path and a near-zero inclination. If one of those conditions is not met, the satellite will drift north-south or east-west in the sky.
+
+27
+00:06:30,000 --> 00:06:45,000
+Even geostationary spacecraft need station-keeping. The Moon and Sun, Earth's non-perfectly spherical gravity field and other perturbations slowly shift the orbit. Small corrective manoeuvres keep the satellite inside its assigned region.
+
+28
+00:06:45,000 --> 00:07:00,000
+Orbit is also a matter of safety. Satellites share space with fragments from old spacecraft, spent rocket stages and collision debris. The objects can be small, but their speeds make impacts potentially destructive.
+
+29
+00:07:00,000 --> 00:07:15,000
+In low Earth orbit, debris typically travels at about seven to eight kilometres per second. When two objects approach from different directions, their relative impact speed can be around ten kilometres per second.
+
+30
+00:07:15,000 --> 00:07:30,000
+A paint fleck at that speed can damage a surface. A larger fragment can puncture equipment or disable a spacecraft. The danger is not that debris is falling straight down; it is that objects cross orbital paths at tremendous relative speeds.
+
+31
+00:07:30,000 --> 00:07:45,000
+Operators track larger debris and calculate close approaches. If a predicted conjunction crosses a defined risk threshold, a spacecraft may perform a collision-avoidance manoeuvre, changing its path slightly to create separation.
+
+32
+00:07:45,000 --> 00:08:00,000
+The International Space Station has performed such avoidance manoeuvres. Its operators do not wait to see an object through a window. They combine radar and tracking data, orbit models and uncertainty estimates to make decisions before the encounter.
+
+33
+00:08:00,000 --> 00:08:15,000
+This also explains why the phrase 'space is big' is not enough. The useful question is how much traffic occupies a particular orbital region, how accurately objects are tracked and how close their trajectories are predicted to pass.
+
+34
+00:08:15,000 --> 00:08:30,000
+The same orbital mechanics that keep a satellite aloft also explain why a spacecraft can re-enter. If enough energy is removed, the orbit lowers until atmospheric interactions become strong. Heating, drag and structural limits then dominate the final descent.
+
+35
+00:08:30,000 --> 00:08:45,000
+A satellite can also be deliberately moved to a disposal orbit or guided toward a controlled re-entry, depending on its mission and design. End-of-life planning is part of responsible spacecraft engineering, not an afterthought.
+
+36
+00:08:45,000 --> 00:09:00,000
+So the original paradox has a simple physical answer and a complicated engineering one. Gravity never stops pulling. Sideways velocity turns the fall into an orbit. Drag, solar activity, debris and orbital perturbations then shape how that orbit evolves.
+
+37
+00:09:00,000 --> 00:09:15,000
+When you look at the bright point of a satellite crossing the night sky, you are watching a body that is continuously falling around a curved planet. It does not escape gravity. It uses gravity and motion together.
+
+38
+00:09:15,000 --> 00:09:30,000
+An orbit is therefore not the absence of falling. It is falling with enough sideways motion that the ground keeps curving away. The satellite is always on its way down—and, for now, it keeps missing Earth.
+
+39
+00:09:30,000 --> 00:09:45,000
+That is the remarkable balance behind modern spaceflight: a precisely controlled initial push, a predictable gravitational trajectory and careful corrections against the small forces that never completely disappear.
+
+40
+00:09:45,000 --> 00:10:00,000
+The final lesson is operational as much as physical: a satellite’s path is designed, predicted and monitored. Understanding the fall explains the orbit; managing small disturbances is what keeps a mission useful.

@@ -1,0 +1,39 @@
+1
+00:00:00,000 --> 00:00:06,000
+A router usually does not need the whole journey plan.
+
+2
+00:00:06,000 --> 00:00:12,000
+It checks the packet’s destination address.
+
+3
+00:00:12,000 --> 00:00:18,000
+Then it consults its own forwarding table.
+
+4
+00:00:18,000 --> 00:00:24,000
+That table points to an outgoing interface or next hop.
+
+5
+00:00:24,000 --> 00:00:30,000
+The next router makes its own decision.
+
+6
+00:00:30,000 --> 00:00:36,000
+This continues until the packet reaches its destination network.
+
+7
+00:00:36,000 --> 00:00:42,000
+The internet is therefore a hop-by-hop system.
+
+8
+00:00:42,000 --> 00:00:48,000
+Different routers can have different views of the network.
+
+9
+00:00:48,000 --> 00:00:54,000
+No central machine must compute every packet’s complete path.
+
+10
+00:00:54,000 --> 00:01:00,000
+Each router solves only the next part of the journey.

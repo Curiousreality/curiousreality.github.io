@@ -1,0 +1,39 @@
+1
+00:00:00,000 --> 00:00:06,000
+Why does the brine not instantly mix with the ocean?
+
+2
+00:00:06,000 --> 00:00:12,000
+Because the brine is much denser than the seawater above it.
+
+3
+00:00:12,000 --> 00:00:18,000
+That density difference helps maintain a stable layered arrangement.
+
+4
+00:00:18,000 --> 00:00:24,000
+The boundary can remain sharp over a short distance.
+
+5
+00:00:24,000 --> 00:00:30,000
+But it is not a perfectly sealed wall.
+
+6
+00:00:30,000 --> 00:00:36,000
+Molecules and small amounts of fluid can still cross the interface.
+
+7
+00:00:36,000 --> 00:00:42,000
+Currents, temperature and the supply of new brine affect the boundary.
+
+8
+00:00:42,000 --> 00:00:48,000
+Scientists measure profiles across the interface to see how steep the gradients are.
+
+9
+00:00:48,000 --> 00:00:54,000
+A visible edge is a sign of different liquids, not zero mixing.
+
+10
+00:00:54,000 --> 00:01:00,000
+The ocean can contain layers that remain distinct while still exchanging material.

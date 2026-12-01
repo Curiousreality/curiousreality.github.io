@@ -1,0 +1,20 @@
+{
+  "checkpoint": "v10",
+  "cycle_scope": "021-024",
+  "cycles_completed_written_package": 4,
+  "packages_in_cycles_21_24": 92,
+  "structurally_complete_packages": 92,
+  "failed_packages": 0,
+  "long_form_packages": 4,
+  "short_packages": 88,
+  "visual_rows": 7680,
+  "required_files_total": 1196,
+  "placeholder_slots_in_cycles_21_24": 0,
+  "master_zip_members": 6819,
+  "master_zip_bytes": 7530714,
+  "master_sha256": "7cac982032c36b63cdbb12020d599d6be8c11607af976cca53fc9f941b24eb3d",
+  "zip_test": "PASS",
+  "specialist_review": "PENDING",
+  "channel_duplicate_review": "PENDING",
+  "render_review": "PENDING"
+}

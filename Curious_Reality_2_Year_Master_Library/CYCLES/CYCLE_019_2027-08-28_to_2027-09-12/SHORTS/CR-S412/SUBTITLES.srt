@@ -1,0 +1,39 @@
+1
+00:00:00,000 --> 00:00:06,000
+Capacitive screens can measure capacitance in more than one way.
+
+2
+00:00:06,000 --> 00:00:12,000
+Self-capacitance measures an electrode relative to ground.
+
+3
+00:00:12,000 --> 00:00:18,000
+A finger typically increases that measured capacitance.
+
+4
+00:00:18,000 --> 00:00:24,000
+Mutual capacitance measures coupling between two defined electrodes.
+
+5
+00:00:24,000 --> 00:00:30,000
+A finger can reduce that coupling by disturbing the field.
+
+6
+00:00:30,000 --> 00:00:36,000
+The two methods have different strengths and trade-offs.
+
+7
+00:00:36,000 --> 00:00:42,000
+Self-capacitance can be simpler for basic touch regions.
+
+8
+00:00:42,000 --> 00:00:48,000
+Mutual-capacitance grids support dense multi-touch sensing.
+
+9
+00:00:48,000 --> 00:00:54,000
+They are not two names for the same circuit.
+
+10
+00:00:54,000 --> 00:01:00,000
+The reference used in the measurement changes the behaviour.

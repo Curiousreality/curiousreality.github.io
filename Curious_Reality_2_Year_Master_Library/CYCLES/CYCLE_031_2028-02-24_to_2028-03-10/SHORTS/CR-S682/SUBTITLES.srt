@@ -1,0 +1,39 @@
+1
+00:00:00,000 --> 00:00:06,000
+The returning MRI signal is extremely small.
+
+2
+00:00:06,000 --> 00:00:12,000
+Receiver coils detect it and electronics amplify and digitize it.
+
+3
+00:00:12,000 --> 00:00:18,000
+Gradients have already encoded spatial information into frequency and phase.
+
+4
+00:00:18,000 --> 00:00:24,000
+Repeated acquisitions populate k-space.
+
+5
+00:00:24,000 --> 00:00:30,000
+The computer reconstructs image-space values from that data.
+
+6
+00:00:30,000 --> 00:00:36,000
+Filtering and reconstruction choices affect noise and detail.
+
+7
+00:00:36,000 --> 00:00:42,000
+The scanner does not simply enlarge a raw radio wave.
+
+8
+00:00:42,000 --> 00:00:48,000
+It combines many measurements using a mathematical model.
+
+9
+00:00:48,000 --> 00:00:54,000
+The final image is a calculated representation of signal properties.
+
+10
+00:00:54,000 --> 00:01:00,000
+Tiny signal becomes anatomy through encoding, sampling and reconstruction.

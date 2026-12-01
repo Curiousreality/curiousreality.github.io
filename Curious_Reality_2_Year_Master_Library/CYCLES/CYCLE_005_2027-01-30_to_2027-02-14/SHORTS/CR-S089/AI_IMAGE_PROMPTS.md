@@ -1,0 +1,31 @@
+# CR-S089 — AI image prompts
+
+### Scene 01
+SCENE 01 | 16:9 landscape. Premium Curious Reality cinematic documentary frame. Depict A clear soap bubble floats in sunlight against a dark garden background. The idea being explained is: A soap bubble is almost colourless, yet its surface can flash with brilliant colours. Use physically faithful grain sizes, gravity, collisions, friction, fluid/air behaviour and natural scale. Controlled composition, tactile macro detail or wide environmental shot as appropriate, realistic light and materials. Scientific reconstructions must read as explanatory CGI, not real microscopy. No text, UI, arrows, logo, watermark, or decorative labels.
+
+### Scene 02
+SCENE 02 | 16:9 landscape. Premium Curious Reality cinematic documentary frame. Depict The camera moves into a macro reflection across the curved film. The idea being explained is: The colours are not pigments in the soap. Use physically faithful grain sizes, gravity, collisions, friction, fluid/air behaviour and natural scale. Controlled composition, tactile macro detail or wide environmental shot as appropriate, realistic light and materials. Scientific reconstructions must read as explanatory CGI, not real microscopy. No text, UI, arrows, logo, watermark, or decorative labels.
+
+### Scene 03
+SCENE 03 | 16:9 landscape. Premium Curious Reality cinematic documentary frame. Depict A cutaway shows light reflecting from the outer surface. The idea being explained is: Light reflects from the film’s outer surface and from its inner surface. Use physically faithful grain sizes, gravity, collisions, friction, fluid/air behaviour and natural scale. Controlled composition, tactile macro detail or wide environmental shot as appropriate, realistic light and materials. Scientific reconstructions must read as explanatory CGI, not real microscopy. No text, UI, arrows, logo, watermark, or decorative labels.
+
+### Scene 04
+SCENE 04 | 16:9 landscape. Premium Curious Reality cinematic documentary frame. Depict A second reflected ray returns from the inner surface. The idea being explained is: Those two reflected waves travel slightly different distances. Use physically faithful grain sizes, gravity, collisions, friction, fluid/air behaviour and natural scale. Controlled composition, tactile macro detail or wide environmental shot as appropriate, realistic light and materials. Scientific reconstructions must read as explanatory CGI, not real microscopy. No text, UI, arrows, logo, watermark, or decorative labels.
+
+### Scene 05
+SCENE 05 | 16:9 landscape. Premium Curious Reality cinematic documentary frame. Depict Two wave trains overlap with different path lengths. The idea being explained is: When they meet, some wavelengths reinforce each other while others cancel. Use physically faithful grain sizes, gravity, collisions, friction, fluid/air behaviour and natural scale. Controlled composition, tactile macro detail or wide environmental shot as appropriate, realistic light and materials. Scientific reconstructions must read as explanatory CGI, not real microscopy. No text, UI, arrows, logo, watermark, or decorative labels.
+
+### Scene 06
+SCENE 06 | 16:9 landscape. Premium Curious Reality cinematic documentary frame. Depict Selected colours brighten while others cancel in a restrained wave graphic. The idea being explained is: The result depends on film thickness, viewing angle, and wavelength. Use physically faithful grain sizes, gravity, collisions, friction, fluid/air behaviour and natural scale. Controlled composition, tactile macro detail or wide environmental shot as appropriate, realistic light and materials. Scientific reconstructions must read as explanatory CGI, not real microscopy. No text, UI, arrows, logo, watermark, or decorative labels.
+
+### Scene 07
+SCENE 07 | 16:9 landscape. Premium Curious Reality cinematic documentary frame. Depict Film thickness varies as liquid drains downward under gravity. The idea being explained is: As the liquid film drains and shifts, its colours change. Use physically faithful grain sizes, gravity, collisions, friction, fluid/air behaviour and natural scale. Controlled composition, tactile macro detail or wide environmental shot as appropriate, realistic light and materials. Scientific reconstructions must read as explanatory CGI, not real microscopy. No text, UI, arrows, logo, watermark, or decorative labels.
+
+### Scene 08
+SCENE 08 | 16:9 landscape. Premium Curious Reality cinematic documentary frame. Depict A near-black thin region forms at the top of the bubble. The idea being explained is: The darkest patches can appear where the film becomes extremely thin. Use physically faithful grain sizes, gravity, collisions, friction, fluid/air behaviour and natural scale. Controlled composition, tactile macro detail or wide environmental shot as appropriate, realistic light and materials. Scientific reconstructions must read as explanatory CGI, not real microscopy. No text, UI, arrows, logo, watermark, or decorative labels.
+
+### Scene 09
+SCENE 09 | 16:9 landscape. Premium Curious Reality cinematic documentary frame. Depict An anti-reflection coating appears as a quiet comparison. The idea being explained is: This is thin-film interference, the same broad physics behind some anti-reflection coatings. Use physically faithful grain sizes, gravity, collisions, friction, fluid/air behaviour and natural scale. Controlled composition, tactile macro detail or wide environmental shot as appropriate, realistic light and materials. Scientific reconstructions must read as explanatory CGI, not real microscopy. No text, UI, arrows, logo, watermark, or decorative labels.
+
+### Scene 10
+SCENE 10 | 16:9 landscape. Premium Curious Reality cinematic documentary frame. Depict The bubble drifts out of frame, colours still moving across its skin. The idea being explained is: A soap bubble is a moving experiment in the wave nature of light. Use physically faithful grain sizes, gravity, collisions, friction, fluid/air behaviour and natural scale. Controlled composition, tactile macro detail or wide environmental shot as appropriate, realistic light and materials. Scientific reconstructions must read as explanatory CGI, not real microscopy. No text, UI, arrows, logo, watermark, or decorative labels.

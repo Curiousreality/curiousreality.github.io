@@ -1,0 +1,39 @@
+1
+00:00:00,000 --> 00:00:06,000
+A moving target can cross a dragonfly’s view in a fraction of a second.
+
+2
+00:00:06,000 --> 00:00:12,000
+The insect first makes a rapid head movement toward it.
+
+3
+00:00:12,000 --> 00:00:18,000
+This quick shift is called a saccade.
+
+4
+00:00:18,000 --> 00:00:24,000
+Then it can follow the target with smoother gaze motion.
+
+5
+00:00:24,000 --> 00:00:30,000
+That keeps the prey in a useful part of its visual field.
+
+6
+00:00:30,000 --> 00:00:36,000
+Researchers have linked this behaviour to successful takeoff conditions.
+
+7
+00:00:36,000 --> 00:00:42,000
+If the insect loses target fixation, an interception may be abandoned.
+
+8
+00:00:42,000 --> 00:00:48,000
+Visual tracking therefore affects the decision to launch.
+
+9
+00:00:48,000 --> 00:00:54,000
+The eyes and wings are part of one control loop.
+
+10
+00:00:54,000 --> 00:01:00,000
+A successful hunt begins before the dragonfly leaves its perch.

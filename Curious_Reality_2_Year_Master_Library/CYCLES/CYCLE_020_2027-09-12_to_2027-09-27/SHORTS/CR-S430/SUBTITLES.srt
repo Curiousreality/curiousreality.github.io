@@ -1,0 +1,39 @@
+1
+00:00:00,000 --> 00:00:06,000
+A video or website does not always come from one distant origin server.
+
+2
+00:00:06,000 --> 00:00:12,000
+A content delivery network places copies or service nodes in many locations.
+
+3
+00:00:12,000 --> 00:00:18,000
+A user may be served by a nearby edge location.
+
+4
+00:00:18,000 --> 00:00:24,000
+DNS or routing can help direct the request to an appropriate endpoint.
+
+5
+00:00:24,000 --> 00:00:30,000
+The content then travels through local network paths.
+
+6
+00:00:30,000 --> 00:00:36,000
+Caching reduces repeated trips to the origin.
+
+7
+00:00:36,000 --> 00:00:42,000
+The nearest server is not always the geographically nearest building.
+
+8
+00:00:42,000 --> 00:00:48,000
+Provider topology and availability matter.
+
+9
+00:00:48,000 --> 00:00:54,000
+CDNs can improve latency and absorb traffic spikes.
+
+10
+00:00:54,000 --> 00:01:00,000
+The internet can move content closer to where it is requested.

@@ -1,0 +1,39 @@
+1
+00:00:00,000 --> 00:00:06,000
+Some parts of a vibrating object move a lot; others hardly move at all.
+
+2
+00:00:06,000 --> 00:00:12,000
+A node is a location of minimal oscillation in a standing-wave mode; an antinode is a region of maximum amplitude.
+
+3
+00:00:12,000 --> 00:00:18,000
+Their positions depend on the mode and the system’s boundaries.
+
+4
+00:00:18,000 --> 00:00:24,000
+A plate can have networks of nodal lines separating moving regions.
+
+5
+00:00:24,000 --> 00:00:30,000
+OpenStax defines nodes and antinodes in standing-wave systems.
+
+6
+00:00:30,000 --> 00:00:36,000
+Do not confuse the nodal line with a physical groove in the plate.
+
+7
+00:00:36,000 --> 00:00:42,000
+A careful comparison keeps the setup and its limits visible: Do not confuse the nodal line with a physical groove in the plate.
+
+8
+00:00:42,000 --> 00:00:48,000
+The pattern divides a moving surface into regions with different motion.
+
+9
+00:00:48,000 --> 00:00:54,000
+A real experimental setup with clear labels
+
+10
+00:00:54,000 --> 00:01:00,000
+The plate returning to rest

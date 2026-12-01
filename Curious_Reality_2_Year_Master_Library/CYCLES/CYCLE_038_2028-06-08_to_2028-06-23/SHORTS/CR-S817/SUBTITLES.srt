@@ -1,0 +1,39 @@
+1
+00:00:00,000 --> 00:00:06,000
+Why Do Distant Galaxies Look Younger?
+
+2
+00:00:06,000 --> 00:00:12,000
+The clue is the time required for their light to reach us.
+
+3
+00:00:12,000 --> 00:00:18,000
+Their photons began travelling when the galaxies and universe were younger.
+
+4
+00:00:18,000 --> 00:00:24,000
+Evidence: NASA explains that Webb sees some distant galaxies as they appeared billions of years ago.
+
+5
+00:00:24,000 --> 00:00:30,000
+That is why the effect can be measured, not guessed from appearance.
+
+6
+00:00:30,000 --> 00:00:36,000
+Important limit: we do not see their current state because that newer light has not yet arrived.
+
+7
+00:00:36,000 --> 00:00:42,000
+The result still depends on the exact mission or observation conditions.
+
+8
+00:00:42,000 --> 00:00:48,000
+Researchers compare the physical model with measured behaviour.
+
+9
+00:00:48,000 --> 00:00:54,000
+The evidence supports this mechanism, not every possible case.
+
+10
+00:00:54,000 --> 00:01:00,000
+Takeaway: a deep image samples different cosmic eras in one field.

@@ -1,0 +1,31 @@
+# CR-S470 — AI video prompts
+
+### SCENE-01
+Preserve subject and framing. Animate only the process stated in this scene: A crevasse opens across a glacier surface in a labelled stress visualization. Camera: measured lateral track. No invented measurements, morphing, unrelated motion or camera shake. Clearly label any CGI process.
+
+### SCENE-02
+Preserve subject and framing. Animate only the process stated in this scene: A crevasse opens across a glacier surface in a labelled stress visualization. Camera: top-down reveal. No invented measurements, morphing, unrelated motion or camera shake. Clearly label any CGI process.
+
+### SCENE-03
+Preserve subject and framing. Animate only the process stated in this scene: A crevasse opens across a glacier surface in a labelled stress visualization. Camera: controlled orbit. No invented measurements, morphing, unrelated motion or camera shake. Clearly label any CGI process.
+
+### SCENE-04
+Preserve subject and framing. Animate only the process stated in this scene: A crevasse opens across a glacier surface in a labelled stress visualization. Camera: macro rack focus. No invented measurements, morphing, unrelated motion or camera shake. Clearly label any CGI process.
+
+### SCENE-05
+Preserve subject and framing. Animate only the process stated in this scene: A crevasse opens across a glacier surface in a labelled stress visualization. Camera: slow pull-back. No invented measurements, morphing, unrelated motion or camera shake. Clearly label any CGI process.
+
+### SCENE-06
+Preserve subject and framing. Animate only the process stated in this scene: A crevasse opens across a glacier surface in a labelled stress visualization. Camera: slow macro push-in. No invented measurements, morphing, unrelated motion or camera shake. Clearly label any CGI process.
+
+### SCENE-07
+Preserve subject and framing. Animate only the process stated in this scene: A crevasse opens across a glacier surface in a labelled stress visualization. Camera: measured lateral track. No invented measurements, morphing, unrelated motion or camera shake. Clearly label any CGI process.
+
+### SCENE-08
+Preserve subject and framing. Animate only the process stated in this scene: A crevasse opens across a glacier surface in a labelled stress visualization. Camera: top-down reveal. No invented measurements, morphing, unrelated motion or camera shake. Clearly label any CGI process.
+
+### SCENE-09
+Preserve subject and framing. Animate only the process stated in this scene: A crevasse opens across a glacier surface in a labelled stress visualization. Camera: controlled orbit. No invented measurements, morphing, unrelated motion or camera shake. Clearly label any CGI process.
+
+### SCENE-10
+Preserve subject and framing. Animate only the process stated in this scene: A crevasse opens across a glacier surface in a labelled stress visualization. Camera: macro rack focus. No invented measurements, morphing, unrelated motion or camera shake. Clearly label any CGI process.

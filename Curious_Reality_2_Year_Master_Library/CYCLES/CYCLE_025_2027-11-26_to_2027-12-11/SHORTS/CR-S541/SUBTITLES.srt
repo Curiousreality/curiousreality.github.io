@@ -1,0 +1,39 @@
+1
+00:00:00,000 --> 00:00:06,000
+A small obstacle can split a busy ant route into confusion.
+
+2
+00:00:06,000 --> 00:00:12,000
+Here is the question: How Do Ant Colonies Repair a Broken Trail?
+
+3
+00:00:12,000 --> 00:00:18,000
+Workers respond to local obstacles and nearby trail cues; some colonies can maintain or repair trail networks through distributed behaviour.
+
+4
+00:00:18,000 --> 00:00:24,000
+The next step in the mechanism is what makes the effect possible: The repair process varies, and a colony may take a less efficient route or temporarily lose a connection.
+
+5
+00:00:24,000 --> 00:00:30,000
+In a close-up, the key evidence is the physical path itself, not an invented visual effect.
+
+6
+00:00:30,000 --> 00:00:36,000
+The important limit is that the outcome changes with real-world conditions and design.
+
+7
+00:00:36,000 --> 00:00:42,000
+Do not confuse the visible result with the underlying cause: A large route can be maintained through many small adjustments.
+
+8
+00:00:42,000 --> 00:00:48,000
+A labelled diagram can make the hidden process visible, but it must remain an explanatory model.
+
+9
+00:00:48,000 --> 00:00:54,000
+The broader lesson is that workers respond to local obstacles and nearby trail cues; some colonies can maintain or repair trail networks through distributed behaviour.
+
+10
+00:00:54,000 --> 00:01:00,000
+Remember the distinction: A large route can be maintained through many small adjustments.

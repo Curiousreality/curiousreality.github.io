@@ -1,0 +1,39 @@
+1
+00:00:00,000 --> 00:00:06,000
+Normal seawater has an average salinity near 35 parts per thousand.
+
+2
+00:00:06,000 --> 00:00:12,000
+Some deep-sea brines are many times saltier.
+
+3
+00:00:12,000 --> 00:00:18,000
+A Red Sea review describes pools with salinity reaching around seven times nearby seawater in some cases.
+
+4
+00:00:18,000 --> 00:00:24,000
+But that is not a universal value for every pool.
+
+5
+00:00:24,000 --> 00:00:30,000
+The exact chemistry differs between basins.
+
+6
+00:00:30,000 --> 00:00:36,000
+Some are rich in sodium chloride; others contain unusual mixtures of salts.
+
+7
+00:00:36,000 --> 00:00:42,000
+That chemistry affects density, freezing behaviour and what microbes can tolerate.
+
+8
+00:00:42,000 --> 00:00:48,000
+Researchers sample the fluid directly and compare it with surrounding water.
+
+9
+00:00:48,000 --> 00:00:54,000
+A single number cannot describe every underwater lake.
+
+10
+00:00:54,000 --> 00:01:00,000
+The remarkable fact is how sharply the chemistry can change at the boundary.

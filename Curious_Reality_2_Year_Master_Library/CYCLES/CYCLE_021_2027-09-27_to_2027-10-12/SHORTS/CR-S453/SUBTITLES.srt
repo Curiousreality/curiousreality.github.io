@@ -1,0 +1,39 @@
+1
+00:00:00,000 --> 00:00:06,000
+A solar storm can disturb the magnetosphere, but that is not the same as a polarity reversal.
+
+2
+00:00:06,000 --> 00:00:12,000
+Can a space-weather event reverse the geodynamo?
+
+3
+00:00:12,000 --> 00:00:18,000
+Solar storms interact with Earth’s magnetic environment from outside the planet.
+
+4
+00:00:18,000 --> 00:00:24,000
+Charged particles and changing solar-wind conditions can disturb the magnetosphere.
+
+5
+00:00:24,000 --> 00:00:30,000
+Geomagnetic storms can affect satellites, radio systems and power infrastructure.
+
+6
+00:00:30,000 --> 00:00:36,000
+A polarity reversal involves long-term changes in the field generated in the outer core.
+
+7
+00:00:36,000 --> 00:00:42,000
+The two processes operate on very different physical and time scales.
+
+8
+00:00:42,000 --> 00:00:48,000
+Do not use aurora or a strong geomagnetic storm as evidence of an imminent reversal.
+
+9
+00:00:48,000 --> 00:00:54,000
+Space weather perturbs the field; the geodynamo generates the field.
+
+10
+00:00:54,000 --> 00:01:00,000
+Solar wind compression of magnetosphere contrasted with deep-Earth geodynamo cross-section. The key is the mechanism, not a dramatic shortcut.

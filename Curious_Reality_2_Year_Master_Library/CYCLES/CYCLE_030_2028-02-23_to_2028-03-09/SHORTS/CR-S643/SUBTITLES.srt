@@ -1,0 +1,39 @@
+1
+00:00:00,000 --> 00:00:06,000
+A square plate and a circular plate do not produce the same sand geometry.
+
+2
+00:00:06,000 --> 00:00:12,000
+The edges and symmetry of the plate constrain its resonant modes.
+
+3
+00:00:12,000 --> 00:00:18,000
+Different boundaries create different nodal-line arrangements.
+
+4
+00:00:18,000 --> 00:00:24,000
+Changing the plate shape changes the mode shapes even with similar excitation.
+
+5
+00:00:24,000 --> 00:00:30,000
+A 2024 study measured resonant modes in circular and polygonal Chladni plates.
+
+6
+00:00:30,000 --> 00:00:36,000
+Do not predict a specific pattern without the exact plate and support conditions.
+
+7
+00:00:36,000 --> 00:00:42,000
+A careful comparison keeps the setup and its limits visible: Do not predict a specific pattern without the exact plate and support conditions.
+
+8
+00:00:42,000 --> 00:00:48,000
+Geometry is part of the vibration mechanism.
+
+9
+00:00:48,000 --> 00:00:54,000
+A real experimental setup with clear labels
+
+10
+00:00:54,000 --> 00:01:00,000
+The plate returning to rest

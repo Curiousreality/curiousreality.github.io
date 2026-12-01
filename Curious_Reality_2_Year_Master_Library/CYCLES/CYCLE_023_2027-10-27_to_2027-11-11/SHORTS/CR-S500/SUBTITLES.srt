@@ -1,0 +1,39 @@
+1
+00:00:00,000 --> 00:00:06,000
+A shiny surface inside a flask is doing a different job from the vacuum around it.
+
+2
+00:00:06,000 --> 00:00:12,000
+Here is the question: Why Can a Vacuum Flask Have Shiny Walls?
+
+3
+00:00:12,000 --> 00:00:18,000
+The vacuum reduces conduction and convection across the gap. The reflective surfaces reduce the amount of thermal radiation exchanged between the walls. Together, these features slow several different routes for heat flow.
+
+4
+00:00:18,000 --> 00:00:24,000
+The next step in the mechanism is what makes the effect possible: The neck, lid and structural supports still conduct some heat.
+
+5
+00:00:24,000 --> 00:00:30,000
+In a close-up, the key evidence is the physical path itself, not an invented visual effect.
+
+6
+00:00:30,000 --> 00:00:36,000
+The important limit is that the outcome changes with real-world conditions and design.
+
+7
+00:00:36,000 --> 00:00:42,000
+Do not confuse the visible result with the underlying cause: Good insulation works by blocking more than one heat-transfer pathway.
+
+8
+00:00:42,000 --> 00:00:48,000
+A labelled diagram can make the hidden process visible, but it must remain an explanatory model.
+
+9
+00:00:48,000 --> 00:00:54,000
+The broader lesson is that the vacuum reduces conduction and convection across the gap.
+
+10
+00:00:54,000 --> 00:01:00,000
+Remember the distinction: Good insulation works by blocking more than one heat-transfer pathway.

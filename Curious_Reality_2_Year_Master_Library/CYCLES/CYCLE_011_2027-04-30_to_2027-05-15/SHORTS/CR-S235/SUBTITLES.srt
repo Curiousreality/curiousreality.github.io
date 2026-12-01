@@ -1,0 +1,39 @@
+1
+00:00:00,000 --> 00:00:06,000
+The winged dragonfly is only the final part of its life cycle.
+
+2
+00:00:06,000 --> 00:00:12,000
+Before that, it lives as a nymph in water.
+
+3
+00:00:12,000 --> 00:00:18,000
+In many species this stage lasts months or longer.
+
+4
+00:00:18,000 --> 00:00:24,000
+The exact duration depends on species, climate and habitat.
+
+5
+00:00:24,000 --> 00:00:30,000
+The nymph grows by moulting as it gets larger.
+
+6
+00:00:30,000 --> 00:00:36,000
+It hunts in the pond or stream where it developed.
+
+7
+00:00:36,000 --> 00:00:42,000
+Temperature and food availability can affect development.
+
+8
+00:00:42,000 --> 00:00:48,000
+Eventually the nymph leaves the water for its final transformation.
+
+9
+00:00:48,000 --> 00:00:54,000
+The flying adult may live for a much shorter period than the aquatic stage.
+
+10
+00:00:54,000 --> 00:01:00,000
+The dragonfly’s life is shaped by two very different worlds.

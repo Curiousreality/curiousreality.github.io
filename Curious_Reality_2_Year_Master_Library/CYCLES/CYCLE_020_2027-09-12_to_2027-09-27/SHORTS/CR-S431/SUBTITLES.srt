@@ -1,0 +1,39 @@
+1
+00:00:00,000 --> 00:00:06,000
+The internet needed more unique addresses than IPv4 could comfortably provide.
+
+2
+00:00:06,000 --> 00:00:12,000
+IPv6 uses a much larger address space.
+
+3
+00:00:12,000 --> 00:00:18,000
+Its addresses are 128 bits long.
+
+4
+00:00:18,000 --> 00:00:24,000
+Routers still forward packets using destination prefixes.
+
+5
+00:00:24,000 --> 00:00:30,000
+The protocol has its own header and hop-limit field.
+
+6
+00:00:30,000 --> 00:00:36,000
+IPv6 does not make routing disappear.
+
+7
+00:00:36,000 --> 00:00:42,000
+It changes addressing and parts of packet handling.
+
+8
+00:00:42,000 --> 00:00:48,000
+Networks can operate IPv4 and IPv6 during transition.
+
+9
+00:00:48,000 --> 00:00:54,000
+Both versions can carry internet traffic.
+
+10
+00:00:54,000 --> 00:01:00,000
+IPv6 expands the address system while keeping packet routing.

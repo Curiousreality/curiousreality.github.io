@@ -1,0 +1,39 @@
+1
+00:00:00,000 --> 00:00:06,000
+Both are frozen water, but they begin in different places.
+
+2
+00:00:06,000 --> 00:00:12,000
+What separates sea ice from glacier ice?
+
+3
+00:00:12,000 --> 00:00:18,000
+Sea ice forms when ocean water freezes; glacier ice forms on land from accumulated snow.
+
+4
+00:00:18,000 --> 00:00:24,000
+Sea ice grows from freezing seawater at the ocean surface.
+
+5
+00:00:24,000 --> 00:00:30,000
+Glacier ice begins as snow that survives and compacts over many seasons.
+
+6
+00:00:30,000 --> 00:00:36,000
+Glaciers flow under their own weight over land.
+
+7
+00:00:36,000 --> 00:00:42,000
+Sea ice can drift with ocean currents and winds.
+
+8
+00:00:42,000 --> 00:00:48,000
+Floating ice shelves are extensions of land ice, not the same thing as seasonal sea ice.
+
+9
+00:00:48,000 --> 00:00:54,000
+Origin and movement distinguish sea ice from glaciers.
+
+10
+00:00:54,000 --> 00:01:00,000
+Split-screen seasonal sea ice forming on ocean versus snow layers compacting into land glacier. The key is the mechanism, not a dramatic shortcut.

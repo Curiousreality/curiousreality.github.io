@@ -1,0 +1,29 @@
+{
+  "snapshot_date": "2026-12-01",
+  "target": {
+    "long_form": 49,
+    "shorts": 1096,
+    "total": 1145
+  },
+  "completed": {
+    "long_form": 35,
+    "shorts": 770,
+    "total": 805,
+    "total_percent": 70.31,
+    "long_form_percent": 71.43,
+    "shorts_percent": 70.26
+  },
+  "remaining": {
+    "long_form": 14,
+    "shorts": 326,
+    "total": 340
+  },
+  "visual_rows_verified": 67200,
+  "visual_row_count_pass_packages": 805,
+  "partial_legacy_folders_excluded": 0,
+  "schedule_short_slots_existing": 1072,
+  "schedule_short_slots_owner_target": 1096,
+  "short_slots_to_reconcile": 24,
+  "remaining_package_standard": "compact, owner-approved; see NEXT_PHASE_COMPACT_PACKAGE_STANDARD.md",
+  "counting_rule": "all 13 required files non-empty and visual-plan row count is exactly 600 Long-form / 60 Shorts"
+}

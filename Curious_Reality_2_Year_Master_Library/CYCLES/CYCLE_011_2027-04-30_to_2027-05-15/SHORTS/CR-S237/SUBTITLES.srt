@@ -1,0 +1,39 @@
+1
+00:00:00,000 --> 00:00:06,000
+A dragonfly hovering in place is not holding still.
+
+2
+00:00:06,000 --> 00:00:12,000
+Its wings are constantly moving.
+
+3
+00:00:12,000 --> 00:00:18,000
+The forces from each wingbeat must balance gravity and disturbances.
+
+4
+00:00:18,000 --> 00:00:24,000
+Forewing and hindwing timing changes the wake interaction.
+
+5
+00:00:24,000 --> 00:00:30,000
+Wing rotation and angle also change the force.
+
+6
+00:00:30,000 --> 00:00:36,000
+The body makes small corrections as the air moves around it.
+
+7
+00:00:36,000 --> 00:00:42,000
+Researchers compare measured flight motion with force models.
+
+8
+00:00:42,000 --> 00:00:48,000
+Hovering is a dynamic state, not a frozen pose.
+
+9
+00:00:48,000 --> 00:00:54,000
+Even a small shift in wind can require a correction.
+
+10
+00:00:54,000 --> 00:01:00,000
+The dragonfly remains in place by continually changing its motion.

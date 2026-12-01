@@ -1,0 +1,39 @@
+1
+00:00:00,000 --> 00:00:06,000
+What Does High Pressure Do to a Protein — the surprising part is easier to miss than it looks.
+
+2
+00:00:06,000 --> 00:00:12,000
+The key mechanism is pressure-dependent changes in protein conformation and ligand binding.
+
+3
+00:00:12,000 --> 00:00:18,000
+High hydrostatic pressure can shift protein folding equilibria.
+
+4
+00:00:18,000 --> 00:00:24,000
+It can interfere with ligand binding and enzyme function.
+
+5
+00:00:24,000 --> 00:00:30,000
+Some deep-sea proteins show intrinsic pressure resistance.
+
+6
+00:00:30,000 --> 00:00:36,000
+It is more specific than the idea that pressure only affects the outside shape of an animal.
+
+7
+00:00:36,000 --> 00:00:42,000
+The resistance is often incomplete and may be supported by piezolytes.
+
+8
+00:00:42,000 --> 00:00:48,000
+When the relevant condition changes, the result can change too.
+
+9
+00:00:48,000 --> 00:00:54,000
+That is why researchers separate the mechanism from the conditions under which it was measured.
+
+10
+00:00:54,000 --> 00:01:00,000
+Once you see pressure-dependent changes in protein conformation and ligand binding, the original question makes much more sense.

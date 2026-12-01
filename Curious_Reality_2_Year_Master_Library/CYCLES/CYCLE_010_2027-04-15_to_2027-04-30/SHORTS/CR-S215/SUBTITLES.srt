@@ -1,0 +1,39 @@
+1
+00:00:00,000 --> 00:00:06,000
+Water near the surface can contain oxygen from the atmosphere and photosynthesis.
+
+2
+00:00:06,000 --> 00:00:12,000
+Deep water may receive less direct replenishment.
+
+3
+00:00:12,000 --> 00:00:18,000
+Microbes and other organisms consume oxygen as organic matter decomposes.
+
+4
+00:00:18,000 --> 00:00:24,000
+If deep water remains isolated, oxygen can become depleted.
+
+5
+00:00:24,000 --> 00:00:30,000
+This can create anoxic or low-oxygen conditions.
+
+6
+00:00:30,000 --> 00:00:36,000
+Not every deep lake is anoxic.
+
+7
+00:00:36,000 --> 00:00:42,000
+Mixing, temperature, nutrients and organic inputs all matter.
+
+8
+00:00:42,000 --> 00:00:48,000
+Scientists measure dissolved oxygen at many depths.
+
+9
+00:00:48,000 --> 00:00:54,000
+Oxygen profiles help reveal whether the lake is mixing.
+
+10
+00:00:54,000 --> 00:01:00,000
+The deepest water can be chemically different from the surface.

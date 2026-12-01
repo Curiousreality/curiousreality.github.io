@@ -1,0 +1,21 @@
+{
+  "episode_id": "CR-L001",
+  "title": "How Can a Forest Help Create Its Own Rain?",
+  "format": "long_form",
+  "planned_release": "2026-12-01 06:00",
+  "timezone": "Asia/Dhaka",
+  "target_runtime_seconds": 600,
+  "narration_words": 1453,
+  "scene_count": 40,
+  "visual_timeline_rows": 600,
+  "minimum_runtime_seconds": 600,
+  "maximum_editorial_runtime_seconds": 1800,
+  "status": "SCRIPT_VISUAL_THUMBNAIL_PACKAGE_COMPLETE; FINAL_RENDER_AND_CHANNEL_CHECK_PENDING",
+  "sources": [
+    "https://doi.org/10.1038/s41586-022-05690-1",
+    "https://doi.org/10.1029/2021JD035259",
+    "https://doi.org/10.1146/annurev-environ-102017-030136",
+    "https://pubmed.ncbi.nlm.nih.gov/40811464/",
+    "https://doi.org/10.1029/2025WR043039"
+  ]
+}

@@ -1,0 +1,39 @@
+1
+00:00:00,000 --> 00:00:06,000
+A colony can react to food without any worker describing it in words.
+
+2
+00:00:06,000 --> 00:00:12,000
+Here is the question: How Do Ants Share Information Without Talking?
+
+3
+00:00:12,000 --> 00:00:18,000
+Ants use a range of chemical, tactile and sometimes visual cues; different species rely on different mixes of signals.
+
+4
+00:00:18,000 --> 00:00:24,000
+The next step in the mechanism is what makes the effect possible: Pheromone trails are important in many species but are not the only communication system.
+
+5
+00:00:24,000 --> 00:00:30,000
+In a close-up, the key evidence is the physical path itself, not an invented visual effect.
+
+6
+00:00:30,000 --> 00:00:36,000
+The important limit is that the outcome changes with real-world conditions and design.
+
+7
+00:00:36,000 --> 00:00:42,000
+Do not confuse the visible result with the underlying cause: Information can spread through chemistry and contact.
+
+8
+00:00:42,000 --> 00:00:48,000
+A labelled diagram can make the hidden process visible, but it must remain an explanatory model.
+
+9
+00:00:48,000 --> 00:00:54,000
+The broader lesson is that ants use a range of chemical, tactile and sometimes visual cues; different species rely on different mixes of signals.
+
+10
+00:00:54,000 --> 00:01:00,000
+Remember the distinction: Information can spread through chemistry and contact.

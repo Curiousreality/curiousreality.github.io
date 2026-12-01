@@ -1,0 +1,39 @@
+1
+00:00:00,000 --> 00:00:06,000
+How Can a Comb Jelly Keep Its Membranes Working Under Pressure — the surprising part is easier to miss than it looks.
+
+2
+00:00:06,000 --> 00:00:12,000
+The key mechanism is homeocurvature adaptation in comb-jelly membrane phospholipids.
+
+3
+00:00:12,000 --> 00:00:18,000
+A 2024 study analysed comb-jelly membrane lipids from depths up to four kilometres.
+
+4
+00:00:18,000 --> 00:00:24,000
+The samples retained access to non-lamellar phases at pressures above 250 bar.
+
+5
+00:00:24,000 --> 00:00:30,000
+This is a specific membrane adaptation in ctenophores.
+
+6
+00:00:30,000 --> 00:00:36,000
+It is more specific than the idea that all deep-sea membranes use one universal lipid recipe.
+
+7
+00:00:36,000 --> 00:00:42,000
+It should not be presented as the mechanism used by every deep-sea animal.
+
+8
+00:00:42,000 --> 00:00:48,000
+When the relevant condition changes, the result can change too.
+
+9
+00:00:48,000 --> 00:00:54,000
+That is why researchers separate the mechanism from the conditions under which it was measured.
+
+10
+00:00:54,000 --> 00:01:00,000
+Once you see homeocurvature adaptation in comb-jelly membrane phospholipids, the original question makes much more sense.

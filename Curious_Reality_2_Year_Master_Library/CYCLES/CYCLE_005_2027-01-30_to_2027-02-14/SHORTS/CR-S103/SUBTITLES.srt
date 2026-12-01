@@ -1,0 +1,39 @@
+1
+00:00:00,000 --> 00:00:06,000
+A dune has a gentle side facing the wind and a steeper side facing away.
+
+2
+00:00:06,000 --> 00:00:12,000
+The steep side is called the slip face.
+
+3
+00:00:12,000 --> 00:00:18,000
+Wind moves grains up the gentle slope by hopping and creeping.
+
+4
+00:00:18,000 --> 00:00:24,000
+At the crest, grains accumulate near the brink.
+
+5
+00:00:24,000 --> 00:00:30,000
+When the slope becomes unstable, they avalanche down the lee side.
+
+6
+00:00:30,000 --> 00:00:36,000
+The avalanches rebuild the slip face again and again.
+
+7
+00:00:36,000 --> 00:00:42,000
+The angle depends on the sand and the local conditions.
+
+8
+00:00:42,000 --> 00:00:48,000
+The dune’s steep face is not carved by a single wave.
+
+9
+00:00:48,000 --> 00:00:54,000
+It is maintained by repeated small grain avalanches.
+
+10
+00:00:54,000 --> 00:01:00,000
+The dune holds its shape while constantly rebuilding it.

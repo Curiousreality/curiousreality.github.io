@@ -1,0 +1,39 @@
+1
+00:00:00,000 --> 00:00:06,000
+Not every blue flash above a thunderstorm grows into a tall jet.
+
+2
+00:00:06,000 --> 00:00:12,000
+Some are called blue starters.
+
+3
+00:00:12,000 --> 00:00:18,000
+They are shorter upward electrical discharges that begin near the cloud top.
+
+4
+00:00:18,000 --> 00:00:24,000
+A developed blue jet can continue farther into the stratosphere.
+
+5
+00:00:24,000 --> 00:00:30,000
+The boundary between categories depends on observed development and measurement.
+
+6
+00:00:30,000 --> 00:00:36,000
+They are often difficult to capture from the ground.
+
+7
+00:00:36,000 --> 00:00:42,000
+High-speed cameras help separate short starters from longer jets.
+
+8
+00:00:42,000 --> 00:00:48,000
+The blue colour comes from emissions in the upper atmosphere.
+
+9
+00:00:48,000 --> 00:00:54,000
+A short upward flash is not automatically a gigantic jet.
+
+10
+00:00:54,000 --> 00:01:00,000
+The path and height matter.

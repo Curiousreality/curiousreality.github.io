@@ -1,0 +1,43 @@
+{
+  "cycle": "011",
+  "package_dirs": 23,
+  "standardized_episode_files": 299,
+  "missing_files": [],
+  "empty_files": [],
+  "placeholder_files_removed": [
+    "CR-S227_PRODUCTION_SLOT.md",
+    "CR-S240_PRODUCTION_SLOT.md",
+    "CR-S232_PRODUCTION_SLOT.md",
+    "CR-S222_PRODUCTION_SLOT.md",
+    "CR-S230_PRODUCTION_SLOT.md",
+    "CR-S239_PRODUCTION_SLOT.md",
+    "CR-S229_PRODUCTION_SLOT.md",
+    "CR-S234_PRODUCTION_SLOT.md",
+    "CR-S242_PRODUCTION_SLOT.md",
+    "CR-S236_PRODUCTION_SLOT.md",
+    "CR-S237_PRODUCTION_SLOT.md",
+    "CR-S238_PRODUCTION_SLOT.md",
+    "CR-S233_PRODUCTION_SLOT.md",
+    "CR-S231_PRODUCTION_SLOT.md",
+    "CR-S235_PRODUCTION_SLOT.md",
+    "CR-S224_PRODUCTION_SLOT.md",
+    "CR-S223_PRODUCTION_SLOT.md",
+    "CR-S226_PRODUCTION_SLOT.md",
+    "CR-S225_PRODUCTION_SLOT.md",
+    "CR-S221_PRODUCTION_SLOT.md",
+    "CR-S241_PRODUCTION_SLOT.md",
+    "CR-S228_PRODUCTION_SLOT.md"
+  ],
+  "remaining_short_placeholders": 0,
+  "long_visual_rows": 600,
+  "short_visual_rows": [
+    60
+  ],
+  "long_related_shorts": 7,
+  "standalone_shorts": 15,
+  "package_files": 299,
+  "zip_test": null,
+  "zip_entries": 303,
+  "zip_bytes": 292122,
+  "sha256": "9d15e092a912215e85891a26e6fc41d1f2a0e0c707432b7cb660882990632259"
+}

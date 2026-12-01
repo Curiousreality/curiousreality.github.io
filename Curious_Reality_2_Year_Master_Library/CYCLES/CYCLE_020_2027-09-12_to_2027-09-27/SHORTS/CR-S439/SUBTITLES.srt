@@ -1,0 +1,39 @@
+1
+00:00:00,000 --> 00:00:06,000
+A network can sometimes advertise one larger prefix for many smaller networks.
+
+2
+00:00:06,000 --> 00:00:12,000
+That is route aggregation.
+
+3
+00:00:12,000 --> 00:00:18,000
+It reduces the number of individual routes another network must store.
+
+4
+00:00:18,000 --> 00:00:24,000
+The aggregate represents a block of destination addresses.
+
+5
+00:00:24,000 --> 00:00:30,000
+A more specific route can still be advertised for an exception.
+
+6
+00:00:30,000 --> 00:00:36,000
+Longest-prefix match lets that specific route take priority.
+
+7
+00:00:36,000 --> 00:00:42,000
+Aggregation depends on address allocation and topology.
+
+8
+00:00:42,000 --> 00:00:48,000
+Incorrect aggregation can blackhole traffic if destinations are not reachable.
+
+9
+00:00:48,000 --> 00:00:54,000
+CIDR made flexible prefix lengths central to modern routing.
+
+10
+00:00:54,000 --> 00:01:00,000
+Route summaries help the global routing system scale.

@@ -1,0 +1,39 @@
+1
+00:00:00,000 --> 00:00:06,000
+A little water can change how grains touch and slide against one another.
+
+2
+00:00:06,000 --> 00:00:12,000
+Moisture can alter cohesion and friction at grain contacts.
+
+3
+00:00:12,000 --> 00:00:18,000
+Granular sound studies examine how contact and shear conditions influence acoustic emission.
+
+4
+00:00:18,000 --> 00:00:24,000
+A thin liquid bridge may change grain resistance and the way layers slip.
+
+5
+00:00:24,000 --> 00:00:30,000
+Patitsas 2022 reviews squeaky and booming sand mechanics with contact-based models.
+
+6
+00:00:30,000 --> 00:00:36,000
+Avoid a universal claim that wet sand always stops singing; conditions differ.
+
+7
+00:00:36,000 --> 00:00:42,000
+A careful comparison keeps the setup and its limits visible: Avoid a universal claim that wet sand always stops singing; conditions differ.
+
+8
+00:00:42,000 --> 00:00:48,000
+The state of the grain contacts matters as much as the dune shape.
+
+9
+00:00:48,000 --> 00:00:54,000
+A wide field recording location
+
+10
+00:00:54,000 --> 00:01:00,000
+The dune surface after the flow stops

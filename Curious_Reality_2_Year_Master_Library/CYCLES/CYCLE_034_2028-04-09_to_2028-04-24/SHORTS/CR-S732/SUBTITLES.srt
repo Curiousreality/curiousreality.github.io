@@ -1,0 +1,39 @@
+1
+00:00:00,000 --> 00:00:06,000
+Turn a growing seedling onto its side. Visible movement follows the initial cellular response.
+
+2
+00:00:06,000 --> 00:00:12,000
+The root can begin responding quickly. Visible movement follows the initial cellular response.
+
+3
+00:00:12,000 --> 00:00:18,000
+Amyloplasts shift inside statocytes. Visible movement follows the initial cellular response.
+
+4
+00:00:18,000 --> 00:00:24,000
+Signals change membrane and transporter activity. Visible movement follows the initial cellular response.
+
+5
+00:00:24,000 --> 00:00:30,000
+Auxin distribution begins to shift. Visible movement follows the initial cellular response.
+
+6
+00:00:30,000 --> 00:00:36,000
+Cells alter their growth rates. Visible movement follows the initial cellular response.
+
+7
+00:00:36,000 --> 00:00:42,000
+Visible curvature takes longer to accumulate. Visible movement follows the initial cellular response.
+
+8
+00:00:42,000 --> 00:00:48,000
+The timing depends on species and conditions. Visible movement follows the initial cellular response.
+
+9
+00:00:48,000 --> 00:00:54,000
+The first response is cellular. Visible movement follows the initial cellular response.
+
+10
+00:00:54,000 --> 00:01:00,000
+The bend is the result you can see later. Visible movement follows the initial cellular response.

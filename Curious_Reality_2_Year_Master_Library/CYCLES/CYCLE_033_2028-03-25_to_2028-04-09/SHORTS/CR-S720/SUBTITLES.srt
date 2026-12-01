@@ -1,0 +1,39 @@
+1
+00:00:00,000 --> 00:00:06,000
+Trees do not always stop water movement after sunset. Vapour moves along a humidity gradient.
+
+2
+00:00:06,000 --> 00:00:12,000
+Some species keep stomata partly open at night. Vapour moves along a humidity gradient.
+
+3
+00:00:12,000 --> 00:00:18,000
+Water loss can continue. Vapour moves along a humidity gradient.
+
+4
+00:00:18,000 --> 00:00:24,000
+Root pressure may contribute in certain plants and conditions. Vapour moves along a humidity gradient.
+
+5
+00:00:24,000 --> 00:00:30,000
+But it is not the main explanation for tall-tree ascent. Vapour moves along a humidity gradient.
+
+6
+00:00:30,000 --> 00:00:36,000
+Night humidity and temperature change the gradient. Vapour moves along a humidity gradient.
+
+7
+00:00:36,000 --> 00:00:42,000
+Species differ in nighttime behaviour. Vapour moves along a humidity gradient.
+
+8
+00:00:42,000 --> 00:00:48,000
+The hydraulic system does not simply switch off. Vapour moves along a humidity gradient.
+
+9
+00:00:48,000 --> 00:00:54,000
+Water movement follows conditions. Vapour moves along a humidity gradient.
+
+10
+00:00:54,000 --> 00:01:00,000
+Daylight makes the pull stronger in many settings, not exclusive. Vapour moves along a humidity gradient.

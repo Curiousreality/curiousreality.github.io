@@ -1,0 +1,39 @@
+1
+00:00:00,000 --> 00:00:06,000
+Not every strange magnetic shift becomes a full reversal.
+
+2
+00:00:06,000 --> 00:00:12,000
+What is the difference between an excursion and a reversal?
+
+3
+00:00:12,000 --> 00:00:18,000
+A geomagnetic excursion is a significant change in field direction or strength that later returns to the prior polarity.
+
+4
+00:00:18,000 --> 00:00:24,000
+The field can weaken and the magnetic poles can move far from their usual locations.
+
+5
+00:00:24,000 --> 00:00:30,000
+An excursion can be recorded in lavas and sediments.
+
+6
+00:00:30,000 --> 00:00:36,000
+A full reversal ends with the opposite dominant polarity.
+
+7
+00:00:36,000 --> 00:00:42,000
+The distinction is determined from the longer-term record.
+
+8
+00:00:42,000 --> 00:00:48,000
+Terms can differ in precise usage across research, so cite the chosen scientific definition.
+
+9
+00:00:48,000 --> 00:00:54,000
+A temporary detour and a completed polarity switch are not the same event.
+
+10
+00:00:54,000 --> 00:01:00,000
+Side-by-side magnetic field trajectories: excursion returns to original polarity, reversal proceeds to opposite polarity. The key is the mechanism, not a dramatic shortcut.

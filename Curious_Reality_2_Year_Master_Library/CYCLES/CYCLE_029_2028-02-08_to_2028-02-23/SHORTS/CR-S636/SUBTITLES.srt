@@ -1,0 +1,39 @@
+1
+00:00:00,000 --> 00:00:06,000
+A desert dune is a natural laboratory for studying a material that is hard to predict.
+
+2
+00:00:06,000 --> 00:00:12,000
+Its sound gives researchers an observable signal from a complicated granular flow.
+
+3
+00:00:12,000 --> 00:00:18,000
+Comparing field recordings with laboratory flows lets scientists test mechanisms.
+
+4
+00:00:18,000 --> 00:00:24,000
+The same physics can matter in landslides, hoppers and industrial powders.
+
+5
+00:00:24,000 --> 00:00:30,000
+The dune studies connect natural observation with controlled experiments.
+
+6
+00:00:30,000 --> 00:00:36,000
+One dune cannot represent every granular material or hazard.
+
+7
+00:00:36,000 --> 00:00:42,000
+A careful comparison keeps the setup and its limits visible: One dune cannot represent every granular material or hazard.
+
+8
+00:00:42,000 --> 00:00:48,000
+A rare sound can reveal a broad scientific problem.
+
+9
+00:00:48,000 --> 00:00:54,000
+A wide field recording location
+
+10
+00:00:54,000 --> 00:01:00,000
+The dune surface after the flow stops

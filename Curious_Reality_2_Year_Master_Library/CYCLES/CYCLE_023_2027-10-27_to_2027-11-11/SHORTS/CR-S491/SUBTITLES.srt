@@ -1,0 +1,39 @@
+1
+00:00:00,000 --> 00:00:06,000
+A cold glass can become wet even when no water has been poured over its outside.
+
+2
+00:00:06,000 --> 00:00:12,000
+Here is the question: Why Does Condensation Form on a Cold Glass?
+
+3
+00:00:12,000 --> 00:00:18,000
+Air contains water vapour. When humid air touches a surface colder than its dew point, some vapour condenses into liquid droplets. The glass is cooling the nearby air enough for water to leave the gas phase.
+
+4
+00:00:18,000 --> 00:00:24,000
+The next step in the mechanism is what makes the effect possible: The water usually comes from the surrounding air, not through the glass.
+
+5
+00:00:24,000 --> 00:00:30,000
+In a close-up, the key evidence is the physical path itself, not an invented visual effect.
+
+6
+00:00:30,000 --> 00:00:36,000
+The important limit is that the outcome changes with real-world conditions and design.
+
+7
+00:00:36,000 --> 00:00:42,000
+Do not confuse the visible result with the underlying cause: A cold surface can reveal invisible humidity.
+
+8
+00:00:42,000 --> 00:00:48,000
+A labelled diagram can make the hidden process visible, but it must remain an explanatory model.
+
+9
+00:00:48,000 --> 00:00:54,000
+The broader lesson is that air contains water vapour.
+
+10
+00:00:54,000 --> 00:01:00,000
+Remember the distinction: A cold surface can reveal invisible humidity.

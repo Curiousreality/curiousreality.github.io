@@ -1,0 +1,39 @@
+1
+00:00:00,000 --> 00:00:06,000
+Why Does an E-Reader Still Need a Battery?
+
+2
+00:00:06,000 --> 00:00:12,000
+The hidden clue is electronics that manage reading, storage and connectivity.
+
+3
+00:00:12,000 --> 00:00:18,000
+The screen holds the image, but the device still runs a processor and other circuits.
+
+4
+00:00:18,000 --> 00:00:24,000
+The evidence is specific: E Ink explains display bistability, while device functions remain separate power loads.
+
+5
+00:00:24,000 --> 00:00:30,000
+This matters because whole-device energy cannot be inferred from the panel’s zero image-hold power.
+
+6
+00:00:30,000 --> 00:00:36,000
+A common misconception is the display alone determines the whole battery life.
+
+7
+00:00:36,000 --> 00:00:42,000
+The important limit is battery life depends on wireless use, front-light use, processor activity and update frequency; another error is an e-reader only uses electricity when the page changes.
+
+8
+00:00:42,000 --> 00:00:48,000
+Engineers or researchers test this by measuring processor, radio, screen refresh and front light separately; they also check logging power across reading, sleep, sync and illumination states.
+
+9
+00:00:48,000 --> 00:00:54,000
+The result is not magic or a perfect system; it is a physical process with measurable trade-offs and operating conditions.
+
+10
+00:00:54,000 --> 00:01:00,000
+The takeaway: bistable display technology reduces one load, not every load.

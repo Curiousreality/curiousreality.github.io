@@ -1,0 +1,39 @@
+1
+00:00:00,000 --> 00:00:06,000
+Water molecules move randomly at microscopic scales.
+
+2
+00:00:06,000 --> 00:00:12,000
+In tissue, their movement can be constrained by cell structures.
+
+3
+00:00:12,000 --> 00:00:18,000
+Diffusion-weighted MRI is sensitive to that motion.
+
+4
+00:00:18,000 --> 00:00:24,000
+The scanner applies gradients that make moving spins lose signal differently.
+
+5
+00:00:24,000 --> 00:00:30,000
+The resulting image can reveal differences in apparent water diffusion.
+
+6
+00:00:30,000 --> 00:00:36,000
+This is useful in specific clinical contexts.
+
+7
+00:00:36,000 --> 00:00:42,000
+But it is not a direct movie of individual water molecules.
+
+8
+00:00:42,000 --> 00:00:48,000
+The measurement depends on sequence and tissue conditions.
+
+9
+00:00:48,000 --> 00:00:54,000
+Diffusion maps are interpreted alongside other images.
+
+10
+00:00:54,000 --> 00:01:00,000
+MRI can sense microscopic motion through its effect on signal.

@@ -1,0 +1,39 @@
+1
+00:00:00,000 --> 00:00:06,000
+A wave can move through a space yet create points that stay almost still.
+
+2
+00:00:06,000 --> 00:00:12,000
+Standing waves form when waves traveling in opposite directions interfere.
+
+3
+00:00:12,000 --> 00:00:18,000
+Their fixed nodes and oscillating antinodes create a repeating spatial pattern.
+
+4
+00:00:18,000 --> 00:00:24,000
+Reflections and boundary conditions determine where those nodes form.
+
+5
+00:00:24,000 --> 00:00:30,000
+OpenStax explains standing waves, nodes, antinodes and resonance.
+
+6
+00:00:30,000 --> 00:00:36,000
+A plate mode is two-dimensional and more complex than a string’s one-dimensional standing wave.
+
+7
+00:00:36,000 --> 00:00:42,000
+A careful comparison keeps the setup and its limits visible: A plate mode is two-dimensional and more complex than a string’s one-dimensional standing wave.
+
+8
+00:00:42,000 --> 00:00:48,000
+The pattern is built from wave interference and constraints.
+
+9
+00:00:48,000 --> 00:00:54,000
+A real experimental setup with clear labels
+
+10
+00:00:54,000 --> 00:01:00,000
+The plate returning to rest

@@ -1,0 +1,39 @@
+1
+00:00:00,000 --> 00:00:06,000
+There is a region above the South Atlantic where Earth’s magnetic field is unusually weak.
+
+2
+00:00:06,000 --> 00:00:12,000
+Why is this region important to satellites?
+
+3
+00:00:12,000 --> 00:00:18,000
+The South Atlantic Anomaly is a feature of the present geomagnetic field, not a hole through the planet.
+
+4
+00:00:18,000 --> 00:00:24,000
+The field’s shape is not a perfect dipole.
+
+5
+00:00:24,000 --> 00:00:30,000
+Satellites passing through the region can encounter increased energetic-particle exposure.
+
+6
+00:00:30,000 --> 00:00:36,000
+Spacecraft operators account for the environment when planning operations.
+
+7
+00:00:36,000 --> 00:00:42,000
+The anomaly changes over time as the field evolves.
+
+8
+00:00:42,000 --> 00:00:48,000
+It is not evidence that the entire magnetic field has vanished or that a global reversal is underway.
+
+9
+00:00:48,000 --> 00:00:54,000
+Regional field structure matters for space technology even when global polarity remains normal.
+
+10
+00:00:54,000 --> 00:01:00,000
+Earth magnetic field intensity map with South Atlantic region highlighted, satellite orbit crossing. The key is the mechanism, not a dramatic shortcut.

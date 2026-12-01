@@ -1,0 +1,39 @@
+1
+00:00:00,000 --> 00:00:06,000
+Adjacent xylem conduits are connected through pits. Survival depends on several traits working together.
+
+2
+00:00:06,000 --> 00:00:12,000
+A pit is not a wide open hole. Survival depends on several traits working together.
+
+3
+00:00:12,000 --> 00:00:18,000
+It contains a porous membrane. Survival depends on several traits working together.
+
+4
+00:00:18,000 --> 00:00:24,000
+Water can pass through its pores. Survival depends on several traits working together.
+
+5
+00:00:24,000 --> 00:00:30,000
+The membrane can restrict air entry. Survival depends on several traits working together.
+
+6
+00:00:30,000 --> 00:00:36,000
+But high pressure differences can allow air seeding. Survival depends on several traits working together.
+
+7
+00:00:36,000 --> 00:00:42,000
+Pit structure varies across species. Survival depends on several traits working together.
+
+8
+00:00:42,000 --> 00:00:48,000
+It affects both flow and safety. Survival depends on several traits working together.
+
+9
+00:00:48,000 --> 00:00:54,000
+A tiny membrane helps protect a giant tree. Survival depends on several traits working together.
+
+10
+00:00:54,000 --> 00:01:00,000
+The smallest structures can control a whole pathway. Survival depends on several traits working together.

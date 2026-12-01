@@ -1,0 +1,228 @@
+{
+  "cycle": 17,
+  "window": "2027-07-29_to_2027-08-13",
+  "anchor": "CR-L017",
+  "package_count": 23,
+  "required_files_per_package": 13,
+  "required_files_nonempty": 299,
+  "missing_files": [],
+  "empty_files": [],
+  "placeholder_hits": [],
+  "bad_visual_rows": [],
+  "long_related_shorts": 7,
+  "standalone_shorts": 15,
+  "packages": [
+    {
+      "id": "CR-L017",
+      "type": "LONG_FORM",
+      "title": "How Can a Satellite Stay in Orbit While Constantly Falling?",
+      "relationship": "ANCHOR",
+      "files": 13,
+      "visual_rows": 600,
+      "narration_words": 1505
+    },
+    {
+      "id": "CR-S353",
+      "type": "SHORT",
+      "title": "Why Does a Satellite Not Fall Straight Down?",
+      "relationship": "STANDALONE",
+      "files": 13,
+      "visual_rows": 60,
+      "narration_words": 145
+    },
+    {
+      "id": "CR-S354",
+      "type": "SHORT",
+      "title": "How Fast Must a Satellite Travel in Low Earth Orbit?",
+      "relationship": "LONG_RELATED",
+      "files": 13,
+      "visual_rows": 60,
+      "narration_words": 162
+    },
+    {
+      "id": "CR-S355",
+      "type": "SHORT",
+      "title": "Why Does the ISS See So Many Sunrises?",
+      "relationship": "STANDALONE",
+      "files": 13,
+      "visual_rows": 60,
+      "narration_words": 156
+    },
+    {
+      "id": "CR-S356",
+      "type": "SHORT",
+      "title": "What Keeps an Orbiting Satellite Curving Around Earth?",
+      "relationship": "STANDALONE",
+      "files": 13,
+      "visual_rows": 60,
+      "narration_words": 143
+    },
+    {
+      "id": "CR-S357",
+      "type": "SHORT",
+      "title": "Why Does a Satellite Need a Sideways Launch?",
+      "relationship": "LONG_RELATED",
+      "files": 13,
+      "visual_rows": 60,
+      "narration_words": 155
+    },
+    {
+      "id": "CR-S358",
+      "type": "SHORT",
+      "title": "Why Is the ISS Orbit Tilted 51.6 Degrees?",
+      "relationship": "STANDALONE",
+      "files": 13,
+      "visual_rows": 60,
+      "narration_words": 145
+    },
+    {
+      "id": "CR-S359",
+      "type": "SHORT",
+      "title": "What Is the Difference Between Perigee and Apogee?",
+      "relationship": "STANDALONE",
+      "files": 13,
+      "visual_rows": 60,
+      "narration_words": 150
+    },
+    {
+      "id": "CR-S360",
+      "type": "SHORT",
+      "title": "How Can a Tiny Engine Burn Raise an Orbit?",
+      "relationship": "LONG_RELATED",
+      "files": 13,
+      "visual_rows": 60,
+      "narration_words": 167
+    },
+    {
+      "id": "CR-S361",
+      "type": "SHORT",
+      "title": "Does Gravity Exist on the International Space Station?",
+      "relationship": "STANDALONE",
+      "files": 13,
+      "visual_rows": 60,
+      "narration_words": 151
+    },
+    {
+      "id": "CR-S362",
+      "type": "SHORT",
+      "title": "Why Does the ISS Need Reboosts?",
+      "relationship": "STANDALONE",
+      "files": 13,
+      "visual_rows": 60,
+      "narration_words": 139
+    },
+    {
+      "id": "CR-S363",
+      "type": "SHORT",
+      "title": "Can Solar Activity Change a Satellite\u2019s Orbit?",
+      "relationship": "LONG_RELATED",
+      "files": 13,
+      "visual_rows": 60,
+      "narration_words": 147
+    },
+    {
+      "id": "CR-S364",
+      "type": "SHORT",
+      "title": "Why Do Satellites Eventually Re-Enter?",
+      "relationship": "STANDALONE",
+      "files": 13,
+      "visual_rows": 60,
+      "narration_words": 142
+    },
+    {
+      "id": "CR-S365",
+      "type": "SHORT",
+      "title": "What Makes a Satellite Geostationary?",
+      "relationship": "STANDALONE",
+      "files": 13,
+      "visual_rows": 60,
+      "narration_words": 144
+    },
+    {
+      "id": "CR-S366",
+      "type": "SHORT",
+      "title": "Why Are Geostationary Satellites So Far Away?",
+      "relationship": "LONG_RELATED",
+      "files": 13,
+      "visual_rows": 60,
+      "narration_words": 146
+    },
+    {
+      "id": "CR-S367",
+      "type": "SHORT",
+      "title": "Why Do Geostationary Satellites Drift?",
+      "relationship": "STANDALONE",
+      "files": 13,
+      "visual_rows": 60,
+      "narration_words": 138
+    },
+    {
+      "id": "CR-S368",
+      "type": "SHORT",
+      "title": "How Fast Is Space Junk Moving?",
+      "relationship": "STANDALONE",
+      "files": 13,
+      "visual_rows": 60,
+      "narration_words": 144
+    },
+    {
+      "id": "CR-S369",
+      "type": "SHORT",
+      "title": "Why Can a Paint Fleck Damage a Spacecraft?",
+      "relationship": "LONG_RELATED",
+      "files": 13,
+      "visual_rows": 60,
+      "narration_words": 155
+    },
+    {
+      "id": "CR-S370",
+      "type": "SHORT",
+      "title": "How Do Satellites Avoid Colliding With Space Debris?",
+      "relationship": "STANDALONE",
+      "files": 13,
+      "visual_rows": 60,
+      "narration_words": 145
+    },
+    {
+      "id": "CR-S371",
+      "type": "SHORT",
+      "title": "Why Do Satellites Not All Use the Same Orbit?",
+      "relationship": "STANDALONE",
+      "files": 13,
+      "visual_rows": 60,
+      "narration_words": 154
+    },
+    {
+      "id": "CR-S372",
+      "type": "SHORT",
+      "title": "What Happens If a Satellite Loses Its Orientation?",
+      "relationship": "LONG_RELATED",
+      "files": 13,
+      "visual_rows": 60,
+      "narration_words": 156
+    },
+    {
+      "id": "CR-S373",
+      "type": "SHORT",
+      "title": "Why Is Space Not Completely Empty?",
+      "relationship": "STANDALONE",
+      "files": 13,
+      "visual_rows": 60,
+      "narration_words": 147
+    },
+    {
+      "id": "CR-S374",
+      "type": "SHORT",
+      "title": "Can an Orbit Last Forever?",
+      "relationship": "STANDALONE",
+      "files": 13,
+      "visual_rows": 60,
+      "narration_words": 138
+    }
+  ],
+  "written_quality_note": "Structural QA verifies all required files, script length floor, SRT presence, and exact per-second visual coverage. External specialist review, channel duplicate clearance and rendered media QC remain open.",
+  "zip_entries": 303,
+  "zip_test": null,
+  "zip_bytes": 326347,
+  "sha256": "82fa317ad101de2ca66eda63e360d7d338e7ae277372d335d2abe60434b73fc3"
+}

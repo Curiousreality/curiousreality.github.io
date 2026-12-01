@@ -1,0 +1,39 @@
+1
+00:00:00,000 --> 00:00:06,000
+A crater lake is defined by the basin that holds it.
+
+2
+00:00:06,000 --> 00:00:12,000
+Many sit inside volcanic craters or calderas.
+
+3
+00:00:12,000 --> 00:00:18,000
+Some are fed by rain and streams.
+
+4
+00:00:18,000 --> 00:00:24,000
+Others receive groundwater from surrounding rocks.
+
+5
+00:00:24,000 --> 00:00:30,000
+Volcanic gases can influence the chemistry of some crater lakes.
+
+6
+00:00:30,000 --> 00:00:36,000
+But not every crater lake is gas-rich or dangerous.
+
+7
+00:00:36,000 --> 00:00:42,000
+The surrounding geology determines which gases and minerals can enter.
+
+8
+00:00:42,000 --> 00:00:48,000
+Depth, mixing and climate also shape the water column.
+
+9
+00:00:48,000 --> 00:00:54,000
+A crater is a clue to the landscape, not a diagnosis of its water.
+
+10
+00:00:54,000 --> 00:01:00,000
+Scientists need measurements before drawing conclusions.

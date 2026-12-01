@@ -1,0 +1,39 @@
+1
+00:00:00,000 --> 00:00:06,000
+A red sprite is an electrical discharge, but it is not an ordinary lightning bolt.
+
+2
+00:00:06,000 --> 00:00:12,000
+It forms in the thin mesosphere above a thunderstorm.
+
+3
+00:00:12,000 --> 00:00:18,000
+The air is far less dense there than near the ground.
+
+4
+00:00:18,000 --> 00:00:24,000
+Its luminous structure is associated with excited atmospheric molecules and plasma processes.
+
+5
+00:00:24,000 --> 00:00:30,000
+It is often triggered by a powerful lightning flash below.
+
+6
+00:00:30,000 --> 00:00:36,000
+The sprite does not simply extend the same hot channel into space.
+
+7
+00:00:36,000 --> 00:00:42,000
+Its temperature and physical conditions are different.
+
+8
+00:00:42,000 --> 00:00:48,000
+Scientists study it as a transient luminous event.
+
+9
+00:00:48,000 --> 00:00:54,000
+So the most accurate answer is yes, it is electrical—but no, it is not just a normal bolt moving upward.
+
+10
+00:00:54,000 --> 00:01:00,000
+The distinction explains its different colour and shape.

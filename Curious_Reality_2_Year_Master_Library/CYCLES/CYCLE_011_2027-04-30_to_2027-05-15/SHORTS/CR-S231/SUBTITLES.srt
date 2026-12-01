@@ -1,0 +1,39 @@
+1
+00:00:00,000 --> 00:00:06,000
+A dragonfly wing looks delicate, but it handles repeated heavy aerodynamic loads.
+
+2
+00:00:06,000 --> 00:00:12,000
+Its surface is supported by a network of veins.
+
+3
+00:00:12,000 --> 00:00:18,000
+The membrane is thin and lightweight.
+
+4
+00:00:18,000 --> 00:00:24,000
+Corrugation adds stiffness in important directions.
+
+5
+00:00:24,000 --> 00:00:30,000
+Specialised joints allow controlled deformation.
+
+6
+00:00:30,000 --> 00:00:36,000
+The wing can flex and twist without behaving like a rigid plank.
+
+7
+00:00:36,000 --> 00:00:42,000
+That changes its camber and aerodynamic force.
+
+8
+00:00:42,000 --> 00:00:48,000
+Researchers study the structure with scans and mechanical tests.
+
+9
+00:00:48,000 --> 00:00:54,000
+The balance between stiffness and flexibility is essential.
+
+10
+00:00:54,000 --> 00:01:00,000
+A strong wing is not necessarily an inflexible wing.

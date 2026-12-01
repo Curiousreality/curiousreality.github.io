@@ -1,0 +1,50 @@
+﻿cycle,long_id,provisional_release_local,title,candidate_source,status,minimum_duration,research_lock
+1,CR-L001,2026-12-01 06:00 Asia/Dhaka,How Can a Forest Help Create Its Own Rain?,Existing 24-month roadmap,COMPACT WRITTEN PACKAGE COMPLETE / REVIEW PENDING,10 minutes,PENDING
+2,CR-L002,2026-12-16 06:00 Asia/Dhaka,How Do Migrating Animals Find Their Way Across Continents?,Existing 24-month roadmap,COMPACT WRITTEN PACKAGE COMPLETE / REVIEW PENDING,10 minutes,PENDING
+3,CR-L003,2026-12-31 06:00 Asia/Dhaka,Why Can’t You See the Blind Spot in Your Own Vision?,Existing 24-month roadmap,COMPACT WRITTEN PACKAGE COMPLETE / REVIEW PENDING,10 minutes,PENDING
+4,CR-L004,2027-01-15 06:00 Asia/Dhaka,How Does Your Brain Pick One Voice Out of a Crowd?,Existing 24-month roadmap,COMPACT WRITTEN PACKAGE COMPLETE / REVIEW PENDING,10 minutes,PENDING
+5,CR-L005,2027-01-30 06:00 Asia/Dhaka,How Can Sand Flow Like a Liquid?,Existing 24-month roadmap,TOPIC-CANDIDATE / DUPLICATE-CHECK + RESEARCH REQUIRED,10 minutes,PENDING
+6,CR-L006,2027-02-14 06:00 Asia/Dhaka,Why Is Glass a Solid Even Though Its Atoms Are Disordered?,Existing 24-month roadmap,TOPIC-CANDIDATE / DUPLICATE-CHECK + RESEARCH REQUIRED,10 minutes,PENDING
+7,CR-L007,2027-03-01 06:00 Asia/Dhaka,How Does a Thunderstorm Build Up Lightning?,Existing 24-month roadmap,TOPIC-CANDIDATE / DUPLICATE-CHECK + RESEARCH REQUIRED,10 minutes,PENDING
+8,CR-L008,2027-03-16 06:00 Asia/Dhaka,What Are the Red and Blue Flashes Above Thunderstorms?,Existing 24-month roadmap,TOPIC-CANDIDATE / DUPLICATE-CHECK + RESEARCH REQUIRED,10 minutes,PENDING
+9,CR-L009,2027-03-31 06:00 Asia/Dhaka,How Can a Lake Exist at the Bottom of the Ocean?,Existing 24-month roadmap,TOPIC-CANDIDATE / DUPLICATE-CHECK + RESEARCH REQUIRED,10 minutes,PENDING
+10,CR-L010,2027-04-15 06:00 Asia/Dhaka,How Can a Lake Release a Huge Cloud of Gas?,Existing 24-month roadmap,TOPIC-CANDIDATE / DUPLICATE-CHECK + RESEARCH REQUIRED,10 minutes,PENDING
+11,CR-L011,2027-04-30 06:00 Asia/Dhaka,How Do Dragonflies Control Flight So Precisely?,Existing 24-month roadmap,TOPIC-CANDIDATE / DUPLICATE-CHECK + RESEARCH REQUIRED,10 minutes,PENDING
+12,CR-L012,2027-05-15 06:00 Asia/Dhaka,How Can a Hummingbird Hover in Mid-Air?,Existing 24-month roadmap,TOPIC-CANDIDATE / DUPLICATE-CHECK + RESEARCH REQUIRED,10 minutes,PENDING
+13,CR-L013,2027-05-30 06:00 Asia/Dhaka,How Can a Metal Remember Its Original Shape?,Existing 24-month roadmap,TOPIC-CANDIDATE / DUPLICATE-CHECK + RESEARCH REQUIRED,10 minutes,PENDING
+14,CR-L014,2027-06-14 06:00 Asia/Dhaka,Why Does a Rechargeable Battery Gradually Lose Capacity?,Existing 24-month roadmap,TOPIC-CANDIDATE / DUPLICATE-CHECK + RESEARCH REQUIRED,10 minutes,PENDING
+15,CR-L015,2027-06-29 06:00 Asia/Dhaka,How Do Deep-Sea Animals Survive Enormous Pressure?,Existing 24-month roadmap,TOPIC-CANDIDATE / DUPLICATE-CHECK + RESEARCH REQUIRED,10 minutes,PENDING
+16,CR-L016,2027-07-14 06:00 Asia/Dhaka,How Can a Wood Frog Survive Being Partly Frozen?,Existing 24-month roadmap,TOPIC-CANDIDATE / DUPLICATE-CHECK + RESEARCH REQUIRED,10 minutes,PENDING
+17,CR-L017,2027-07-29 06:00 Asia/Dhaka,How Can a Satellite Stay in Orbit While Constantly Falling?,Existing 24-month roadmap,TOPIC-CANDIDATE / DUPLICATE-CHECK + RESEARCH REQUIRED,10 minutes,PENDING
+18,CR-L018,2027-08-13 06:00 Asia/Dhaka,Why Does the Moon Look Larger Near the Horizon?,Existing 24-month roadmap,TOPIC-CANDIDATE / DUPLICATE-CHECK + RESEARCH REQUIRED,10 minutes,PENDING
+19,CR-L019,2027-08-28 06:00 Asia/Dhaka,How Does a Touchscreen Know Exactly Where You Touched?,Existing 24-month roadmap,TOPIC-CANDIDATE / DUPLICATE-CHECK + RESEARCH REQUIRED,10 minutes,PENDING
+20,CR-L020,2027-09-12 06:00 Asia/Dhaka,How Does the Internet Find a Route for Your Data?,Existing 24-month roadmap,TOPIC-CANDIDATE / DUPLICATE-CHECK + RESEARCH REQUIRED,10 minutes,PENDING
+21,CR-L021,2027-09-27 06:00 Asia/Dhaka,Why Does Earth’s Magnetic Field Sometimes Reverse?,Existing 24-month roadmap,TOPIC-CANDIDATE / DUPLICATE-CHECK + RESEARCH REQUIRED,10 minutes,PENDING
+22,CR-L022,2027-10-12 06:00 Asia/Dhaka,How Do Glaciers Flow Like Slow Rivers?,Existing 24-month roadmap,TOPIC-CANDIDATE / DUPLICATE-CHECK + RESEARCH REQUIRED,10 minutes,PENDING
+23,CR-L023,2027-10-27 06:00 Asia/Dhaka,How Does a Refrigerator Move Heat Out of a Cold Box?,Existing 24-month roadmap,TOPIC-CANDIDATE / DUPLICATE-CHECK + RESEARCH REQUIRED,10 minutes,PENDING
+24,CR-L024,2027-11-11 06:00 Asia/Dhaka,How Can Headphones Cancel Noise Without Blocking It?,Existing 24-month roadmap,TOPIC-CANDIDATE / DUPLICATE-CHECK + RESEARCH REQUIRED,10 minutes,PENDING
+25,CR-L025,2027-11-26 06:00 Asia/Dhaka,How Do Ant Colonies Coordinate Without a Leader?,Existing 24-month roadmap,TOPIC-CANDIDATE / DUPLICATE-CHECK + RESEARCH REQUIRED,10 minutes,PENDING
+26,CR-L026,2027-12-11 06:00 Asia/Dhaka,How Do Termite Mounds Manage Airflow?,Existing 24-month roadmap,TOPIC-CANDIDATE / DUPLICATE-CHECK + RESEARCH REQUIRED,10 minutes,PENDING
+27,CR-L027,2027-12-26 06:00 Asia/Dhaka,How Can a Gecko Walk on Glass Without Glue?,Existing 24-month roadmap,TOPIC-CANDIDATE / DUPLICATE-CHECK + RESEARCH REQUIRED,10 minutes,PENDING
+28,CR-L028,2028-01-10 06:00 Asia/Dhaka,How Can a Spider Web Be Both Stretchy and Strong?,Existing 24-month roadmap,TOPIC-CANDIDATE / DUPLICATE-CHECK + RESEARCH REQUIRED,10 minutes,PENDING
+29,CR-L029,2028-01-25 06:00 Asia/Dhaka,Why Do Some Sand Dunes Make a Deep Booming Sound?,Existing 24-month roadmap,TOPIC-CANDIDATE / DUPLICATE-CHECK + RESEARCH REQUIRED,10 minutes,PENDING
+30,CR-L030,2028-02-09 06:00 Asia/Dhaka,How Can Sound Make Patterns in Sand?,Existing 24-month roadmap,TOPIC-CANDIDATE / DUPLICATE-CHECK + RESEARCH REQUIRED,10 minutes,PENDING
+31,CR-L031,2028-02-24 06:00 Asia/Dhaka,How Can MRI Make Images Without Using X-Rays?,Existing 24-month roadmap,WRITTEN PACKAGE COMPLETE / SPECIALIST REVIEW + DUPLICATE CHECK PENDING,10 minutes,WRITTEN RESEARCH DOSSIER; INDEPENDENT REVIEW PENDING
+32,CR-L032,2028-03-10 06:00 Asia/Dhaka,How Does Ultrasound Turn Echoes Into an Image?,Existing 24-month roadmap,WRITTEN PACKAGE COMPLETE / SPECIALIST REVIEW + DUPLICATE CHECK PENDING,10 minutes,WRITTEN RESEARCH DOSSIER; INDEPENDENT REVIEW PENDING
+33,CR-L033,2028-03-25 06:00 Asia/Dhaka,How Can Water Reach the Top of a Giant Tree?,Existing 24-month roadmap,TOPIC-CANDIDATE / DUPLICATE-CHECK + RESEARCH REQUIRED,10 minutes,PENDING
+34,CR-L034,2028-04-09 06:00 Asia/Dhaka,How Does a Seed Know Which Way Is Down?,Existing 24-month roadmap,TOPIC-CANDIDATE / DUPLICATE-CHECK + RESEARCH REQUIRED,10 minutes,PENDING
+35,CR-L035,2028-04-24 06:00 Asia/Dhaka,Why Can a Volcanic Eruption Produce Lightning?,Existing 24-month roadmap,TOPIC-CANDIDATE / DUPLICATE-CHECK + RESEARCH REQUIRED,10 minutes,PENDING
+36,CR-L036,2028-05-09 06:00 Asia/Dhaka,Why Does Some Lava Flow While Other Eruptions Explode?,Existing 24-month roadmap,TOPIC-CANDIDATE / DUPLICATE-CHECK + RESEARCH REQUIRED,10 minutes,PENDING
+37,CR-L037,2028-05-24 06:00 Asia/Dhaka,How Can Sunlight Push a Spacecraft?,Existing 24-month roadmap,WRITTEN PACKAGE COMPLETE / SPECIALIST + DUPLICATE CHECK PENDING,10 minutes,SOURCE-BACKED / REVIEW PENDING
+38,CR-L038,2028-06-08 06:00 Asia/Dhaka,How Can a Telescope Look Back Into the Past?,Existing 24-month roadmap,WRITTEN PACKAGE COMPLETE / SPECIALIST + DUPLICATE CHECK PENDING,10 minutes,SOURCE-BACKED / REVIEW PENDING
+39,CR-L039,2028-06-23 06:00 Asia/Dhaka,How Can an E-Ink Screen Hold an Image With Almost No Power?,Existing 24-month roadmap,TOPIC-CANDIDATE / DUPLICATE-CHECK + RESEARCH REQUIRED,10 minutes,PENDING
+40,CR-L040,2028-07-08 06:00 Asia/Dhaka,How Does a Fibre-Optic Cable Carry Information With Light?,Existing 24-month roadmap,COMPACT WRITTEN PACKAGE COMPLETE / REVIEW PENDING,10 minutes,PENDING
+41,CR-L041,2028-07-23 06:00 Asia/Dhaka,How Can a Material Repair Its Own Cracks?,Existing 24-month roadmap,COMPACT WRITTEN PACKAGE COMPLETE / REVIEW PENDING,10 minutes,PENDING
+42,CR-L042,2028-08-07 06:00 Asia/Dhaka,Why Are Aerogels Such Powerful Insulators?,Existing 24-month roadmap,COMPACT WRITTEN PACKAGE COMPLETE / REVIEW PENDING,10 minutes,PENDING
+43,CR-L043,2028-08-22 06:00 Asia/Dhaka,How Do Toothed Whales Use Sound to Hunt in Dark Water?,Existing 24-month roadmap,COMPACT WRITTEN PACKAGE COMPLETE / REVIEW PENDING,10 minutes,PENDING
+44,CR-L044,2028-09-06 06:00 Asia/Dhaka,How Do Coral Reefs Build Huge Limestone Structures?,Existing 24-month roadmap,COMPACT WRITTEN PACKAGE COMPLETE / REVIEW PENDING,10 minutes,PENDING
+45,CR-L045,2028-09-21 06:00 Asia/Dhaka,What Can Fossil Footprints Reveal About an Animal That Is Gone?,Existing 24-month roadmap,COMPACT WRITTEN PACKAGE COMPLETE / REVIEW PENDING,10 minutes,SOURCE REGISTER + CLAIM BOUNDARIES RECORDED
+46,CR-L046,2028-10-06 06:00 Asia/Dhaka,How Can Ice Cores Preserve Evidence of Ancient Atmospheres?,Existing 24-month roadmap,COMPACT WRITTEN PACKAGE COMPLETE / REVIEW PENDING,10 minutes,SOURCE REGISTER + CLAIM BOUNDARIES RECORDED
+47,CR-L047,2028-10-21 06:00 Asia/Dhaka,How Do Earthquakes Help Scientists Map the Inside of Earth?,Existing 24-month roadmap,COMPACT WRITTEN PACKAGE COMPLETE / REVIEW PENDING,10 minutes,SOURCE REGISTER + CLAIM BOUNDARIES RECORDED
+48,CR-L048,2028-11-05 06:00 Asia/Dhaka,How Do Auroras Form When the Sun Meets Earth’s Magnetic Environment?,Existing 24-month roadmap,COMPACT WRITTEN PACKAGE COMPLETE / REVIEW PENDING,10 minutes,SOURCE REGISTER + CLAIM BOUNDARIES RECORDED
+49,CR-L049,2028-11-20 06:00 Asia/Dhaka,Why Do Some Lakes Turn Pink?,New candidate added for the final partial cycle,COMPACT WRITTEN PACKAGE COMPLETE / REVIEW PENDING,10 minutes,SOURCE REGISTER + CLAIM BOUNDARIES RECORDED

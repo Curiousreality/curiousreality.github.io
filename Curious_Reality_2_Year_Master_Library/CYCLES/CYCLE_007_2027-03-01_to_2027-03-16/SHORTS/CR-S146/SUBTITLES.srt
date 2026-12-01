@@ -1,0 +1,39 @@
+1
+00:00:00,000 --> 00:00:06,000
+A satellite can detect lightning without hearing thunder or touching the storm.
+
+2
+00:00:06,000 --> 00:00:12,000
+The GOES-R series carries an instrument called the Geostationary Lightning Mapper.
+
+3
+00:00:12,000 --> 00:00:18,000
+It watches the Earth beneath it with a near-infrared optical detector.
+
+4
+00:00:18,000 --> 00:00:24,000
+Lightning briefly changes the light coming from the cloud top.
+
+5
+00:00:24,000 --> 00:00:30,000
+The instrument detects those rapid optical changes.
+
+6
+00:00:30,000 --> 00:00:36,000
+From geostationary orbit, it can watch a large region continuously.
+
+7
+00:00:36,000 --> 00:00:42,000
+That gives forecasters information over oceans and remote areas where ground networks are limited.
+
+8
+00:00:42,000 --> 00:00:48,000
+It can track lightning activity as storms evolve.
+
+9
+00:00:48,000 --> 00:00:54,000
+It does not produce a close-up photograph of every channel.
+
+10
+00:00:54,000 --> 00:01:00,000
+It turns fleeting flashes into a map of storm activity.

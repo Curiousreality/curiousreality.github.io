@@ -1,0 +1,39 @@
+1
+00:00:00,000 --> 00:00:06,000
+A dragonfly does not have one pair of wings. It has two.
+
+2
+00:00:06,000 --> 00:00:12,000
+The front pair is called the forewings.
+
+3
+00:00:12,000 --> 00:00:18,000
+The rear pair is the hindwings.
+
+4
+00:00:18,000 --> 00:00:24,000
+Each pair can change its timing relative to the other.
+
+5
+00:00:24,000 --> 00:00:30,000
+That timing changes how their wakes interact.
+
+6
+00:00:30,000 --> 00:00:36,000
+The wings are not simply four copies moving as one.
+
+7
+00:00:36,000 --> 00:00:42,000
+Different phase relationships can suit different flight tasks.
+
+8
+00:00:42,000 --> 00:00:48,000
+Research has measured how phase affects force and power.
+
+9
+00:00:48,000 --> 00:00:54,000
+The advantage is control over interacting airflows.
+
+10
+00:00:54,000 --> 00:01:00,000
+Four wings create a more complex flight system, not just more surface area.

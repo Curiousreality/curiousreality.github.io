@@ -1,0 +1,39 @@
+1
+00:00:00,000 --> 00:00:06,000
+In many birds, the upstroke is mainly a recovery movement.
+
+2
+00:00:06,000 --> 00:00:12,000
+Hummingbirds use a different arrangement during hovering.
+
+3
+00:00:12,000 --> 00:00:18,000
+Their wings rotate so the upstroke can still generate vertical support.
+
+4
+00:00:18,000 --> 00:00:24,000
+The contribution is smaller than the downstroke in key measurements.
+
+5
+00:00:24,000 --> 00:00:30,000
+But it is not simply a useless return motion.
+
+6
+00:00:30,000 --> 00:00:36,000
+The wing surface changes orientation through the cycle.
+
+7
+00:00:36,000 --> 00:00:42,000
+Its feathers and camber affect the flow.
+
+8
+00:00:42,000 --> 00:00:48,000
+The precise force depends on species and conditions.
+
+9
+00:00:48,000 --> 00:00:54,000
+The upstroke helps make hovering possible without a stationary wing.
+
+10
+00:00:54,000 --> 00:01:00,000
+A recovery stroke can still do aerodynamic work.

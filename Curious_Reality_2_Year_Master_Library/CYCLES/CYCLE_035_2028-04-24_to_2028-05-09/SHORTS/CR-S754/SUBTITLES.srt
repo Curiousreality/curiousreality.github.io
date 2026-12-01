@@ -1,0 +1,39 @@
+1
+00:00:00,000 --> 00:00:06,000
+Lightning sensors can detect electrical activity in ash plumes. Monitoring needs several independent measurements.
+
+2
+00:00:06,000 --> 00:00:12,000
+The signal changes as the plume changes. Monitoring needs several independent measurements.
+
+3
+00:00:12,000 --> 00:00:18,000
+Particle collisions and plume motion affect charging. Monitoring needs several independent measurements.
+
+4
+00:00:18,000 --> 00:00:24,000
+Some instruments detect radio pulses, not visible flashes. Monitoring needs several independent measurements.
+
+5
+00:00:24,000 --> 00:00:30,000
+Satellite and ground sensors provide different views. Monitoring needs several independent measurements.
+
+6
+00:00:30,000 --> 00:00:36,000
+This can help scientists track plume behaviour. Monitoring needs several independent measurements.
+
+7
+00:00:36,000 --> 00:00:42,000
+But lightning is not a simple eruption-size meter. Monitoring needs several independent measurements.
+
+8
+00:00:42,000 --> 00:00:48,000
+The signal depends on many conditions. Monitoring needs several independent measurements.
+
+9
+00:00:48,000 --> 00:00:54,000
+It works best with other measurements. Monitoring needs several independent measurements.
+
+10
+00:00:54,000 --> 00:01:00,000
+A flash is a clue, not a forecast by itself. Monitoring needs several independent measurements.

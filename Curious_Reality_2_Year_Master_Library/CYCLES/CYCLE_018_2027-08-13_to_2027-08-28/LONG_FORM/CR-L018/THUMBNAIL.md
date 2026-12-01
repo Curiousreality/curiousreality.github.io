@@ -1,0 +1,6 @@
+# CR-L018 — Thumbnail design
+
+**Concept:** A low, warm Moon over a restrained real horizon. It should feel unusually imposing without depicting a physically impossible giant Moon. The landscape context creates the visual puzzle.
+**Text:** No text preferred. If tested, keep to two understated words and do not explain the science in the thumbnail.
+**Composition:** One lunar disc as focal point, placed low above a simple ridge or skyline; preserve believable angular scale and avoid forced-perspective exaggeration. Foreground should support the question, not overwhelm it.
+**Generation prompt:** 16:9 premium photorealistic Curious Reality Natural Discovery documentary thumbnail. A realistic full Moon just above a distant, clean horizon with a small line of trees or low city silhouette providing subtle scale context, warm amber atmospheric tint, faint blue twilight sky, natural atmospheric haze, physically plausible lunar disc size and shape, crisp high-detail lunar texture, restrained cinematic contrast, one dominant focal subject, elegant negative space, documentary astronomy photography, no oversized fantasy Moon, no duplicated Moon, no visible labels, no text, no arrows, no circles, no logos, no watermark.

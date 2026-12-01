@@ -1,0 +1,39 @@
+1
+00:00:00,000 --> 00:00:06,000
+A dragonfly’s head is almost dominated by its eyes.
+
+2
+00:00:06,000 --> 00:00:12,000
+The two compound eyes cover much of the head.
+
+3
+00:00:12,000 --> 00:00:18,000
+Each eye contains many ommatidia.
+
+4
+00:00:18,000 --> 00:00:24,000
+Together they provide a broad visual field.
+
+5
+00:00:24,000 --> 00:00:30,000
+Motion detection helps the insect track prey and avoid obstacles.
+
+6
+00:00:30,000 --> 00:00:36,000
+Specialised neurons carry target-direction information.
+
+7
+00:00:36,000 --> 00:00:42,000
+The visual system works with the flight-control system.
+
+8
+00:00:42,000 --> 00:00:48,000
+The dragonfly does not need human-style detailed vision in every direction.
+
+9
+00:00:48,000 --> 00:00:54,000
+Different regions of the eye can serve different visual demands.
+
+10
+00:00:54,000 --> 00:01:00,000
+Large eyes are part of its aerial hunting strategy.

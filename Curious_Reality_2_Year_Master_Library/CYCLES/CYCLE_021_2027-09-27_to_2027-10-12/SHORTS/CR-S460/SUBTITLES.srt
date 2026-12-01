@@ -1,0 +1,39 @@
+1
+00:00:00,000 --> 00:00:06,000
+A rock’s magnetic direction is useful only if scientists know how the rock was positioned.
+
+2
+00:00:06,000 --> 00:00:12,000
+Why mark a sample before removing it?
+
+3
+00:00:12,000 --> 00:00:18,000
+Paleomagnetic studies compare remanent magnetization with geographic orientation.
+
+4
+00:00:18,000 --> 00:00:24,000
+A field worker records the sample’s orientation before extraction.
+
+5
+00:00:24,000 --> 00:00:30,000
+The specimen is marked so the original azimuth and tilt can be reconstructed.
+
+6
+00:00:30,000 --> 00:00:36,000
+In the lab, the magnetic direction is measured relative to those marks.
+
+7
+00:00:36,000 --> 00:00:42,000
+A collection of samples can reveal a more robust field history.
+
+8
+00:00:42,000 --> 00:00:48,000
+If orientation is lost, some directional information may become much harder to recover.
+
+9
+00:00:48,000 --> 00:00:54,000
+The sample’s position is part of the data, not a clerical detail.
+
+10
+00:00:54,000 --> 00:01:00,000
+Field paleomagnetist marking a drilled rock core with an orientation compass and sample label. The key is the mechanism, not a dramatic shortcut.

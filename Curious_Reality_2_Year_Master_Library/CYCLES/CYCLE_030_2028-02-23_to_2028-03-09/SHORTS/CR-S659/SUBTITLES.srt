@@ -1,0 +1,39 @@
+1
+00:00:00,000 --> 00:00:06,000
+Strike a drum and the membrane does not move as one flat sheet.
+
+2
+00:00:06,000 --> 00:00:12,000
+A stretched membrane supports resonant modes with nodal lines and regions of larger motion.
+
+3
+00:00:12,000 --> 00:00:18,000
+The geometry, tension, size and boundary attachment shape those modes.
+
+4
+00:00:18,000 --> 00:00:24,000
+Different strike positions excite different combinations of modes.
+
+5
+00:00:24,000 --> 00:00:30,000
+Standing-wave and resonance principles apply to membranes as well as strings and plates.
+
+6
+00:00:30,000 --> 00:00:36,000
+A drumhead’s mode patterns differ from rigid metal Chladni plates.
+
+7
+00:00:36,000 --> 00:00:42,000
+A careful comparison keeps the setup and its limits visible: A drumhead’s mode patterns differ from rigid metal Chladni plates.
+
+8
+00:00:42,000 --> 00:00:48,000
+The strike position changes which modes are heard.
+
+9
+00:00:48,000 --> 00:00:54,000
+A real experimental setup with clear labels
+
+10
+00:00:54,000 --> 00:01:00,000
+The plate returning to rest

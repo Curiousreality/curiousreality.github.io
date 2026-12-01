@@ -1,0 +1,159 @@
+1
+00:00:00,000 --> 00:00:15,000
+One eruption sends lava pouring down a slope like a glowing river. Another tears the volcano apart with ash and explosive blasts. Both begin as molten rock underground. The surface expression depends on the mixture and pathway.
+
+2
+00:00:15,000 --> 00:00:30,000
+The difference is not simply whether magma is hot. It depends on how easily the melt flows, how much gas it contains and how quickly that gas can escape. Pressure and temperature evolve as magma ascends.
+
+3
+00:00:30,000 --> 00:00:45,000
+Magma is molten rock beneath the surface. Once it erupts onto the ground, it is called lava. The pressure conditions and pathways change as it rises. The distinction between magma and lava is location.
+
+4
+00:00:45,000 --> 00:01:00,000
+Viscosity measures resistance to flow. A low-viscosity liquid moves readily; a high-viscosity melt resists deformation and can move very slowly. Viscosity is one part of a coupled system.
+
+5
+00:01:00,000 --> 00:01:15,000
+Silica is one major control on magma viscosity. Silicate tetrahedra can link into longer structures, making the melt more resistant to flow. Networked silicate structures resist movement in the melt.
+
+6
+00:01:15,000 --> 00:01:30,000
+In general, basaltic magma has lower silica and lower viscosity than rhyolitic magma. But composition is only one part of the system. Basaltic melts are commonly less polymerised.
+
+7
+00:01:30,000 --> 00:01:45,000
+Temperature matters too. Hotter magma is generally less viscous, while cooling can increase resistance to flow. Hotter melt generally has lower viscosity.
+
+8
+00:01:45,000 --> 00:02:00,000
+Crystals also matter. As crystals form and their abundance rises, the mixture can become more difficult to deform and transport. Crystals can increase the effective resistance to flow.
+
+9
+00:02:00,000 --> 00:02:15,000
+Dissolved gases are another key part. Water vapour, carbon dioxide and other volatiles can remain dissolved under high pressure inside the crust. Volatile content changes as pressure falls.
+
+10
+00:02:15,000 --> 00:02:30,000
+As magma rises, pressure decreases. Dissolved gases can then come out of solution and form bubbles, a process called exsolution. Bubble nucleation and growth depend on ascent conditions.
+
+11
+00:02:30,000 --> 00:02:45,000
+Bubbles expand as pressure drops. Their growth can drive magma upward and fragment it, especially when gas cannot escape smoothly. Expanding bubbles can accelerate the surrounding melt.
+
+12
+00:02:45,000 --> 00:03:00,000
+Low-viscosity magma can allow bubbles to move and gas to escape more readily. That favours many effusive eruptions, although rapid ascent and other conditions can still produce explosions. Gas escape depends on bubble pathways.
+
+13
+00:03:00,000 --> 00:03:15,000
+High-viscosity magma can hinder bubble movement. Gas becomes trapped, pressure builds and the system may fail explosively. Conduit geometry can alter the pressure drop.
+
+14
+00:03:15,000 --> 00:03:30,000
+This is why silica-rich, viscous magma is often associated with explosive eruptions. The relationship is useful, but it is not a universal rule. This remains a tendency, not a universal rule.
+
+15
+00:03:30,000 --> 00:03:45,000
+A degassed high-silica magma may rise as a viscous dome or flow. Meanwhile, basaltic magma can erupt explosively under some conditions. Degassing changes the behaviour of viscous magma.
+
+16
+00:03:45,000 --> 00:04:00,000
+External water is one important exception. If magma meets groundwater, lake water or seawater, rapid heating and steam expansion can drive a hydrovolcanic explosion. Water interaction creates a different fragmentation mechanism.
+
+17
+00:04:00,000 --> 00:04:15,000
+Magma ascent rate also matters. Rapid ascent can leave less time for bubbles to escape, changing how gas pressure develops inside the conduit. Rapid ascent changes the time available for gas loss.
+
+18
+00:04:15,000 --> 00:04:30,000
+The conduit itself influences the outcome. Its diameter, shape, roughness and pressure conditions affect how magma and gas move together. Flow resistance is shaped by the conduit wall.
+
+19
+00:04:30,000 --> 00:04:45,000
+Crystallinity can change during storage and ascent. Crystal-rich magma may have a different effective viscosity and permeability than a crystal-poor melt. Crystal fraction and texture matter alongside chemistry.
+
+20
+00:04:45,000 --> 00:05:00,000
+Dissolved water content is not the same as total gas content. What matters includes how much volatile material is dissolved, exsolved and able to escape. The gas phase may be dissolved or exsolved.
+
+21
+00:05:00,000 --> 00:05:15,000
+As bubbles grow, they may connect into pathways. If gas escapes through those pathways, pressure can decrease; if it remains trapped, explosivity can increase. Connected bubbles can create permeable pathways.
+
+22
+00:05:15,000 --> 00:05:30,000
+But natural magma is not a simple syrup. It is a mixture of liquid, crystals and gas whose properties change with temperature, pressure and composition. Rheology changes as the phase proportions shift.
+
+23
+00:05:30,000 --> 00:05:45,000
+Basaltic lava is often hot and fluid enough to travel farther from its vent. It can form broad flows, channels and sometimes lava tubes. Flow distance depends on the terrain as well.
+
+24
+00:05:45,000 --> 00:06:00,000
+More viscous lavas may pile up near a vent, forming thick blocky flows or steep-sided domes instead of spreading into long rivers. Domes can grow, fracture and collapse.
+
+25
+00:06:00,000 --> 00:06:15,000
+Flow speed is not fixed by composition alone. Slope, channel geometry, crust formation, supply rate and cooling all influence how lava advances. Slope and supply rate affect advance speed.
+
+26
+00:06:15,000 --> 00:06:30,000
+A moving lava flow can develop a solid crust while its interior remains molten. The crust insulates the core and changes how heat is lost. An insulated interior can remain hot longer.
+
+27
+00:06:30,000 --> 00:06:45,000
+As a lava flow cools, viscosity rises and crystals may grow. The material becomes harder to deform and can eventually stop moving. Cooling creates a stronger outer crust.
+
+28
+00:06:45,000 --> 00:07:00,000
+Explosive eruptions fragment magma into ash, lapilli and larger blocks. Gas expansion and decompression help drive particles into the atmosphere. Fragmentation produces a range of particle sizes.
+
+29
+00:07:00,000 --> 00:07:15,000
+Not all explosive eruptions are equally violent. Water-magma interaction, gas content, ascent rate and conduit conditions create a wide range of styles. External water can trigger powerful steam expansion.
+
+30
+00:07:15,000 --> 00:07:30,000
+Not all effusive eruptions are harmless. Lava flows can destroy infrastructure and ignite materials, even when they do not create towering ash columns. Effusive lava can still create severe local hazards.
+
+31
+00:07:30,000 --> 00:07:45,000
+The shape of a volcano can reflect its magma and eruption history. Fluid basalt can build broad shields; viscous magma can build steep domes or stratovolcanoes. Repeated flows build the volcanic edifice.
+
+32
+00:07:45,000 --> 00:08:00,000
+Yet volcanoes can change style during a single eruptive episode. Gas content, new magma input, crystallisation and water interaction can evolve over time. Eruption style can shift over time.
+
+33
+00:08:00,000 --> 00:08:15,000
+This is why scientists combine petrology, gas measurements, seismic activity, deformation and observations of the vent. No single surface clue reveals the whole system. No single sensor can reveal every underground condition.
+
+34
+00:08:15,000 --> 00:08:30,000
+Pre-eruptive storage conditions matter. Experiments and models show that crystallinity, dissolved water and exsolved volatiles can help determine whether magma behaves explosively or effusively. Experiments constrain the boundary between different behaviours.
+
+35
+00:08:30,000 --> 00:08:45,000
+Even then, boundaries are not simple. Transitional conditions exist, and the conduit can control behaviour when magma properties alone do not discriminate clearly. Transitional states are important in real volcanoes.
+
+36
+00:08:45,000 --> 00:09:00,000
+The simplest comparison is useful: fluid magma can let gas escape; viscous magma can trap gas. But the real mechanism includes heat, crystals, bubbles and the conduit. The controls interact rather than act independently.
+
+37
+00:09:00,000 --> 00:09:15,000
+A lava river and an ash column are not two unrelated events. They are different outcomes of how a changing mixture of melt, crystals and gas moves. Melt, crystals and gas move as one mixture.
+
+38
+00:09:15,000 --> 00:09:30,000
+The surprising reveal is that explosivity is often about trapped gas and how the magma lets it escape—not simply about the temperature of the molten rock. The visible flow is the surface expression of deeper storage.
+
+39
+00:09:30,000 --> 00:09:45,000
+Look at a slow lava flow and a tall ash plume side by side. Their contrast records different balances of viscosity, gas, crystals, ascent and external water. Each eruption samples a changing set of conditions.
+
+40
+00:09:45,000 --> 00:10:00,000
+Volcanoes do not follow one switch marked explosive or quiet. Their behaviour emerges from several interacting controls, and those controls can change while the eruption is underway. The volcano is a dynamic multiphase system.

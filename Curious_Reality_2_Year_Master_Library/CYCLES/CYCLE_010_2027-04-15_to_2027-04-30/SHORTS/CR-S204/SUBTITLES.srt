@@ -1,0 +1,39 @@
+1
+00:00:00,000 --> 00:00:06,000
+Not every dangerous gas rises like smoke.
+
+2
+00:00:06,000 --> 00:00:12,000
+Carbon dioxide is denser than air under comparable conditions.
+
+3
+00:00:12,000 --> 00:00:18,000
+A concentrated release can therefore spread close to the ground.
+
+4
+00:00:18,000 --> 00:00:24,000
+Gravity can guide dense gas down slopes and into depressions.
+
+5
+00:00:24,000 --> 00:00:30,000
+Valleys and still air can influence where it accumulates.
+
+6
+00:00:30,000 --> 00:00:36,000
+Wind and turbulence can dilute and redirect the cloud.
+
+7
+00:00:36,000 --> 00:00:42,000
+The movement depends on the amount released and the local terrain.
+
+8
+00:00:42,000 --> 00:00:48,000
+A gas cloud may be colourless and difficult to see.
+
+9
+00:00:48,000 --> 00:00:54,000
+This is one reason the Lake Nyos release affected areas away from the shore.
+
+10
+00:00:54,000 --> 00:01:00,000
+Topography can turn a local release into a wider hazard.

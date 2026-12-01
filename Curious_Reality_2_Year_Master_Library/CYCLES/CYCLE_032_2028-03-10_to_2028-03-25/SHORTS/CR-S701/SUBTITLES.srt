@@ -1,0 +1,39 @@
+1
+00:00:00,000 --> 00:00:06,000
+The probe angle can change what echoes return.
+
+2
+00:00:06,000 --> 00:00:12,000
+Smooth boundaries may reflect sound away from the probe.
+
+3
+00:00:12,000 --> 00:00:18,000
+A small tilt can redirect the reflection.
+
+4
+00:00:18,000 --> 00:00:24,000
+A structure may become brighter or disappear.
+
+5
+00:00:24,000 --> 00:00:30,000
+The operator searches for an angle that sends useful echoes back.
+
+6
+00:00:30,000 --> 00:00:36,000
+This is especially important for some tissue surfaces.
+
+7
+00:00:36,000 --> 00:00:42,000
+The beam also changes its path through the body.
+
+8
+00:00:42,000 --> 00:00:48,000
+A new angle is a new acoustic view.
+
+9
+00:00:48,000 --> 00:00:54,000
+The anatomy did not vanish.
+
+10
+00:00:54,000 --> 00:01:00,000
+The probe is listening from a different direction.

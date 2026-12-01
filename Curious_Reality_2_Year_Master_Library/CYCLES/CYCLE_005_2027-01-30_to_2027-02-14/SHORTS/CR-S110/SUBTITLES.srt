@@ -1,0 +1,39 @@
+1
+00:00:00,000 --> 00:00:06,000
+A container of grains can pour like a liquid, then hold a heavy load.
+
+2
+00:00:06,000 --> 00:00:12,000
+The grains have not changed into a new substance.
+
+3
+00:00:12,000 --> 00:00:18,000
+They have become crowded enough to support one another through contacts.
+
+4
+00:00:18,000 --> 00:00:24,000
+The contact network can transmit forces through the pile.
+
+5
+00:00:24,000 --> 00:00:30,000
+In this state, the material is jammed.
+
+6
+00:00:30,000 --> 00:00:36,000
+Jamming can depend on packing density, friction, and applied stress.
+
+7
+00:00:36,000 --> 00:00:42,000
+Different disturbances can make the network reorganize or flow again.
+
+8
+00:00:42,000 --> 00:00:48,000
+This helps explain traffic-like blockages in hoppers and dense particle flows.
+
+9
+00:00:48,000 --> 00:00:54,000
+The solid-like behaviour comes from the arrangement of many separate grains.
+
+10
+00:00:54,000 --> 00:01:00,000
+A pile can gain rigidity without becoming a crystal.

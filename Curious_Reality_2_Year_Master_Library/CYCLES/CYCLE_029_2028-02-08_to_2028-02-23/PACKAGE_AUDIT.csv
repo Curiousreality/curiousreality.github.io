@@ -1,0 +1,24 @@
+﻿cycle,episode_id,format,title,relationship,required_files_present,required_files_total,visual_rows,visual_rows_expected,scene_cards,image_prompts,video_prompts,srt_blocks,missing_files,placeholder,result
+29,CR-L029,LONG_FORM,Why Do Some Sand Dunes Make a Deep Booming Sound?,ANCHOR,13,13,600,600,40,40,40,40,,False,PASS
+29,CR-S617,SHORT,Why Do Some Sand Dunes Sing?,STANDALONE,13,13,60,60,10,10,10,10,,False,PASS
+29,CR-S618,SHORT,How Do Sand Grains Synchronize During an Avalanche?,LONG_RELATED,13,13,60,60,10,10,10,10,,False,PASS
+29,CR-S619,SHORT,Why Does Beach Sand Sometimes Squeak Underfoot?,STANDALONE,13,13,60,60,10,10,10,10,,False,PASS
+29,CR-S620,SHORT,What Is a Shear Band in Flowing Sand?,STANDALONE,13,13,60,60,10,10,10,10,,False,PASS
+29,CR-S621,SHORT,What Sets the Pitch of a Booming Dune?,LONG_RELATED,13,13,60,60,10,10,10,10,,False,PASS
+29,CR-S622,SHORT,Can a Laboratory Make Sand Sing Without a Dune?,STANDALONE,13,13,60,60,10,10,10,10,,False,PASS
+29,CR-S623,SHORT,Why Are Booming Dunes Not Found Everywhere?,STANDALONE,13,13,60,60,10,10,10,10,,False,PASS
+29,CR-S624,SHORT,How Do Vibrations Feed Back Into Moving Sand?,LONG_RELATED,13,13,60,60,10,10,10,10,,False,PASS
+29,CR-S625,SHORT,Why Does a Sand Slope Suddenly Collapse?,STANDALONE,13,13,60,60,10,10,10,10,,False,PASS
+29,CR-S626,SHORT,How Does Wind Move a Sand Dune?,STANDALONE,13,13,60,60,10,10,10,10,,False,PASS
+29,CR-S627,SHORT,Does Water Change the Sound of Sand?,LONG_RELATED,13,13,60,60,10,10,10,10,,False,PASS
+29,CR-S628,SHORT,What Happens Inside a Moving Sand Layer?,STANDALONE,13,13,60,60,10,10,10,10,,False,PASS
+29,CR-S629,SHORT,Why Can Sand Behave Like a Solid and a Fluid?,STANDALONE,13,13,60,60,10,10,10,10,,False,PASS
+29,CR-S630,SHORT,How Do Grain Collisions Produce a Sound?,LONG_RELATED,13,13,60,60,10,10,10,10,,False,PASS
+29,CR-S631,SHORT,Why Does a Dune Have a Steep Slip Face?,STANDALONE,13,13,60,60,10,10,10,10,,False,PASS
+29,CR-S632,SHORT,Can You Hear Grain Motion With a Microphone?,STANDALONE,13,13,60,60,10,10,10,10,,False,PASS
+29,CR-S633,SHORT,Why Do Some Dune Avalanches Sound Like a Musical Note?,LONG_RELATED,13,13,60,60,10,10,10,10,,False,PASS
+29,CR-S634,SHORT,How Does a Sand Avalanche Stop?,STANDALONE,13,13,60,60,10,10,10,10,,False,PASS
+29,CR-S635,SHORT,What Is Wave-Particle Mode Locking?,STANDALONE,13,13,60,60,10,10,10,10,,False,PASS
+29,CR-S636,SHORT,Why Are Singing Dunes a Useful Physics Experiment?,LONG_RELATED,13,13,60,60,10,10,10,10,,False,PASS
+29,CR-S637,SHORT,What Can a Dune Sound Tell Us About Its Grains?,STANDALONE,13,13,60,60,10,10,10,10,,False,PASS
+29,CR-S638,SHORT,Why Is the Science of Singing Sand Still Developing?,STANDALONE,13,13,60,60,10,10,10,10,,False,PASS

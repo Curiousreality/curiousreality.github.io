@@ -1,0 +1,39 @@
+1
+00:00:00,000 --> 00:00:06,000
+Can a Deep-Sea Animal Move to Shallow Water — the surprising part is easier to miss than it looks.
+
+2
+00:00:06,000 --> 00:00:12,000
+The key mechanism is pressure-change stress during vertical movement and acclimation.
+
+3
+00:00:12,000 --> 00:00:18,000
+Some marine species move across depth ranges and must cope with pressure changes.
+
+4
+00:00:18,000 --> 00:00:24,000
+A 2020 review describes intrinsic adaptations and possible metabolic or membrane adjustments in some migrators.
+
+5
+00:00:24,000 --> 00:00:30,000
+Permanent deep-sea residents may have different acute stress responses.
+
+6
+00:00:30,000 --> 00:00:36,000
+It is more specific than the idea that all deep-sea organisms can move freely between depths.
+
+7
+00:00:36,000 --> 00:00:42,000
+A rapid pressure change is not automatically safe for every species.
+
+8
+00:00:42,000 --> 00:00:48,000
+When the relevant condition changes, the result can change too.
+
+9
+00:00:48,000 --> 00:00:54,000
+That is why researchers separate the mechanism from the conditions under which it was measured.
+
+10
+00:00:54,000 --> 00:01:00,000
+Once you see pressure-change stress during vertical movement and acclimation, the original question makes much more sense.

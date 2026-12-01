@@ -1,0 +1,31 @@
+# CR-S099 — AI image prompts
+
+### Scene 01
+SCENE 01 | 16:9 landscape. Premium Curious Reality cinematic documentary frame. Depict A sand pile rests in a wide laboratory tray. The idea being explained is: A moving sandpile is not always flowing everywhere at once. Use physically faithful grain sizes, gravity, collisions, friction, fluid/air behaviour and natural scale. Controlled composition, tactile macro detail or wide environmental shot as appropriate, realistic light and materials. Scientific reconstructions must read as explanatory CGI, not real microscopy. No text, UI, arrows, logo, watermark, or decorative labels.
+
+### Scene 02
+SCENE 02 | 16:9 landscape. Premium Curious Reality cinematic documentary frame. Depict A slow stream of grains enters from above. The idea being explained is: Sometimes only a thin layer near the surface moves. Use physically faithful grain sizes, gravity, collisions, friction, fluid/air behaviour and natural scale. Controlled composition, tactile macro detail or wide environmental shot as appropriate, realistic light and materials. Scientific reconstructions must read as explanatory CGI, not real microscopy. No text, UI, arrows, logo, watermark, or decorative labels.
+
+### Scene 03
+SCENE 03 | 16:9 landscape. Premium Curious Reality cinematic documentary frame. Depict A thin surface avalanche begins while the base remains stationary. The idea being explained is: Below it, the grains can remain almost stationary. Use physically faithful grain sizes, gravity, collisions, friction, fluid/air behaviour and natural scale. Controlled composition, tactile macro detail or wide environmental shot as appropriate, realistic light and materials. Scientific reconstructions must read as explanatory CGI, not real microscopy. No text, UI, arrows, logo, watermark, or decorative labels.
+
+### Scene 04
+SCENE 04 | 16:9 landscape. Premium Curious Reality cinematic documentary frame. Depict A side cutaway highlights a moving boundary layer. The idea being explained is: The moving layer slides over a packed region underneath. Use physically faithful grain sizes, gravity, collisions, friction, fluid/air behaviour and natural scale. Controlled composition, tactile macro detail or wide environmental shot as appropriate, realistic light and materials. Scientific reconstructions must read as explanatory CGI, not real microscopy. No text, UI, arrows, logo, watermark, or decorative labels.
+
+### Scene 05
+SCENE 05 | 16:9 landscape. Premium Curious Reality cinematic documentary frame. Depict Velocity markers show fast motion near the surface and little movement below. The idea being explained is: This is one reason granular flow differs from ordinary water flow. Use physically faithful grain sizes, gravity, collisions, friction, fluid/air behaviour and natural scale. Controlled composition, tactile macro detail or wide environmental shot as appropriate, realistic light and materials. Scientific reconstructions must read as explanatory CGI, not real microscopy. No text, UI, arrows, logo, watermark, or decorative labels.
+
+### Scene 06
+SCENE 06 | 16:9 landscape. Premium Curious Reality cinematic documentary frame. Depict The pile retains its overall triangular shape while local grains flow. The idea being explained is: The pile can preserve a stable overall shape while grains move locally. Use physically faithful grain sizes, gravity, collisions, friction, fluid/air behaviour and natural scale. Controlled composition, tactile macro detail or wide environmental shot as appropriate, realistic light and materials. Scientific reconstructions must read as explanatory CGI, not real microscopy. No text, UI, arrows, logo, watermark, or decorative labels.
+
+### Scene 07
+SCENE 07 | 16:9 landscape. Premium Curious Reality cinematic documentary frame. Depict A steeper slope expands the moving layer. The idea being explained is: Friction and grain contacts determine where motion starts and stops. Use physically faithful grain sizes, gravity, collisions, friction, fluid/air behaviour and natural scale. Controlled composition, tactile macro detail or wide environmental shot as appropriate, realistic light and materials. Scientific reconstructions must read as explanatory CGI, not real microscopy. No text, UI, arrows, logo, watermark, or decorative labels.
+
+### Scene 08
+SCENE 08 | 16:9 landscape. Premium Curious Reality cinematic documentary frame. Depict A lower slope allows the avalanche to stop. The idea being explained is: Change the slope or add more material, and the flowing layer can grow. Use physically faithful grain sizes, gravity, collisions, friction, fluid/air behaviour and natural scale. Controlled composition, tactile macro detail or wide environmental shot as appropriate, realistic light and materials. Scientific reconstructions must read as explanatory CGI, not real microscopy. No text, UI, arrows, logo, watermark, or decorative labels.
+
+### Scene 09
+SCENE 09 | 16:9 landscape. Premium Curious Reality cinematic documentary frame. Depict A shear cell demonstrates the transition between static and flowing zones. The idea being explained is: The same pile can contain solid-like and liquid-like regions together. Use physically faithful grain sizes, gravity, collisions, friction, fluid/air behaviour and natural scale. Controlled composition, tactile macro detail or wide environmental shot as appropriate, realistic light and materials. Scientific reconstructions must read as explanatory CGI, not real microscopy. No text, UI, arrows, logo, watermark, or decorative labels.
+
+### Scene 10
+SCENE 10 | 16:9 landscape. Premium Curious Reality cinematic documentary frame. Depict Final split frame contrasts the static bulk and moving surface layer. The idea being explained is: Granular matter is defined by its collective behaviour, not one simple state. Use physically faithful grain sizes, gravity, collisions, friction, fluid/air behaviour and natural scale. Controlled composition, tactile macro detail or wide environmental shot as appropriate, realistic light and materials. Scientific reconstructions must read as explanatory CGI, not real microscopy. No text, UI, arrows, logo, watermark, or decorative labels.

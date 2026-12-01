@@ -1,0 +1,39 @@
+1
+00:00:00,000 --> 00:00:06,000
+A lake can look like one body of water and still contain separate layers.
+
+2
+00:00:06,000 --> 00:00:12,000
+Water density changes with temperature and dissolved substances.
+
+3
+00:00:12,000 --> 00:00:18,000
+Denser water can remain beneath less dense water.
+
+4
+00:00:18,000 --> 00:00:24,000
+A sharp transition between layers is called a chemocline when chemistry changes strongly.
+
+5
+00:00:24,000 --> 00:00:30,000
+In some lakes, the layers mix only slowly.
+
+6
+00:00:30,000 --> 00:00:36,000
+That can isolate deep water from the atmosphere for long periods.
+
+7
+00:00:36,000 --> 00:00:42,000
+Dissolved gases and minerals may accumulate below the boundary.
+
+8
+00:00:42,000 --> 00:00:48,000
+The strength of layering varies with season, depth and local chemistry.
+
+9
+00:00:48,000 --> 00:00:54,000
+Scientists measure profiles instead of judging from the surface.
+
+10
+00:00:54,000 --> 00:01:00,000
+A lake is sometimes a stack of environments, not a single uniform container.

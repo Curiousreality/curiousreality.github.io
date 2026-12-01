@@ -1,0 +1,39 @@
+1
+00:00:00,000 --> 00:00:06,000
+Fresh snow is fluffy. Years of burial can turn it into dense glacier material.
+
+2
+00:00:06,000 --> 00:00:12,000
+What happens between snowfall and glacier ice?
+
+3
+00:00:12,000 --> 00:00:18,000
+New snow layers bury older snow where annual accumulation exceeds melt.
+
+4
+00:00:18,000 --> 00:00:24,000
+Pressure compacts the snow grains and reduces open air spaces.
+
+5
+00:00:24,000 --> 00:00:30,000
+Grains change shape and recrystallize over time.
+
+6
+00:00:30,000 --> 00:00:36,000
+After surviving a melt season, snow may become firn.
+
+7
+00:00:36,000 --> 00:00:42,000
+Continued burial gradually creates denser glacier ice.
+
+8
+00:00:42,000 --> 00:00:48,000
+The exact time depends on temperature, snowfall and local conditions.
+
+9
+00:00:48,000 --> 00:00:54,000
+Glacier ice begins with repeated seasons of snow accumulation and compaction.
+
+10
+00:00:54,000 --> 00:01:00,000
+Layered snow pit cross-section showing fresh snow, firn and deeper glacier ice. The key is the mechanism, not a dramatic shortcut.

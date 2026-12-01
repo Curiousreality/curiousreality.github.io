@@ -1,0 +1,39 @@
+1
+00:00:00,000 --> 00:00:06,000
+A lightning photograph shows a bright shape, but scientists can reconstruct more than one frozen view.
+
+2
+00:00:06,000 --> 00:00:12,000
+Lightning Mapping Arrays use multiple stations to locate parts of a flash.
+
+3
+00:00:12,000 --> 00:00:18,000
+The stations detect radio-frequency signals produced by lightning processes.
+
+4
+00:00:18,000 --> 00:00:24,000
+Timing and location from several sensors help place channel segments in three dimensions.
+
+5
+00:00:24,000 --> 00:00:30,000
+Thousands of points can contribute to a single flash map.
+
+6
+00:00:30,000 --> 00:00:36,000
+The map reveals how a channel grows and branches through a storm.
+
+7
+00:00:36,000 --> 00:00:42,000
+The view is not a literal picture of every electron.
+
+8
+00:00:42,000 --> 00:00:48,000
+It is a reconstruction from measured signals.
+
+9
+00:00:48,000 --> 00:00:54,000
+Researchers compare those maps with radar and other storm observations.
+
+10
+00:00:54,000 --> 00:01:00,000
+A flash becomes a time-resolved structure, not just a streak of light.

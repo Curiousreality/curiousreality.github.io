@@ -1,0 +1,39 @@
+1
+00:00:00,000 --> 00:00:06,000
+Why Do Satellites Not All Use the Same Orbit — the surprising part is easier to miss than it looks.
+
+2
+00:00:06,000 --> 00:00:12,000
+The key mechanism is Orbit choice trades coverage, resolution, revisit time, latency and energy..
+
+3
+00:00:12,000 --> 00:00:18,000
+Low orbits are closer to Earth and suit many imaging missions.
+
+4
+00:00:18,000 --> 00:00:24,000
+Geostationary orbit provides persistent viewing of a region.
+
+5
+00:00:24,000 --> 00:00:30,000
+Polar or near-polar paths can cover different latitudes as Earth rotates.
+
+6
+00:00:30,000 --> 00:00:36,000
+It is more specific than the idea that The highest orbit is always the best orbit..
+
+7
+00:00:36,000 --> 00:00:42,000
+Mission purpose determines the best orbital geometry.
+
+8
+00:00:42,000 --> 00:00:48,000
+When the relevant condition changes, the result can change too.
+
+9
+00:00:48,000 --> 00:00:54,000
+That is why researchers separate the mechanism from the conditions under which it was measured.
+
+10
+00:00:54,000 --> 00:01:00,000
+Once you see Orbit choice trades coverage, resolution, revisit time, latency and energy., the original question makes much more sense.

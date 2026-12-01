@@ -1,0 +1,39 @@
+1
+00:00:00,000 --> 00:00:06,000
+A sand avalanche may look like one moving surface, but its grains do not all move together.
+
+2
+00:00:06,000 --> 00:00:12,000
+A shear band is a narrow region where neighbouring layers slide past one another.
+
+3
+00:00:12,000 --> 00:00:18,000
+Granular acoustic models use shear bands to describe where repeated grain interactions occur.
+
+4
+00:00:18,000 --> 00:00:24,000
+A speed difference across the layer creates concentrated relative motion and collisions.
+
+5
+00:00:24,000 --> 00:00:30,000
+Patitsas 2022 discusses collision-shear-band descriptions for booming and squeaky sands.
+
+6
+00:00:30,000 --> 00:00:36,000
+A shear-band model is not a universal photograph of every avalanche interior.
+
+7
+00:00:36,000 --> 00:00:42,000
+A careful comparison keeps the setup and its limits visible: A shear-band model is not a universal photograph of every avalanche interior.
+
+8
+00:00:42,000 --> 00:00:48,000
+A thin region of intense motion can control a much larger flow.
+
+9
+00:00:48,000 --> 00:00:54,000
+A wide field recording location
+
+10
+00:00:54,000 --> 00:01:00,000
+The dune surface after the flow stops

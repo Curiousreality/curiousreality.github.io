@@ -1,0 +1,39 @@
+1
+00:00:00,000 --> 00:00:06,000
+How Did Japan’s IKAROS Prove Solar Sailing Works?
+
+2
+00:00:06,000 --> 00:00:12,000
+The clue is the IKAROS mission.
+
+3
+00:00:12,000 --> 00:00:18,000
+A deployed 14-metre square sail demonstrated photon acceleration and trajectory control.
+
+4
+00:00:18,000 --> 00:00:24,000
+Evidence: JAXA confirmed a measured solar-light-pressure thrust of 1.12 millinewtons in July 2010.
+
+5
+00:00:24,000 --> 00:00:30,000
+That is why the effect can be measured, not guessed from appearance.
+
+6
+00:00:30,000 --> 00:00:36,000
+Important limit: that result demonstrated a small controlled force, not a replacement for launch rockets.
+
+7
+00:00:36,000 --> 00:00:42,000
+The result still depends on the exact mission or observation conditions.
+
+8
+00:00:42,000 --> 00:00:48,000
+Researchers compare the physical model with measured behaviour.
+
+9
+00:00:48,000 --> 00:00:54,000
+The evidence supports this mechanism, not every possible case.
+
+10
+00:00:54,000 --> 00:01:00,000
+Takeaway: sunlight propulsion moved from theory into measured spaceflight performance.

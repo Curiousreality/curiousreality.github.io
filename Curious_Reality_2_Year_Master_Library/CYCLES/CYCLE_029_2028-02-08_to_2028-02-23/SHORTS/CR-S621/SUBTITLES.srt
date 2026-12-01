@@ -1,0 +1,39 @@
+1
+00:00:00,000 --> 00:00:06,000
+A booming dune does not produce random noise; some avalanches have a clear low pitch.
+
+2
+00:00:06,000 --> 00:00:12,000
+The pitch is connected to the rate of grain interactions in the flowing layer.
+
+3
+00:00:12,000 --> 00:00:18,000
+Experiments relate emitted frequency to relative grain motion and collision rate.
+
+4
+00:00:18,000 --> 00:00:24,000
+As flow conditions change, the rate of contact events can change too.
+
+5
+00:00:24,000 --> 00:00:30,000
+The 2004 and 2006 studies model and measure links between grain motion and sound frequency.
+
+6
+00:00:30,000 --> 00:00:36,000
+Do not claim one fixed frequency for all dunes or every avalanche.
+
+7
+00:00:36,000 --> 00:00:42,000
+A careful comparison keeps the setup and its limits visible: Do not claim one fixed frequency for all dunes or every avalanche.
+
+8
+00:00:42,000 --> 00:00:48,000
+The tone carries information about the dynamics of the moving sand.
+
+9
+00:00:48,000 --> 00:00:54,000
+A wide field recording location
+
+10
+00:00:54,000 --> 00:01:00,000
+The dune surface after the flow stops

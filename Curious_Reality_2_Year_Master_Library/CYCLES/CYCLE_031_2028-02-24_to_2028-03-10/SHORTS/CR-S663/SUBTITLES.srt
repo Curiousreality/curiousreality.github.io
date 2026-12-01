@@ -1,0 +1,39 @@
+1
+00:00:00,000 --> 00:00:06,000
+An MRI radiofrequency pulse does not take a picture.
+
+2
+00:00:06,000 --> 00:00:12,000
+It briefly applies energy near the proton resonance frequency.
+
+3
+00:00:12,000 --> 00:00:18,000
+That pulse tips net magnetization away from the main field.
+
+4
+00:00:18,000 --> 00:00:24,000
+The amount of tipping depends on pulse design and sequence.
+
+5
+00:00:24,000 --> 00:00:30,000
+After the pulse stops, the spins continue evolving.
+
+6
+00:00:30,000 --> 00:00:36,000
+Their changing transverse magnetization induces a signal in a receiver coil.
+
+7
+00:00:36,000 --> 00:00:42,000
+The signal depends on tissue and timing.
+
+8
+00:00:42,000 --> 00:00:48,000
+RF excitation is only one step in image formation.
+
+9
+00:00:48,000 --> 00:00:54,000
+Gradients later encode where the signal came from.
+
+10
+00:00:54,000 --> 00:01:00,000
+The pulse starts the measurement; it is not the finished image.

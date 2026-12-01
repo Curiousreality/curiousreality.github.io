@@ -1,0 +1,39 @@
+1
+00:00:00,000 --> 00:00:06,000
+Could Solar Sails Help Monitor the Sun?
+
+2
+00:00:06,000 --> 00:00:12,000
+The clue is a spacecraft held at a useful solar vantage point.
+
+3
+00:00:12,000 --> 00:00:18,000
+Continuous sunlight pressure can help maintain trajectories that need long-duration positioning.
+
+4
+00:00:18,000 --> 00:00:24,000
+Evidence: NASA describes sail-enabled vantage points for solar and space-weather monitoring concepts.
+
+5
+00:00:24,000 --> 00:00:30,000
+That is why the effect can be measured, not guessed from appearance.
+
+6
+00:00:30,000 --> 00:00:36,000
+Important limit: a mission still requires navigation, structural control and reliable instrumentation.
+
+7
+00:00:36,000 --> 00:00:42,000
+The result still depends on the exact mission or observation conditions.
+
+8
+00:00:42,000 --> 00:00:48,000
+Researchers compare the physical model with measured behaviour.
+
+9
+00:00:48,000 --> 00:00:54,000
+The evidence supports this mechanism, not every possible case.
+
+10
+00:00:54,000 --> 00:01:00,000
+Takeaway: propellantless thrust may support observations that benefit from a persistent viewpoint.

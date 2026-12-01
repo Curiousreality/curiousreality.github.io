@@ -1,0 +1,39 @@
+1
+00:00:00,000 --> 00:00:06,000
+Not every ultrasound probe has the same shape.
+
+2
+00:00:06,000 --> 00:00:12,000
+A flat linear probe creates a rectangular field.
+
+3
+00:00:12,000 --> 00:00:18,000
+A curved probe covers a wider sector.
+
+4
+00:00:18,000 --> 00:00:24,000
+A phased array steers beams from a small face.
+
+5
+00:00:24,000 --> 00:00:30,000
+Each design suits different target depths and body windows.
+
+6
+00:00:30,000 --> 00:00:36,000
+Frequency also changes penetration and resolution.
+
+7
+00:00:36,000 --> 00:00:42,000
+The probe is chosen for the task.
+
+8
+00:00:42,000 --> 00:00:48,000
+One shape cannot optimize every examination.
+
+9
+00:00:48,000 --> 00:00:54,000
+The transducer geometry determines where and how the beam travels.
+
+10
+00:00:54,000 --> 00:01:00,000
+Probe design is part of the image physics.

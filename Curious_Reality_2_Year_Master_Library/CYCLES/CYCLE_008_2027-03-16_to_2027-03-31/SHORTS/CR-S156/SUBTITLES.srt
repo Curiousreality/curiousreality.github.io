@@ -1,0 +1,39 @@
+1
+00:00:00,000 --> 00:00:06,000
+A sprite can look like a red jellyfish floating above a thunderstorm.
+
+2
+00:00:06,000 --> 00:00:12,000
+Its red colour is not a hot flame.
+
+3
+00:00:12,000 --> 00:00:18,000
+The discharge occurs in the thin upper atmosphere.
+
+4
+00:00:18,000 --> 00:00:24,000
+Energetic electrons excite molecules of nitrogen.
+
+5
+00:00:24,000 --> 00:00:30,000
+As those molecules release energy, they emit light.
+
+6
+00:00:30,000 --> 00:00:36,000
+The resulting glow is often red.
+
+7
+00:00:36,000 --> 00:00:42,000
+The sprite can have long tendrils, columns or branching forms.
+
+8
+00:00:42,000 --> 00:00:48,000
+It usually lasts only milliseconds.
+
+9
+00:00:48,000 --> 00:00:54,000
+The red colour is a clue to the atmospheric chemistry.
+
+10
+00:00:54,000 --> 00:01:00,000
+The flash is an electrical event happening far above the cloud.

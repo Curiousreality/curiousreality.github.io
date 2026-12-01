@@ -1,0 +1,24 @@
+﻿episode_id,format,title,relationship,status,release_local,timezone,long_form_anchor
+CR-L019,LONG_FORM,How Does a Touchscreen Know Exactly Where You Touched?,ANCHOR,WRITTEN_PACKAGE_COMPLETE,2027-08-28 06:00,Asia/Dhaka,CR-L019
+CR-S397,SHORT,Why Does a Finger Change an Electric Field?,STANDALONE,WRITTEN_PACKAGE_COMPLETE,2027-08-28 22:00,Asia/Dhaka,
+CR-S398,SHORT,Why Do Touchscreen Electrodes Cross Each Other?,LONG_RELATED,WRITTEN_PACKAGE_COMPLETE,2027-08-29 14:00,Asia/Dhaka,CR-L019
+CR-S399,SHORT,Why Can a Touchscreen Track Two Fingers?,STANDALONE,WRITTEN_PACKAGE_COMPLETE,2027-08-30 06:00,Asia/Dhaka,
+CR-S400,SHORT,Does a Touchscreen Have a Sensor Under Every Pixel?,STANDALONE,WRITTEN_PACKAGE_COMPLETE,2027-08-30 22:00,Asia/Dhaka,
+CR-S401,SHORT,Why Does a Wet Screen Sometimes Register Ghost Touches?,LONG_RELATED,WRITTEN_PACKAGE_COMPLETE,2027-08-31 14:00,Asia/Dhaka,CR-L019
+CR-S402,SHORT,Why Do Some Gloves Work on Touchscreens?,STANDALONE,WRITTEN_PACKAGE_COMPLETE,2027-09-01 06:00,Asia/Dhaka,
+CR-S403,SHORT,Why Can a Stylus Work When a Pencil Cannot?,STANDALONE,WRITTEN_PACKAGE_COMPLETE,2027-09-01 22:00,Asia/Dhaka,
+CR-S404,SHORT,Why Does a Screen Need a Controller Chip?,LONG_RELATED,WRITTEN_PACKAGE_COMPLETE,2027-09-02 14:00,Asia/Dhaka,CR-L019
+CR-S405,SHORT,Why Does a Phone Screen Sometimes Ignore a Very Light Touch?,STANDALONE,WRITTEN_PACKAGE_COMPLETE,2027-09-03 06:00,Asia/Dhaka,
+CR-S406,SHORT,Does a Capacitive Screen Measure Pressure?,STANDALONE,WRITTEN_PACKAGE_COMPLETE,2027-09-03 22:00,Asia/Dhaka,
+CR-S407,SHORT,Why Does a Wet Finger Sometimes Work Better Than a Gloved One?,LONG_RELATED,WRITTEN_PACKAGE_COMPLETE,2027-09-04 14:00,Asia/Dhaka,CR-L019
+CR-S408,SHORT,Why Is a Touchscreen Layer Transparent?,STANDALONE,WRITTEN_PACKAGE_COMPLETE,2027-09-05 06:00,Asia/Dhaka,
+CR-S409,SHORT,Why Can a Touchscreen Be Noisy Even in a Quiet Room?,STANDALONE,WRITTEN_PACKAGE_COMPLETE,2027-09-05 22:00,Asia/Dhaka,
+CR-S410,SHORT,Why Does a Phone Reject Your Palm but Notice a Finger?,LONG_RELATED,WRITTEN_PACKAGE_COMPLETE,2027-09-06 14:00,Asia/Dhaka,CR-L019
+CR-S411,SHORT,Why Does a Finger Create More Than One Changed Sensor Node?,STANDALONE,WRITTEN_PACKAGE_COMPLETE,2027-09-07 06:00,Asia/Dhaka,
+CR-S412,SHORT,What Is the Difference Between Self and Mutual Capacitance?,STANDALONE,WRITTEN_PACKAGE_COMPLETE,2027-09-07 22:00,Asia/Dhaka,
+CR-S413,SHORT,Why Is a Touchscreen Not a Tiny Camera?,LONG_RELATED,WRITTEN_PACKAGE_COMPLETE,2027-09-08 14:00,Asia/Dhaka,CR-L019
+CR-S414,SHORT,Why Does Touch Accuracy Change Near the Edge?,STANDALONE,WRITTEN_PACKAGE_COMPLETE,2027-09-09 06:00,Asia/Dhaka,
+CR-S415,SHORT,How Does a Screen Turn Touch Into a Swipe?,STANDALONE,WRITTEN_PACKAGE_COMPLETE,2027-09-09 22:00,Asia/Dhaka,
+CR-S416,SHORT,Why Can Some Touchscreens Work Through Thick Glass While Others Cannot?,LONG_RELATED,WRITTEN_PACKAGE_COMPLETE,2027-09-10 14:00,Asia/Dhaka,CR-L019
+CR-S417,SHORT,Why Does the Screen Need to Scan Its Electrodes Repeatedly?,STANDALONE,WRITTEN_PACKAGE_COMPLETE,2027-09-11 06:00,Asia/Dhaka,
+CR-S418,SHORT,Why Do Touchscreen Designs Use Different Electrode Shapes?,STANDALONE,WRITTEN_PACKAGE_COMPLETE,2027-09-11 22:00,Asia/Dhaka,

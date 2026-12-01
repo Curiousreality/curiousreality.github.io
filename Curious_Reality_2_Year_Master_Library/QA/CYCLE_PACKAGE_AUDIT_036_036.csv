@@ -1,0 +1,24 @@
+﻿cycle,package_id,format,title,required_files,missing_files,visual_rows,expected_visual_rows,narration_words,structural_status,relationship
+36,CR-L036,long,Why Does Some Lava Flow While Other Eruptions Explode?,13,,600,600,1302,PASS,ANCHOR
+36,CR-S784,short,Why Do Some Eruptions Produce Tall Ash Columns?,13,,60,60,149,PASS,LONG_RELATED
+36,CR-S789,short,Why Is Eruption Style Hard to Predict From a Rock Sample?,13,,60,60,141,PASS,STANDALONE
+36,CR-S778,short,Why Does Magma Cooling Increase Viscosity?,13,,60,60,156,PASS,LONG_RELATED
+36,CR-S792,short,Why Do Lava Flows Sometimes Split Into Different Channels?,13,,60,60,157,PASS,STANDALONE
+36,CR-S776,short,Can Basaltic Magma Erupt Explosively?,13,,60,60,159,PASS,STANDALONE
+36,CR-S782,short,Why Is Some Lava Blocky Instead of Smooth?,13,,60,60,143,PASS,STANDALONE
+36,CR-S775,short,Why Does Gas Make Some Eruptions Explode?,13,,60,60,144,PASS,LONG_RELATED
+36,CR-S771,short,Why Does Basaltic Lava Often Flow So Easily?,13,,60,60,168,PASS,STANDALONE
+36,CR-S788,short,Can Water Change an Explosive Eruption Into Something Else?,13,,60,60,142,PASS,STANDALONE
+36,CR-S783,short,Why Can Lava Move Faster in a Channel?,13,,60,60,144,PASS,STANDALONE
+36,CR-S785,short,What Is a Lava Fountain?,13,,60,60,156,PASS,STANDALONE
+36,CR-S786,short,How Does a Lava Flow Stop?,13,,60,60,140,PASS,STANDALONE
+36,CR-S791,short,Why Can a Lava Dome Collapse?,13,,60,60,167,PASS,STANDALONE
+36,CR-S787,short,Why Do High-Silica Magmas Build Steeper Volcanoes?,13,,60,60,151,PASS,LONG_RELATED
+36,CR-S779,short,What Do Crystals Do Inside Magma?,13,,60,60,169,PASS,STANDALONE
+36,CR-S790,short,What Is Magma Crystallinity?,13,,60,60,152,PASS,LONG_RELATED
+36,CR-S781,short,Why Do Lava Flows Form Tubes?,13,,60,60,173,PASS,LONG_RELATED
+36,CR-S780,short,Why Do Lava Domes Grow Near a Volcano Vent?,13,,60,60,149,PASS,STANDALONE
+36,CR-S773,short,Why Does Magma Form Gas Bubbles as It Rises?,13,,60,60,163,PASS,STANDALONE
+36,CR-S777,short,How Does Water Turn Magma Into an Explosion?,13,,60,60,154,PASS,STANDALONE
+36,CR-S772,short,What Makes Rhyolitic Magma So Viscous?,13,,60,60,160,PASS,LONG_RELATED
+36,CR-S774,short,Can Highly Viscous Lava Still Flow?,13,,60,60,169,PASS,STANDALONE

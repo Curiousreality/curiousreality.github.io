@@ -1,0 +1,39 @@
+1
+00:00:00,000 --> 00:00:06,000
+Glass does not freeze at one simple, universal temperature like pure water.
+
+2
+00:00:06,000 --> 00:00:12,000
+As a glass-forming liquid cools, its molecules rearrange more and more slowly.
+
+3
+00:00:12,000 --> 00:00:18,000
+Eventually those rearrangements cannot keep up with the changing temperature.
+
+4
+00:00:18,000 --> 00:00:24,000
+The material falls out of equilibrium and becomes rigid on the observation timescale.
+
+5
+00:00:24,000 --> 00:00:30,000
+That gradual kinetic change is called the glass transition.
+
+6
+00:00:30,000 --> 00:00:36,000
+Its measured temperature depends on composition and cooling or heating rate.
+
+7
+00:00:36,000 --> 00:00:42,000
+There is no single universal glass-transition number for every window or bottle.
+
+8
+00:00:42,000 --> 00:00:48,000
+Scientists use operational definitions, often linked to a very high viscosity.
+
+9
+00:00:48,000 --> 00:00:54,000
+The transition is a change in material response, not a neat crystal melting point.
+
+10
+00:00:54,000 --> 00:01:00,000
+Glass becomes solid-like because its internal motion becomes extraordinarily slow.

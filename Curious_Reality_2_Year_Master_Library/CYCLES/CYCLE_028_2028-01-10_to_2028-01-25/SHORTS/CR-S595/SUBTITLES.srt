@@ -1,0 +1,39 @@
+1
+00:00:00,000 --> 00:00:06,000
+A web can move in a breeze without immediately collapsing.
+
+2
+00:00:06,000 --> 00:00:12,000
+The key is not a single trick; it is web response to wind.
+
+3
+00:00:12,000 --> 00:00:18,000
+Web geometry, thread elasticity and anchor points allow some motion while forces distribute through the mesh.
+
+4
+00:00:18,000 --> 00:00:24,000
+A closer view of the web or fibre shows how the mechanism works at the relevant scale.
+
+5
+00:00:24,000 --> 00:00:30,000
+Response depends on web type, wind speed, attachment and damage.
+
+6
+00:00:30,000 --> 00:00:36,000
+A comparison with a different condition reveals where the explanation applies and where it does not.
+
+7
+00:00:36,000 --> 00:00:42,000
+Movement can be part of how a flexible structure responds to changing loads.
+
+8
+00:00:42,000 --> 00:00:48,000
+The visible result is produced by several small physical or biological steps working together.
+
+9
+00:00:48,000 --> 00:00:54,000
+That is why the same observation can change when the species, material or environment changes.
+
+10
+00:00:54,000 --> 00:01:00,000
+Once you know what to look for, the hidden mechanism becomes easier to recognize.

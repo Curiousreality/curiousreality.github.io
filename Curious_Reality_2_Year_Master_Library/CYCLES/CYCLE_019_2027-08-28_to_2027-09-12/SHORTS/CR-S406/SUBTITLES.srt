@@ -1,0 +1,39 @@
+1
+00:00:00,000 --> 00:00:06,000
+A normal capacitive touch panel mainly estimates where contact occurs.
+
+2
+00:00:06,000 --> 00:00:12,000
+It measures changes in capacitance across electrodes.
+
+3
+00:00:12,000 --> 00:00:18,000
+That is not the same as measuring force.
+
+4
+00:00:18,000 --> 00:00:24,000
+The contact area can change with pressure, but that is an indirect cue.
+
+5
+00:00:24,000 --> 00:00:30,000
+Dedicated force sensors can measure deformation or load separately.
+
+6
+00:00:30,000 --> 00:00:36,000
+Some devices combine several sensing methods.
+
+7
+00:00:36,000 --> 00:00:42,000
+Software should not treat every touch coordinate as a pressure reading.
+
+8
+00:00:42,000 --> 00:00:48,000
+Pressure-sensitive features depend on the hardware design.
+
+9
+00:00:48,000 --> 00:00:54,000
+A finger press and a force sensor are different measurements.
+
+10
+00:00:54,000 --> 00:01:00,000
+Capacitance tells the screen where, not automatically how hard.

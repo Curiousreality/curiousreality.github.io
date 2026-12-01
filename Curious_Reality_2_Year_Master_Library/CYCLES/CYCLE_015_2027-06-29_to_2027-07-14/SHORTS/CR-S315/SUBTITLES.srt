@@ -1,0 +1,39 @@
+1
+00:00:00,000 --> 00:00:06,000
+Why Is the Deep Ocean So Cold and Dark — the surprising part is easier to miss than it looks.
+
+2
+00:00:06,000 --> 00:00:12,000
+The key mechanism is sunlight attenuation and cold deep-water conditions.
+
+3
+00:00:12,000 --> 00:00:18,000
+Sunlight declines rapidly with depth and the deep ocean is dark below the sunlit layers.
+
+4
+00:00:18,000 --> 00:00:24,000
+Deep ocean temperatures are commonly only a few degrees above freezing.
+
+5
+00:00:24,000 --> 00:00:30,000
+Darkness, cold and high pressure act together, but they are different stressors.
+
+6
+00:00:30,000 --> 00:00:36,000
+It is more specific than the idea that pressure is the only challenge in the deep sea.
+
+7
+00:00:36,000 --> 00:00:42,000
+Some deep animals produce light; many rely on other senses.
+
+8
+00:00:42,000 --> 00:00:48,000
+When the relevant condition changes, the result can change too.
+
+9
+00:00:48,000 --> 00:00:54,000
+That is why researchers separate the mechanism from the conditions under which it was measured.
+
+10
+00:00:54,000 --> 00:01:00,000
+Once you see sunlight attenuation and cold deep-water conditions, the original question makes much more sense.

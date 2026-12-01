@@ -1,0 +1,39 @@
+1
+00:00:00,000 --> 00:00:06,000
+Why Is Deploying a Sail in Space So Difficult?
+
+2
+00:00:06,000 --> 00:00:12,000
+The clue is a large flexible membrane packed into a small spacecraft.
+
+3
+00:00:12,000 --> 00:00:18,000
+Booms must unfold the sail while controlling shape, tension and attitude.
+
+4
+00:00:18,000 --> 00:00:24,000
+Evidence: NASA’s ACS3 mission tested composite booms and compact deployment hardware.
+
+5
+00:00:24,000 --> 00:00:30,000
+That is why the effect can be measured, not guessed from appearance.
+
+6
+00:00:30,000 --> 00:00:36,000
+Important limit: a deployed membrane can deform, wrinkle or disturb spacecraft pointing.
+
+7
+00:00:36,000 --> 00:00:42,000
+The result still depends on the exact mission or observation conditions.
+
+8
+00:00:42,000 --> 00:00:48,000
+Researchers compare the physical model with measured behaviour.
+
+9
+00:00:48,000 --> 00:00:54,000
+The evidence supports this mechanism, not every possible case.
+
+10
+00:00:54,000 --> 00:01:00,000
+Takeaway: reliable deployment is as important as the reflective material itself.

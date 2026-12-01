@@ -1,0 +1,39 @@
+1
+00:00:00,000 --> 00:00:06,000
+Underwater brine can flow downhill even though it is already surrounded by water.
+
+2
+00:00:06,000 --> 00:00:12,000
+Its salt concentration makes it denser than normal seawater.
+
+3
+00:00:12,000 --> 00:00:18,000
+Gravity pulls the denser liquid toward lower ground.
+
+4
+00:00:18,000 --> 00:00:24,000
+The brine follows channels, small valleys and seafloor depressions.
+
+5
+00:00:24,000 --> 00:00:30,000
+A ridge can redirect it, while a basin can collect it.
+
+6
+00:00:30,000 --> 00:00:36,000
+The flow resembles a submerged river.
+
+7
+00:00:36,000 --> 00:00:42,000
+It is not simply a current of ordinary seawater.
+
+8
+00:00:42,000 --> 00:00:48,000
+The density difference is what keeps the brine near the bottom.
+
+9
+00:00:48,000 --> 00:00:54,000
+When the supply continues, a pool can be maintained.
+
+10
+00:00:54,000 --> 00:01:00,000
+The seafloor itself becomes the landscape that guides the liquid.

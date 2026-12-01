@@ -1,0 +1,39 @@
+1
+00:00:00,000 --> 00:00:06,000
+A violin bow can excite a thin metal plate and make it ring.
+
+2
+00:00:06,000 --> 00:00:12,000
+Friction along the edge supplies periodic forcing.
+
+3
+00:00:12,000 --> 00:00:18,000
+The plate responds strongly when the bow excites one of its natural modes.
+
+4
+00:00:18,000 --> 00:00:24,000
+The contact point and holding position help select the mode.
+
+5
+00:00:24,000 --> 00:00:30,000
+Harvard’s demonstration describes exciting plates using a cello or violin bow.
+
+6
+00:00:30,000 --> 00:00:36,000
+A bow does not produce every mode equally; setup matters.
+
+7
+00:00:36,000 --> 00:00:42,000
+A careful comparison keeps the setup and its limits visible: A bow does not produce every mode equally; setup matters.
+
+8
+00:00:42,000 --> 00:00:48,000
+A musical tool can reveal the physics of a solid plate.
+
+9
+00:00:48,000 --> 00:00:54,000
+A real experimental setup with clear labels
+
+10
+00:00:54,000 --> 00:01:00,000
+The plate returning to rest

@@ -1,0 +1,39 @@
+1
+00:00:00,000 --> 00:00:06,000
+Electrical noise does not need to make a sound.
+
+2
+00:00:06,000 --> 00:00:12,000
+A display and nearby electronics can create unwanted electrical signals.
+
+3
+00:00:12,000 --> 00:00:18,000
+The touch controller measures a very small change.
+
+4
+00:00:18,000 --> 00:00:24,000
+Noise can hide that change or imitate it.
+
+5
+00:00:24,000 --> 00:00:30,000
+Designers improve signal-to-noise ratio through layout and filtering.
+
+6
+00:00:30,000 --> 00:00:36,000
+Shielding can help in some architectures.
+
+7
+00:00:36,000 --> 00:00:42,000
+The best design depends on the display stack and electrode pattern.
+
+8
+00:00:42,000 --> 00:00:48,000
+The controller must reject interference without missing a real finger.
+
+9
+00:00:48,000 --> 00:00:54,000
+A quiet room does not guarantee a quiet electrical environment.
+
+10
+00:00:54,000 --> 00:01:00,000
+Touch accuracy depends on both the sensor and its electronics.

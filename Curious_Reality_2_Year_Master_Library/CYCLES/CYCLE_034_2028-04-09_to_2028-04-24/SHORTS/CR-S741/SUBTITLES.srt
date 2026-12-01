@@ -1,0 +1,39 @@
+1
+00:00:00,000 --> 00:00:06,000
+A root bends after its orientation changes. The response can weaken after the curve develops.
+
+2
+00:00:06,000 --> 00:00:12,000
+But the curve does not always keep increasing. The response can weaken after the curve develops.
+
+3
+00:00:12,000 --> 00:00:18,000
+The auxin gradient can fade. The response can weaken after the curve develops.
+
+4
+00:00:18,000 --> 00:00:24,000
+Growth rates become more balanced. The response can weaken after the curve develops.
+
+5
+00:00:24,000 --> 00:00:30,000
+The organ can straighten as it continues growing. The response can weaken after the curve develops.
+
+6
+00:00:30,000 --> 00:00:36,000
+This is sometimes called autostraightening. The response can weaken after the curve develops.
+
+7
+00:00:36,000 --> 00:00:42,000
+It helps the plant settle into a new path. The response can weaken after the curve develops.
+
+8
+00:00:42,000 --> 00:00:48,000
+Growth is a feedback process. The response can weaken after the curve develops.
+
+9
+00:00:48,000 --> 00:00:54,000
+The response has a beginning and an end. The response can weaken after the curve develops.
+
+10
+00:00:54,000 --> 00:01:00,000
+A plant can correct its own curve. The response can weaken after the curve develops.

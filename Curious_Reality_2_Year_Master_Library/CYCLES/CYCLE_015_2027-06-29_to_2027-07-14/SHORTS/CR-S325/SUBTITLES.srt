@@ -1,0 +1,39 @@
+1
+00:00:00,000 --> 00:00:06,000
+What Happens to an Enzyme in a Pressure Chamber — the surprising part is easier to miss than it looks.
+
+2
+00:00:06,000 --> 00:00:12,000
+The key mechanism is pressure-dependent enzyme kinetics and stability.
+
+3
+00:00:12,000 --> 00:00:18,000
+Hydrostatic pressure can alter enzyme structure and reaction rates.
+
+4
+00:00:18,000 --> 00:00:24,000
+Different enzymes show different pressure sensitivities.
+
+5
+00:00:24,000 --> 00:00:30,000
+A high-pressure vessel lets researchers measure activity under controlled pressure.
+
+6
+00:00:30,000 --> 00:00:36,000
+It is more specific than the idea that all enzymes stop working at the same pressure.
+
+7
+00:00:36,000 --> 00:00:42,000
+Results from one enzyme cannot be generalized to every deep-sea organism.
+
+8
+00:00:42,000 --> 00:00:48,000
+When the relevant condition changes, the result can change too.
+
+9
+00:00:48,000 --> 00:00:54,000
+That is why researchers separate the mechanism from the conditions under which it was measured.
+
+10
+00:00:54,000 --> 00:01:00,000
+Once you see pressure-dependent enzyme kinetics and stability, the original question makes much more sense.

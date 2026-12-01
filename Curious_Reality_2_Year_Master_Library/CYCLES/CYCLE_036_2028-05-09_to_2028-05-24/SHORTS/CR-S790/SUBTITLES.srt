@@ -1,0 +1,39 @@
+1
+00:00:00,000 --> 00:00:06,000
+Magma can contain both melt and crystals. No single rock sample captures every condition.
+
+2
+00:00:06,000 --> 00:00:12,000
+Crystallinity describes the fraction made of crystals. No single rock sample captures every condition.
+
+3
+00:00:12,000 --> 00:00:18,000
+More crystals can make a mixture resist flow. No single rock sample captures every condition.
+
+4
+00:00:18,000 --> 00:00:24,000
+Crystal shapes and sizes matter. No single rock sample captures every condition.
+
+5
+00:00:24,000 --> 00:00:30,000
+The melt composition matters too. No single rock sample captures every condition.
+
+6
+00:00:30,000 --> 00:00:36,000
+Crystals can influence bubble paths. No single rock sample captures every condition.
+
+7
+00:00:36,000 --> 00:00:42,000
+Storage conditions change the crystal content. No single rock sample captures every condition.
+
+8
+00:00:42,000 --> 00:00:48,000
+This can affect eruption dynamics. No single rock sample captures every condition.
+
+9
+00:00:48,000 --> 00:00:54,000
+Magma is a suspension, not always pure liquid. No single rock sample captures every condition.
+
+10
+00:00:54,000 --> 00:01:00,000
+Its solid fraction changes the rules. No single rock sample captures every condition.

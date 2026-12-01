@@ -1,0 +1,39 @@
+1
+00:00:00,000 --> 00:00:06,000
+Add enough dissolved salt to water and its density increases.
+
+2
+00:00:06,000 --> 00:00:12,000
+In a deep-sea brine pool, the salt concentration can become extreme.
+
+3
+00:00:12,000 --> 00:00:18,000
+That makes the brine denser than the surrounding ocean water.
+
+4
+00:00:18,000 --> 00:00:24,000
+The dense liquid sinks and flows along the seafloor.
+
+5
+00:00:24,000 --> 00:00:30,000
+It can collect inside a depression rather than mixing instantly.
+
+6
+00:00:30,000 --> 00:00:36,000
+A visible boundary can remain between the liquids.
+
+7
+00:00:36,000 --> 00:00:42,000
+Small waves may move across that boundary.
+
+8
+00:00:42,000 --> 00:00:48,000
+The pool is not separated by a solid wall.
+
+9
+00:00:48,000 --> 00:00:54,000
+It is held in place by gravity, density and the shape of the seabed.
+
+10
+00:00:54,000 --> 00:01:00,000
+That is how salt water can make a lake beneath the sea.

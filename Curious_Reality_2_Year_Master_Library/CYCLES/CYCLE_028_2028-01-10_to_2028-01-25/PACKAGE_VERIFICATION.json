@@ -1,0 +1,19 @@
+{
+  "cycle": 28,
+  "packages": 23,
+  "long_form": 1,
+  "shorts": 22,
+  "required_files_per_package": 13,
+  "required_files": 299,
+  "visual_rows": 1920,
+  "scene_card_counts": "40 Long / 10 per Short",
+  "image_video_prompt_pairs": "40 Long / 10 per Short",
+  "placeholder_files": 0,
+  "empty_required_files": 0,
+  "audit": "PASS",
+  "zip_integrity": "PASS",
+  "sha256": "c86935f35db425d1edb29fd2af56e79d04dad201167141482f56553cc30f2b4a",
+  "specialist_review": "PENDING",
+  "channel_duplicate_review": "PENDING",
+  "render_review": "PENDING"
+}

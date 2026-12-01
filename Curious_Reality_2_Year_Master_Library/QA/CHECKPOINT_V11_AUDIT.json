@@ -1,0 +1,13 @@
+{
+  "checkpoint": "v11",
+  "cycle_scope": "025-026",
+  "packages": 46,
+  "pass": 46,
+  "fail": 0,
+  "required_files": 598,
+  "visual_rows": 3840,
+  "placeholder_slots": 0,
+  "research_review": "PENDING",
+  "channel_duplicate_review": "PENDING",
+  "render_review": "PENDING"
+}

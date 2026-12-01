@@ -1,0 +1,39 @@
+1
+00:00:00,000 --> 00:00:06,000
+Why Are Some Deep-Sea Fish So Soft-Bodied — the surprising part is easier to miss than it looks.
+
+2
+00:00:06,000 --> 00:00:12,000
+The key mechanism is body composition and habitat-specific structural adaptations.
+
+3
+00:00:12,000 --> 00:00:18,000
+Hadal snailfish have soft bodies and reduced skeletal mineralization compared with many shallow-water fish.
+
+4
+00:00:18,000 --> 00:00:24,000
+Skeletal form differs across species and depth zones.
+
+5
+00:00:24,000 --> 00:00:30,000
+A soft body can be consistent with high-pressure life but is not a complete pressure solution.
+
+6
+00:00:30,000 --> 00:00:36,000
+It is more specific than the idea that soft skin alone protects an animal from pressure.
+
+7
+00:00:36,000 --> 00:00:42,000
+Membrane and protein chemistry remain important at cellular scale.
+
+8
+00:00:42,000 --> 00:00:48,000
+When the relevant condition changes, the result can change too.
+
+9
+00:00:48,000 --> 00:00:54,000
+That is why researchers separate the mechanism from the conditions under which it was measured.
+
+10
+00:00:54,000 --> 00:01:00,000
+Once you see body composition and habitat-specific structural adaptations, the original question makes much more sense.

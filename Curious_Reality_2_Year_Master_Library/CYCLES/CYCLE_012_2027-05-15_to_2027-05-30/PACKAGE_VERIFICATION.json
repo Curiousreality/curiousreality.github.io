@@ -1,0 +1,19 @@
+{
+  "cycle": "012",
+  "long_form": "CR-L012",
+  "shorts": "CR-S243-CR-S264",
+  "package_count": 23,
+  "required_files_per_package": 13,
+  "required_file_count": 299,
+  "missing_files": [],
+  "empty_files": [],
+  "short_visual_row_counts": [
+    60,
+    60
+  ],
+  "research_patch": [
+    "CR-S252 backward-flight primary study",
+    "CR-S256 high-elevation density/oxygen-separated evidence"
+  ],
+  "status": "PACKAGE FILES VERIFIED; CHANNEL DUPLICATE / RIGHTS / RENDER REVIEW OPEN"
+}

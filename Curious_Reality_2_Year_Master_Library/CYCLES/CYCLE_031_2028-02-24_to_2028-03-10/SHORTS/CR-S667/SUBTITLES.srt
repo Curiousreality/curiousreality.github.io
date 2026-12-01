@@ -1,0 +1,39 @@
+1
+00:00:00,000 --> 00:00:06,000
+K-space sounds like a place inside the MRI machine.
+
+2
+00:00:06,000 --> 00:00:12,000
+It is actually a mathematical data space.
+
+3
+00:00:12,000 --> 00:00:18,000
+Each measurement contributes spatial-frequency information.
+
+4
+00:00:18,000 --> 00:00:24,000
+Gradients determine which part of that space is sampled.
+
+5
+00:00:24,000 --> 00:00:30,000
+The scanner fills k-space over repeated acquisitions.
+
+6
+00:00:30,000 --> 00:00:36,000
+The centre strongly influences overall contrast.
+
+7
+00:00:36,000 --> 00:00:42,000
+Outer regions contribute fine spatial detail.
+
+8
+00:00:42,000 --> 00:00:48,000
+K-space is not a photograph or a body map.
+
+9
+00:00:48,000 --> 00:00:54,000
+A reconstruction transform converts the collected data into image space.
+
+10
+00:00:54,000 --> 00:01:00,000
+The final anatomy appears only after this mathematical reconstruction.

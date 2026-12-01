@@ -1,0 +1,39 @@
+1
+00:00:00,000 --> 00:00:06,000
+An eruption can send lightning through its own ash cloud. The charge pattern depends on the plume conditions.
+
+2
+00:00:06,000 --> 00:00:12,000
+The plume contains millions of moving rock fragments. The charge pattern depends on the plume conditions.
+
+3
+00:00:12,000 --> 00:00:18,000
+Those particles collide as the cloud rises. The charge pattern depends on the plume conditions.
+
+4
+00:00:18,000 --> 00:00:24,000
+Collisions and fractures can separate electric charge. The charge pattern depends on the plume conditions.
+
+5
+00:00:24,000 --> 00:00:30,000
+Opposite charges build in different parts of the plume. The charge pattern depends on the plume conditions.
+
+6
+00:00:30,000 --> 00:00:36,000
+If the electric field becomes strong enough, air breaks down. The charge pattern depends on the plume conditions.
+
+7
+00:00:36,000 --> 00:00:42,000
+A discharge creates the flash we see. The charge pattern depends on the plume conditions.
+
+8
+00:00:42,000 --> 00:00:48,000
+Ice can add another charging pathway in tall plumes. The charge pattern depends on the plume conditions.
+
+9
+00:00:48,000 --> 00:00:54,000
+Not every eruption produces visible lightning. The charge pattern depends on the plume conditions.
+
+10
+00:00:54,000 --> 00:01:00,000
+The ash cloud can become an electrical system. The charge pattern depends on the plume conditions.

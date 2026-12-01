@@ -1,0 +1,39 @@
+1
+00:00:00,000 --> 00:00:06,000
+A finger touches glass, but the glass hides an electrical sensor.
+
+2
+00:00:06,000 --> 00:00:12,000
+The sensor contains nearby conductive electrodes separated by insulation.
+
+3
+00:00:12,000 --> 00:00:18,000
+Those conductors create a small electric field between them.
+
+4
+00:00:18,000 --> 00:00:24,000
+Your body couples to that field when a finger approaches.
+
+5
+00:00:24,000 --> 00:00:30,000
+The field pattern changes around the contact point.
+
+6
+00:00:30,000 --> 00:00:36,000
+In mutual-capacitance sensing, less signal reaches the paired receiver.
+
+7
+00:00:36,000 --> 00:00:42,000
+The controller measures that tiny difference across the panel.
+
+8
+00:00:42,000 --> 00:00:48,000
+It compares the new reading with a baseline.
+
+9
+00:00:48,000 --> 00:00:54,000
+A cluster of changed readings marks the likely contact area.
+
+10
+00:00:54,000 --> 00:01:00,000
+The screen detects an electrical change, then calculates a location.

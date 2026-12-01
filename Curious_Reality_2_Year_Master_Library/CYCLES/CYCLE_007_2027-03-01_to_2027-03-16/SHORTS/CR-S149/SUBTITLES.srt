@@ -1,0 +1,39 @@
+1
+00:00:00,000 --> 00:00:06,000
+It looks as though lightning falls from the cloud. But the brightest part of a common cloud-to-ground flash moves upward.
+
+2
+00:00:06,000 --> 00:00:12,000
+First, a faint stepped leader builds a conductive path downward.
+
+3
+00:00:12,000 --> 00:00:18,000
+As the leader nears the ground, an upward streamer can connect to it.
+
+4
+00:00:18,000 --> 00:00:24,000
+That connection completes the channel.
+
+5
+00:00:24,000 --> 00:00:30,000
+Negative charge then moves down the established path.
+
+6
+00:00:30,000 --> 00:00:36,000
+A current wave called the return stroke travels upward through the channel.
+
+7
+00:00:36,000 --> 00:00:42,000
+It is this bright return stroke that overwhelms your eyes.
+
+8
+00:00:42,000 --> 00:00:48,000
+The leader and return stroke are different stages of the same flash.
+
+9
+00:00:48,000 --> 00:00:54,000
+The direction is easy to miss because the events happen so quickly.
+
+10
+00:00:54,000 --> 00:01:00,000
+Slow-motion observations reveal the upward motion of the brilliant flash.

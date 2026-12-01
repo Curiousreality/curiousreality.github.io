@@ -1,0 +1,39 @@
+1
+00:00:00,000 --> 00:00:06,000
+Move the point holding a plate and the pattern can change.
+
+2
+00:00:06,000 --> 00:00:12,000
+A clamp or support imposes a boundary condition on the plate.
+
+3
+00:00:12,000 --> 00:00:18,000
+That constraint changes the allowed mode shapes and frequencies.
+
+4
+00:00:18,000 --> 00:00:24,000
+The same plate may vibrate differently when support position or contact changes.
+
+5
+00:00:24,000 --> 00:00:30,000
+Chladni demonstrations note that held points and support geometry influence the mode.
+
+6
+00:00:30,000 --> 00:00:36,000
+The exact result depends on the plate and mounting system.
+
+7
+00:00:36,000 --> 00:00:42,000
+A careful comparison keeps the setup and its limits visible: The exact result depends on the plate and mounting system.
+
+8
+00:00:42,000 --> 00:00:48,000
+How an object is held changes how it can vibrate.
+
+9
+00:00:48,000 --> 00:00:54,000
+A real experimental setup with clear labels
+
+10
+00:00:54,000 --> 00:01:00,000
+The plate returning to rest

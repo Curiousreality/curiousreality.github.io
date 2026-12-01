@@ -1,0 +1,39 @@
+1
+00:00:00,000 --> 00:00:06,000
+A dragonfly wing does not simply push air downward like a propeller blade.
+
+2
+00:00:06,000 --> 00:00:12,000
+It moves back and forth while rotating and changing angle.
+
+3
+00:00:12,000 --> 00:00:18,000
+The air around it forms complex unsteady flow patterns.
+
+4
+00:00:18,000 --> 00:00:24,000
+The wing can create vortices and alter its wake.
+
+5
+00:00:24,000 --> 00:00:30,000
+The forewing and hindwing may interact with each other’s airflow.
+
+6
+00:00:30,000 --> 00:00:36,000
+The resulting force changes through the wingbeat.
+
+7
+00:00:36,000 --> 00:00:42,000
+Researchers use flow visualisation to measure those patterns.
+
+8
+00:00:42,000 --> 00:00:48,000
+The physics is more complex than a static aerofoil.
+
+9
+00:00:48,000 --> 00:00:54,000
+Lift comes from the motion of the wing and the air together.
+
+10
+00:00:54,000 --> 00:01:00,000
+A dragonfly uses an unsteady aerodynamic system.

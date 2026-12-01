@@ -1,0 +1,39 @@
+1
+00:00:00,000 --> 00:00:06,000
+A phased-array probe contains many small elements.
+
+2
+00:00:06,000 --> 00:00:12,000
+They do not all need to fire at the same instant.
+
+3
+00:00:12,000 --> 00:00:18,000
+Tiny timing delays steer the combined wavefront.
+
+4
+00:00:18,000 --> 00:00:24,000
+The beam can sweep through a sector from a small probe face.
+
+5
+00:00:24,000 --> 00:00:30,000
+That helps image between the ribs.
+
+6
+00:00:30,000 --> 00:00:36,000
+The same array can focus at selected depths.
+
+7
+00:00:36,000 --> 00:00:42,000
+Beamforming combines signals from multiple elements.
+
+8
+00:00:42,000 --> 00:00:48,000
+The image is built from electronically steered scan lines.
+
+9
+00:00:48,000 --> 00:00:54,000
+A small probe can cover a wider field.
+
+10
+00:00:54,000 --> 00:01:00,000
+Timing across elements gives ultrasound its steering control.

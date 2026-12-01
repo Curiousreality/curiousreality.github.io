@@ -1,0 +1,39 @@
+1
+00:00:00,000 --> 00:00:06,000
+Upper-atmosphere flashes do not all last the same amount of time.
+
+2
+00:00:06,000 --> 00:00:12,000
+Sprites often glow for only a few milliseconds.
+
+3
+00:00:12,000 --> 00:00:18,000
+Elves can be even briefer, commonly under one millisecond.
+
+4
+00:00:18,000 --> 00:00:24,000
+Blue jets may persist for tens to hundreds of milliseconds.
+
+5
+00:00:24,000 --> 00:00:30,000
+A human observer can miss all of them.
+
+6
+00:00:30,000 --> 00:00:36,000
+The duration depends on the type of event and the way it is measured.
+
+7
+00:00:36,000 --> 00:00:42,000
+High-speed cameras and photometers capture the timing.
+
+8
+00:00:42,000 --> 00:00:48,000
+Slow-motion playback can make a millisecond look like a long event.
+
+9
+00:00:48,000 --> 00:00:54,000
+But the original process is still very brief.
+
+10
+00:00:54,000 --> 00:01:00,000
+The camera stretches the moment; it does not stretch the phenomenon.

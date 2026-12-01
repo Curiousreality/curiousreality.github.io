@@ -1,0 +1,39 @@
+1
+00:00:00,000 --> 00:00:06,000
+A glacier can survive on a mountain even where the valley below is far warmer.
+
+2
+00:00:06,000 --> 00:00:12,000
+Why does elevation matter?
+
+3
+00:00:12,000 --> 00:00:18,000
+Temperature generally decreases with elevation, allowing snow to survive longer at higher altitudes.
+
+4
+00:00:18,000 --> 00:00:24,000
+If snowfall exceeds melt over many years, snow can accumulate.
+
+5
+00:00:24,000 --> 00:00:30,000
+Buried snow compacts into firn and then glacier ice.
+
+6
+00:00:30,000 --> 00:00:36,000
+The growing mass eventually begins to deform and flow.
+
+7
+00:00:36,000 --> 00:00:42,000
+Local climate, aspect and wind redistribution also matter.
+
+8
+00:00:42,000 --> 00:00:48,000
+Altitude alone does not guarantee a glacier; accumulation and melt balance are essential.
+
+9
+00:00:48,000 --> 00:00:54,000
+A glacier forms where snow can persist and build enough mass to flow.
+
+10
+00:00:54,000 --> 00:01:00,000
+Mountain elevation profile showing snow persistence, firn accumulation and glacier tongue. The key is the mechanism, not a dramatic shortcut.

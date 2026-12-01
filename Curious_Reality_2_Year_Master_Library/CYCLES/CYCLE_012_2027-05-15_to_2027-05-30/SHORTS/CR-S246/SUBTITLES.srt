@@ -1,0 +1,39 @@
+1
+00:00:00,000 --> 00:00:06,000
+A hummingbird’s chest is not built for appearance.
+
+2
+00:00:06,000 --> 00:00:12,000
+It houses the muscles that power flight.
+
+3
+00:00:12,000 --> 00:00:18,000
+The pectoral muscles make up a substantial fraction of body mass.
+
+4
+00:00:18,000 --> 00:00:24,000
+A physiological review describes unusually high mitochondrial density in these muscles.
+
+5
+00:00:24,000 --> 00:00:30,000
+Mitochondria help supply ATP for repeated contractions.
+
+6
+00:00:30,000 --> 00:00:36,000
+Hovering demands force even when the bird is not moving forward.
+
+7
+00:00:36,000 --> 00:00:42,000
+The muscles must also control the wing’s reversals.
+
+8
+00:00:42,000 --> 00:00:48,000
+Power output is high for the bird’s size.
+
+9
+00:00:48,000 --> 00:00:54,000
+The exact proportions vary among species and individuals.
+
+10
+00:00:54,000 --> 00:01:00,000
+A tiny bird carries a highly specialized flight engine.

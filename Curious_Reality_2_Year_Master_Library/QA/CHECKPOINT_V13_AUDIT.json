@@ -1,0 +1,13 @@
+{
+  "checkpoint": "v13",
+  "date": "2026-12-01",
+  "packages_found": 600,
+  "structural_pass": 598,
+  "structural_fail": 2,
+  "long_form_package_folders": 27,
+  "short_package_folders": 573,
+  "visual_rows": 49920,
+  "cycle_029_030_topic_patch": "PASS",
+  "zip_integrity": "PASS",
+  "final_two_year_library": "NOT_COMPLETE"
+}

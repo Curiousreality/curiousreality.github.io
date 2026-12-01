@@ -1,0 +1,31 @@
+# CR-S214 — AI image prompts
+
+### Scene 01
+SCENE 01 | 16:9 landscape, premium Curious Reality Natural Discovery documentary frame. Depict cross-section of lake with subsurface aquifer Explain the concept faithfully: Water does not always enter a lake from the shore. Use clear distinction between directly documented Lake Nyos observations and labelled explanatory CGI. Preserve real lake scale, topography, water stratification and gas behaviour. Physically plausible light, materials and fluid motion; scientific CGI must read as a reconstruction, never as an actual camera view. No text, logo, watermark, fake UI or decorative arrows.
+
+### Scene 02
+SCENE 02 | 16:9 landscape, premium Curious Reality Natural Discovery documentary frame. Depict groundwater moves through porous sediment Explain the concept faithfully: Groundwater can move through pores and fractures below the surface. Use clear distinction between directly documented Lake Nyos observations and labelled explanatory CGI. Preserve real lake scale, topography, water stratification and gas behaviour. Physically plausible light, materials and fluid motion; scientific CGI must read as a reconstruction, never as an actual camera view. No text, logo, watermark, fake UI or decorative arrows.
+
+### Scene 03
+SCENE 03 | 16:9 landscape, premium Curious Reality Natural Discovery documentary frame. Depict fracture pathway carries water upward Explain the concept faithfully: If the underground water table is high enough, it can discharge into a lake. Use clear distinction between directly documented Lake Nyos observations and labelled explanatory CGI. Preserve real lake scale, topography, water stratification and gas behaviour. Physically plausible light, materials and fluid motion; scientific CGI must read as a reconstruction, never as an actual camera view. No text, logo, watermark, fake UI or decorative arrows.
+
+### Scene 04
+SCENE 04 | 16:9 landscape, premium Curious Reality Natural Discovery documentary frame. Depict spring enters lake bottom Explain the concept faithfully: The path depends on rock permeability and pressure. Use clear distinction between directly documented Lake Nyos observations and labelled explanatory CGI. Preserve real lake scale, topography, water stratification and gas behaviour. Physically plausible light, materials and fluid motion; scientific CGI must read as a reconstruction, never as an actual camera view. No text, logo, watermark, fake UI or decorative arrows.
+
+### Scene 05
+SCENE 05 | 16:9 landscape, premium Curious Reality Natural Discovery documentary frame. Depict dissolved minerals and gases travel in water Explain the concept faithfully: Groundwater can carry dissolved minerals and gases. Use clear distinction between directly documented Lake Nyos observations and labelled explanatory CGI. Preserve real lake scale, topography, water stratification and gas behaviour. Physically plausible light, materials and fluid motion; scientific CGI must read as a reconstruction, never as an actual camera view. No text, logo, watermark, fake UI or decorative arrows.
+
+### Scene 06
+SCENE 06 | 16:9 landscape, premium Curious Reality Natural Discovery documentary frame. Depict volcanic carbon pathway shown cautiously Explain the concept faithfully: In some volcanic lakes, it can also deliver carbon dioxide from deeper geological sources. Use clear distinction between directly documented Lake Nyos observations and labelled explanatory CGI. Preserve real lake scale, topography, water stratification and gas behaviour. Physically plausible light, materials and fluid motion; scientific CGI must read as a reconstruction, never as an actual camera view. No text, logo, watermark, fake UI or decorative arrows.
+
+### Scene 07
+SCENE 07 | 16:9 landscape, premium Curious Reality Natural Discovery documentary frame. Depict geochemical sampling collects lake and spring water Explain the concept faithfully: The chemistry depends on the rocks and gases along the path. Use clear distinction between directly documented Lake Nyos observations and labelled explanatory CGI. Preserve real lake scale, topography, water stratification and gas behaviour. Physically plausible light, materials and fluid motion; scientific CGI must read as a reconstruction, never as an actual camera view. No text, logo, watermark, fake UI or decorative arrows.
+
+### Scene 08
+SCENE 08 | 16:9 landscape, premium Curious Reality Natural Discovery documentary frame. Depict isotope ratios compared in laboratory Explain the concept faithfully: Scientists use water chemistry and isotopes to investigate the source. Use clear distinction between directly documented Lake Nyos observations and labelled explanatory CGI. Preserve real lake scale, topography, water stratification and gas behaviour. Physically plausible light, materials and fluid motion; scientific CGI must read as a reconstruction, never as an actual camera view. No text, logo, watermark, fake UI or decorative arrows.
+
+### Scene 09
+SCENE 09 | 16:9 landscape, premium Curious Reality Natural Discovery documentary frame. Depict invisible spring appears as subtle bottom flow Explain the concept faithfully: A spring below the surface can be invisible from the shoreline. Use clear distinction between directly documented Lake Nyos observations and labelled explanatory CGI. Preserve real lake scale, topography, water stratification and gas behaviour. Physically plausible light, materials and fluid motion; scientific CGI must read as a reconstruction, never as an actual camera view. No text, logo, watermark, fake UI or decorative arrows.
+
+### Scene 10
+SCENE 10 | 16:9 landscape, premium Curious Reality Natural Discovery documentary frame. Depict lake and aquifer shown as connected system Explain the concept faithfully: The lake may be connected to a much larger underground system. Use clear distinction between directly documented Lake Nyos observations and labelled explanatory CGI. Preserve real lake scale, topography, water stratification and gas behaviour. Physically plausible light, materials and fluid motion; scientific CGI must read as a reconstruction, never as an actual camera view. No text, logo, watermark, fake UI or decorative arrows.

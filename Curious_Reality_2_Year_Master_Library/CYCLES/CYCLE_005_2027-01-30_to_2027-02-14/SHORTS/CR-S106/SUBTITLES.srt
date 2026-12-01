@@ -1,0 +1,39 @@
+1
+00:00:00,000 --> 00:00:06,000
+Shake a container of mixed grain sizes and the mixture may separate.
+
+2
+00:00:06,000 --> 00:00:12,000
+Smaller particles can fall through gaps between larger ones.
+
+3
+00:00:12,000 --> 00:00:18,000
+This is called percolation or sieving.
+
+4
+00:00:18,000 --> 00:00:24,000
+Each vibration opens temporary spaces in the packing.
+
+5
+00:00:24,000 --> 00:00:30,000
+Fine grains slip downward into those spaces.
+
+6
+00:00:30,000 --> 00:00:36,000
+Large grains are left higher in the container.
+
+7
+00:00:36,000 --> 00:00:42,000
+But percolation is not the only mechanism behind size separation.
+
+8
+00:00:42,000 --> 00:00:48,000
+Convection, air movement, and the mixture’s density can also matter.
+
+9
+00:00:48,000 --> 00:00:54,000
+The result depends on the size ratio and shaking conditions.
+
+10
+00:00:54,000 --> 00:01:00,000
+A simple shake can reorganize an entire bed of particles.

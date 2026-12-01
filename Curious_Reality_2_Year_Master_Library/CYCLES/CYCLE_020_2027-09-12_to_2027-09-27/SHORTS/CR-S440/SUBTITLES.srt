@@ -1,0 +1,39 @@
+1
+00:00:00,000 --> 00:00:06,000
+Two networks can connect directly to exchange traffic.
+
+2
+00:00:06,000 --> 00:00:12,000
+That relationship is commonly called peering.
+
+3
+00:00:12,000 --> 00:00:18,000
+It can happen at an internet exchange or private interconnection.
+
+4
+00:00:18,000 --> 00:00:24,000
+BGP may exchange prefixes across the link.
+
+5
+00:00:24,000 --> 00:00:30,000
+Peering agreements define which traffic is exchanged.
+
+6
+00:00:30,000 --> 00:00:36,000
+Transit is different: one network pays another for broader reachability.
+
+7
+00:00:36,000 --> 00:00:42,000
+The physical link and the commercial relationship are both important.
+
+8
+00:00:42,000 --> 00:00:48,000
+A route may be preferred because of the relationship.
+
+9
+00:00:48,000 --> 00:00:54,000
+Internet networks cooperate through many different arrangements.
+
+10
+00:00:54,000 --> 00:01:00,000
+Peering is one way independent networks connect the global system.

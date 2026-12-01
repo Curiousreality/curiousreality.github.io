@@ -1,0 +1,39 @@
+1
+00:00:00,000 --> 00:00:06,000
+A rock sample tells scientists about erupted material. Water interaction can change the hazard.
+
+2
+00:00:06,000 --> 00:00:12,000
+But it cannot reveal every condition underground. Water interaction can change the hazard.
+
+3
+00:00:12,000 --> 00:00:18,000
+Temperature and pressure matter. Water interaction can change the hazard.
+
+4
+00:00:18,000 --> 00:00:24,000
+Dissolved gas and crystals matter. Water interaction can change the hazard.
+
+5
+00:00:24,000 --> 00:00:30,000
+Magma ascent rate matters. Water interaction can change the hazard.
+
+6
+00:00:30,000 --> 00:00:36,000
+The conduit and external water can matter too. Water interaction can change the hazard.
+
+7
+00:00:36,000 --> 00:00:42,000
+A sample records only part of the story. Water interaction can change the hazard.
+
+8
+00:00:42,000 --> 00:00:48,000
+Scientists combine petrology with monitoring. Water interaction can change the hazard.
+
+9
+00:00:48,000 --> 00:00:54,000
+No single variable predicts every eruption. Water interaction can change the hazard.
+
+10
+00:00:54,000 --> 00:01:00,000
+The volcano is a changing system. Water interaction can change the hazard.

@@ -1,0 +1,39 @@
+1
+00:00:00,000 --> 00:00:06,000
+The scanner magnet is active even before the radio pulse begins.
+
+2
+00:00:06,000 --> 00:00:12,000
+Its static field creates the reference direction for proton magnetization.
+
+3
+00:00:12,000 --> 00:00:18,000
+It also sets the resonance frequency.
+
+4
+00:00:18,000 --> 00:00:24,000
+Field uniformity matters across the imaging region.
+
+5
+00:00:24,000 --> 00:00:30,000
+Shimming methods improve homogeneity.
+
+6
+00:00:30,000 --> 00:00:36,000
+The field does not itself draw the image.
+
+7
+00:00:36,000 --> 00:00:42,000
+RF pulses and gradients are still needed.
+
+8
+00:00:42,000 --> 00:00:48,000
+The magnet is the stable foundation for the whole measurement.
+
+9
+00:00:48,000 --> 00:00:54,000
+This is why metal screening matters around the scanner.
+
+10
+00:00:54,000 --> 00:01:00,000
+The strongest component is not the picture-maker alone; it is the reference field.

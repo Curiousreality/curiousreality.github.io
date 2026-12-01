@@ -1,0 +1,39 @@
+1
+00:00:00,000 --> 00:00:06,000
+Sprites are much easier to notice against a dark sky.
+
+2
+00:00:06,000 --> 00:00:12,000
+They are brief and relatively faint compared with ordinary lightning.
+
+3
+00:00:12,000 --> 00:00:18,000
+Daylight adds scattered sunlight across the atmosphere.
+
+4
+00:00:18,000 --> 00:00:24,000
+That bright background reduces the contrast of the sprite.
+
+5
+00:00:24,000 --> 00:00:30,000
+Specialised instruments can still detect optical signatures in conditions where the human eye cannot.
+
+6
+00:00:30,000 --> 00:00:36,000
+High-speed cameras and photometers measure very short events.
+
+7
+00:00:36,000 --> 00:00:42,000
+A daylight image may not show the same detail as a night-time photograph.
+
+8
+00:00:42,000 --> 00:00:48,000
+The phenomenon is not limited to night.
+
+9
+00:00:48,000 --> 00:00:54,000
+Visibility depends on contrast, instrument sensitivity and timing.
+
+10
+00:00:54,000 --> 00:01:00,000
+Dark skies make the search easier, not the event possible.

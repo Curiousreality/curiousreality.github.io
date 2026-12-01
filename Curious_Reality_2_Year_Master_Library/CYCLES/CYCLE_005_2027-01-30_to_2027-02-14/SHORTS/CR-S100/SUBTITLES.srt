@@ -1,0 +1,39 @@
+1
+00:00:00,000 --> 00:00:06,000
+Flour looks harmless in a bag, but fine dust in air can be dangerous.
+
+2
+00:00:06,000 --> 00:00:12,000
+The risk comes from a cloud of tiny combustible particles.
+
+3
+00:00:12,000 --> 00:00:18,000
+When particles are dispersed, far more surface area is exposed to oxygen.
+
+4
+00:00:18,000 --> 00:00:24,000
+If the dust concentration and an ignition source are suitable, rapid combustion can occur.
+
+5
+00:00:24,000 --> 00:00:30,000
+In a confined space, pressure can rise dangerously.
+
+6
+00:00:30,000 --> 00:00:36,000
+Safety agencies describe this as a combustible-dust explosion hazard.
+
+7
+00:00:36,000 --> 00:00:42,000
+Not every dust cloud ignites, and the conditions matter.
+
+8
+00:00:42,000 --> 00:00:48,000
+Industrial controls focus on preventing dust buildup, dispersion, and ignition.
+
+9
+00:00:48,000 --> 00:00:54,000
+This is not something to demonstrate at home.
+
+10
+00:00:54,000 --> 00:01:00,000
+The lesson is that particle size changes how a solid can burn.

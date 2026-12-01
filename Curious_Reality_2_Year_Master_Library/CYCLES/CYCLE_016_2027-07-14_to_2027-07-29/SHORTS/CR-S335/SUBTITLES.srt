@@ -1,0 +1,39 @@
+1
+00:00:00,000 --> 00:00:06,000
+Can a Frog Breathe While Frozen — the surprising part is easier to miss than it looks.
+
+2
+00:00:06,000 --> 00:00:12,000
+The key mechanism is cessation of respiration and metabolic depression during the frozen state.
+
+3
+00:00:12,000 --> 00:00:18,000
+Reviews describe no detectable breathing while a wood frog is fully frozen.
+
+4
+00:00:18,000 --> 00:00:24,000
+The heart and circulation can also stop.
+
+5
+00:00:24,000 --> 00:00:30,000
+The frog reduces metabolic demand and tolerates prolonged low-oxygen conditions.
+
+6
+00:00:30,000 --> 00:00:36,000
+It is more specific than the idea that the frog continues breathing very slowly beneath the ice.
+
+7
+00:00:36,000 --> 00:00:42,000
+Breathing resumes during thawing, after cardiac function begins to return.
+
+8
+00:00:42,000 --> 00:00:48,000
+When the relevant condition changes, the result can change too.
+
+9
+00:00:48,000 --> 00:00:54,000
+That is why researchers separate the mechanism from the conditions under which it was measured.
+
+10
+00:00:54,000 --> 00:01:00,000
+Once you see cessation of respiration and metabolic depression during the frozen state, the original question makes much more sense.

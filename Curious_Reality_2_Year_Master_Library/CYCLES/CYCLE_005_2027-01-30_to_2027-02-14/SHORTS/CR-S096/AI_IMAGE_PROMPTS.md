@@ -1,0 +1,31 @@
+# CR-S096 — AI image prompts
+
+### Scene 01
+SCENE 01 | 16:9 landscape. Premium Curious Reality cinematic documentary frame. Depict A large Brazil nut sits buried among smaller nuts in a clear container. The idea being explained is: Shake a container of mixed nuts and a large Brazil nut often rises to the top. Use physically faithful grain sizes, gravity, collisions, friction, fluid/air behaviour and natural scale. Controlled composition, tactile macro detail or wide environmental shot as appropriate, realistic light and materials. Scientific reconstructions must read as explanatory CGI, not real microscopy. No text, UI, arrows, logo, watermark, or decorative labels.
+
+### Scene 02
+SCENE 02 | 16:9 landscape. Premium Curious Reality cinematic documentary frame. Depict The container is shaken vertically in slow motion. The idea being explained is: It seems to defy gravity. Use physically faithful grain sizes, gravity, collisions, friction, fluid/air behaviour and natural scale. Controlled composition, tactile macro detail or wide environmental shot as appropriate, realistic light and materials. Scientific reconstructions must read as explanatory CGI, not real microscopy. No text, UI, arrows, logo, watermark, or decorative labels.
+
+### Scene 03
+SCENE 03 | 16:9 landscape. Premium Curious Reality cinematic documentary frame. Depict Small particles sift downward through gaps between larger pieces. The idea being explained is: But the mixture is not a simple liquid. Use physically faithful grain sizes, gravity, collisions, friction, fluid/air behaviour and natural scale. Controlled composition, tactile macro detail or wide environmental shot as appropriate, realistic light and materials. Scientific reconstructions must read as explanatory CGI, not real microscopy. No text, UI, arrows, logo, watermark, or decorative labels.
+
+### Scene 04
+SCENE 04 | 16:9 landscape. Premium Curious Reality cinematic documentary frame. Depict A cutaway shows a possible downward percolation path. The idea being explained is: Small particles can fall into gaps opened beneath a larger object. Use physically faithful grain sizes, gravity, collisions, friction, fluid/air behaviour and natural scale. Controlled composition, tactile macro detail or wide environmental shot as appropriate, realistic light and materials. Scientific reconstructions must read as explanatory CGI, not real microscopy. No text, UI, arrows, logo, watermark, or decorative labels.
+
+### Scene 05
+SCENE 05 | 16:9 landscape. Premium Curious Reality cinematic documentary frame. Depict A second cutaway reveals a circulating granular convection roll. The idea being explained is: This is often called percolation or void filling. Use physically faithful grain sizes, gravity, collisions, friction, fluid/air behaviour and natural scale. Controlled composition, tactile macro detail or wide environmental shot as appropriate, realistic light and materials. Scientific reconstructions must read as explanatory CGI, not real microscopy. No text, UI, arrows, logo, watermark, or decorative labels.
+
+### Scene 06
+SCENE 06 | 16:9 landscape. Premium Curious Reality cinematic documentary frame. Depict A pressure and air-flow visualization shows a different possible contribution. The idea being explained is: Vibrations can also drive circulation inside the container. Use physically faithful grain sizes, gravity, collisions, friction, fluid/air behaviour and natural scale. Controlled composition, tactile macro detail or wide environmental shot as appropriate, realistic light and materials. Scientific reconstructions must read as explanatory CGI, not real microscopy. No text, UI, arrows, logo, watermark, or decorative labels.
+
+### Scene 07
+SCENE 07 | 16:9 landscape. Premium Curious Reality cinematic documentary frame. Depict The large nut gradually rises toward the top surface. The idea being explained is: The upward flow can carry large particles toward the surface. Use physically faithful grain sizes, gravity, collisions, friction, fluid/air behaviour and natural scale. Controlled composition, tactile macro detail or wide environmental shot as appropriate, realistic light and materials. Scientific reconstructions must read as explanatory CGI, not real microscopy. No text, UI, arrows, logo, watermark, or decorative labels.
+
+### Scene 08
+SCENE 08 | 16:9 landscape. Premium Curious Reality cinematic documentary frame. Depict Different grain sizes and shapes are compared in separate containers. The idea being explained is: Air movement through fine grains may matter in some experiments too. Use physically faithful grain sizes, gravity, collisions, friction, fluid/air behaviour and natural scale. Controlled composition, tactile macro detail or wide environmental shot as appropriate, realistic light and materials. Scientific reconstructions must read as explanatory CGI, not real microscopy. No text, UI, arrows, logo, watermark, or decorative labels.
+
+### Scene 09
+SCENE 09 | 16:9 landscape. Premium Curious Reality cinematic documentary frame. Depict A laboratory shaker runs a controlled mixture experiment. The idea being explained is: Different mixtures and shaking conditions can favour different mechanisms. Use physically faithful grain sizes, gravity, collisions, friction, fluid/air behaviour and natural scale. Controlled composition, tactile macro detail or wide environmental shot as appropriate, realistic light and materials. Scientific reconstructions must read as explanatory CGI, not real microscopy. No text, UI, arrows, logo, watermark, or decorative labels.
+
+### Scene 10
+SCENE 10 | 16:9 landscape. Premium Curious Reality cinematic documentary frame. Depict Final shot shows the Brazil nut at the top with multiple possible mechanisms indicated. The idea being explained is: The Brazil-nut effect is real, but it does not have one universal explanation. Use physically faithful grain sizes, gravity, collisions, friction, fluid/air behaviour and natural scale. Controlled composition, tactile macro detail or wide environmental shot as appropriate, realistic light and materials. Scientific reconstructions must read as explanatory CGI, not real microscopy. No text, UI, arrows, logo, watermark, or decorative labels.

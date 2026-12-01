@@ -1,0 +1,39 @@
+1
+00:00:00,000 --> 00:00:06,000
+A plucked guitar string seems to hold a wave in place.
+
+2
+00:00:06,000 --> 00:00:12,000
+Waves travel along the string and reflect from fixed ends.
+
+3
+00:00:12,000 --> 00:00:18,000
+Interference creates nodes at the ends and antinodes between them.
+
+4
+00:00:18,000 --> 00:00:24,000
+The string length and tension affect its resonant frequencies.
+
+5
+00:00:24,000 --> 00:00:30,000
+OpenStax University Physics describes string modes and boundary conditions.
+
+6
+00:00:30,000 --> 00:00:36,000
+A string is a one-dimensional comparison, not a plate.
+
+7
+00:00:36,000 --> 00:00:42,000
+A careful comparison keeps the setup and its limits visible: A string is a one-dimensional comparison, not a plate.
+
+8
+00:00:42,000 --> 00:00:48,000
+Fixed boundaries create the allowed patterns.
+
+9
+00:00:48,000 --> 00:00:54,000
+A real experimental setup with clear labels
+
+10
+00:00:54,000 --> 00:01:00,000
+The plate returning to rest

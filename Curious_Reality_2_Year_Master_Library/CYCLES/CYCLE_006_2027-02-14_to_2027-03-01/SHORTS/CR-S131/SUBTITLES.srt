@@ -1,0 +1,39 @@
+1
+00:00:00,000 --> 00:00:06,000
+A glass fiber can carry light around bends over long distances.
+
+2
+00:00:06,000 --> 00:00:12,000
+At its centre is a core, surrounded by cladding.
+
+3
+00:00:12,000 --> 00:00:18,000
+The core has a higher refractive index than the cladding.
+
+4
+00:00:18,000 --> 00:00:24,000
+At the boundary, light can undergo total internal reflection.
+
+5
+00:00:24,000 --> 00:00:30,000
+That keeps guided light travelling along the core.
+
+6
+00:00:30,000 --> 00:00:36,000
+The fiber is protected by an outer buffer coating.
+
+7
+00:00:36,000 --> 00:00:42,000
+Different fibers have different designs, materials, and operating limits.
+
+8
+00:00:42,000 --> 00:00:48,000
+Bends, impurities, and damage can still cause signal loss.
+
+9
+00:00:48,000 --> 00:00:54,000
+The cable is not a hollow mirror tube.
+
+10
+00:00:54,000 --> 00:01:00,000
+It is carefully engineered glass that guides light through its material.

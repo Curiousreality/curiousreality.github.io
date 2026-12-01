@@ -1,0 +1,39 @@
+1
+00:00:00,000 --> 00:00:06,000
+Some ultrasound systems fit in a small portable unit.
+
+2
+00:00:06,000 --> 00:00:12,000
+A clinician can bring the probe to the bedside.
+
+3
+00:00:12,000 --> 00:00:18,000
+The same pulse-echo physics still applies.
+
+4
+00:00:18,000 --> 00:00:24,000
+A focused examination can answer a specific question quickly.
+
+5
+00:00:24,000 --> 00:00:30,000
+It may assess fluid, heart motion or vessel access.
+
+6
+00:00:30,000 --> 00:00:36,000
+It is not automatically a complete diagnostic survey.
+
+7
+00:00:36,000 --> 00:00:42,000
+Image quality and conclusions depend on operator skill.
+
+8
+00:00:42,000 --> 00:00:48,000
+Portable means accessible, not infallible.
+
+9
+00:00:48,000 --> 00:00:54,000
+A small device can carry sophisticated beamforming and processing.
+
+10
+00:00:54,000 --> 00:01:00,000
+Ultrasound became mobile because the sensor and computer can be compact.

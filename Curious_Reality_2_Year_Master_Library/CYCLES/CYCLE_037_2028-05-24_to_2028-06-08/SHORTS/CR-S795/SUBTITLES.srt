@@ -1,0 +1,39 @@
+1
+00:00:00,000 --> 00:00:06,000
+Does a Photon Really Have Momentum?
+
+2
+00:00:06,000 --> 00:00:12,000
+The clue is the momentum of light.
+
+3
+00:00:12,000 --> 00:00:18,000
+Photon momentum is related to its energy and wavelength even though photons have no rest mass.
+
+4
+00:00:18,000 --> 00:00:24,000
+Evidence: NASA propulsion references use photon momentum to calculate the force on reflective surfaces.
+
+5
+00:00:24,000 --> 00:00:30,000
+That is why the effect can be measured, not guessed from appearance.
+
+6
+00:00:30,000 --> 00:00:36,000
+Important limit: momentum does not require an object to have rest mass.
+
+7
+00:00:36,000 --> 00:00:42,000
+The result still depends on the exact mission or observation conditions.
+
+8
+00:00:42,000 --> 00:00:48,000
+Researchers compare the physical model with measured behaviour.
+
+9
+00:00:48,000 --> 00:00:54,000
+The evidence supports this mechanism, not every possible case.
+
+10
+00:00:54,000 --> 00:01:00,000
+Takeaway: light can transfer momentum without behaving like a tiny solid pellet.

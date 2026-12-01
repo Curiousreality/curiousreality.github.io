@@ -1,0 +1,39 @@
+1
+00:00:00,000 --> 00:00:06,000
+Carbon dioxide itself has no smell.
+
+2
+00:00:06,000 --> 00:00:12,000
+It is also colourless.
+
+3
+00:00:12,000 --> 00:00:18,000
+That means your senses cannot reliably warn you of a dangerous concentration.
+
+4
+00:00:18,000 --> 00:00:24,000
+People sometimes report unusual odours during hazardous events.
+
+5
+00:00:24,000 --> 00:00:30,000
+Those reports do not mean carbon dioxide has a detectable smell.
+
+6
+00:00:30,000 --> 00:00:36,000
+Other substances, stress and the circumstances can affect perception.
+
+7
+00:00:36,000 --> 00:00:42,000
+The gas must be measured with appropriate instruments.
+
+8
+00:00:42,000 --> 00:00:48,000
+Do not use smell as a safety test.
+
+9
+00:00:48,000 --> 00:00:54,000
+This matters in confined spaces and natural gas-release settings.
+
+10
+00:00:54,000 --> 00:01:00,000
+A gas can be dangerous even when the air looks and smells normal.

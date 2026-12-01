@@ -1,0 +1,39 @@
+1
+00:00:00,000 --> 00:00:06,000
+A lava flow can divide into several branches. A collapsing dome can generate dangerous avalanches.
+
+2
+00:00:06,000 --> 00:00:12,000
+The ground surface is uneven. A collapsing dome can generate dangerous avalanches.
+
+3
+00:00:12,000 --> 00:00:18,000
+Lava follows local slopes and channels. A collapsing dome can generate dangerous avalanches.
+
+4
+00:00:18,000 --> 00:00:24,000
+A crusted lobe can divert new material. A collapsing dome can generate dangerous avalanches.
+
+5
+00:00:24,000 --> 00:00:30,000
+Supply rate changes the flow front. A collapsing dome can generate dangerous avalanches.
+
+6
+00:00:30,000 --> 00:00:36,000
+Some branches may stop while others continue. A collapsing dome can generate dangerous avalanches.
+
+7
+00:00:36,000 --> 00:00:42,000
+The flow is constantly reshaping its path. A collapsing dome can generate dangerous avalanches.
+
+8
+00:00:42,000 --> 00:00:48,000
+Terrain and rheology work together. A collapsing dome can generate dangerous avalanches.
+
+9
+00:00:48,000 --> 00:00:54,000
+A lava river is not a single fixed stream. A collapsing dome can generate dangerous avalanches.
+
+10
+00:00:54,000 --> 00:01:00,000
+The landscape helps decide where it goes. A collapsing dome can generate dangerous avalanches.

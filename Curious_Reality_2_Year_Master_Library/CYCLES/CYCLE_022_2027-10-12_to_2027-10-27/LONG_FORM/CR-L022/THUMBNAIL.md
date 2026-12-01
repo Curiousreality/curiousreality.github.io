@@ -1,0 +1,7 @@
+# CR-L022 — Thumbnail design
+
+**Concept:** A towering valley glacier fills the frame, with a clean cutaway edge revealing curved internal ice layers and a few precise downward flow arrows; one deep blue crevasse provides the focal clue. Photorealistic mountain documentary, no fantasy liquid river, no labels.
+**Text:** No text preferred; optional maximum 2–3 words only if essential to comprehension.
+**Composition:** One unmistakable focal subject, one supporting clue, controlled negative space, high contrast, mobile legibility and premium documentary restraint.
+**Style:** Photorealistic industrial/electronics or glacier flow documentary, not science-fiction UI.
+**Full generation prompt:** 16:9 premium photorealistic Curious Reality Natural Discovery documentary thumbnail. A towering valley glacier fills the frame, with a clean cutaway edge revealing curved internal ice layers and a few precise downward flow arrows; one deep blue crevasse provides the focal clue. Photorealistic mountain documentary, no fantasy liquid river, no labels.. Use accurate real-world materials and physically/logically plausible geometry, one dominant focal subject, cinematic but natural directional lighting, restrained deep forest green/charcoal background with warm ivory highlights, controlled depth, simple composition readable at mobile size. No clutter, arrows, circles, fake text, invented UI, logos or watermark.

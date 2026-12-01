@@ -1,0 +1,39 @@
+1
+00:00:00,000 --> 00:00:06,000
+A sand pile can hold a steep slope, then pour through a narrow opening.
+
+2
+00:00:06,000 --> 00:00:12,000
+Granular materials can resist shear at rest and flow when enough stress is applied.
+
+3
+00:00:12,000 --> 00:00:18,000
+The transition depends on contact networks, packing and the driving force.
+
+4
+00:00:18,000 --> 00:00:24,000
+A disturbance breaks or rearranges contacts, allowing grains to move relative to neighbours.
+
+5
+00:00:24,000 --> 00:00:30,000
+Granular physics studies this solid-like and fluid-like behaviour.
+
+6
+00:00:30,000 --> 00:00:36,000
+Sand is not literally a liquid; its particles remain discrete grains.
+
+7
+00:00:36,000 --> 00:00:42,000
+A careful comparison keeps the setup and its limits visible: Sand is not literally a liquid; its particles remain discrete grains.
+
+8
+00:00:42,000 --> 00:00:48,000
+The same material can show different collective behaviour under different conditions.
+
+9
+00:00:48,000 --> 00:00:54,000
+A wide field recording location
+
+10
+00:00:54,000 --> 00:01:00,000
+The dune surface after the flow stops

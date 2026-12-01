@@ -1,0 +1,39 @@
+1
+00:00:00,000 --> 00:00:06,000
+Plume electrification changes as an eruption evolves. Every eruption has a different electrical setting.
+
+2
+00:00:06,000 --> 00:00:12,000
+The particle sizes change. Every eruption has a different electrical setting.
+
+3
+00:00:12,000 --> 00:00:18,000
+Moisture and ice conditions change. Every eruption has a different electrical setting.
+
+4
+00:00:18,000 --> 00:00:24,000
+The column rises, cools and spreads. Every eruption has a different electrical setting.
+
+5
+00:00:24,000 --> 00:00:30,000
+Different regions produce different charging processes. Every eruption has a different electrical setting.
+
+6
+00:00:30,000 --> 00:00:36,000
+Sensor coverage is not complete everywhere. Every eruption has a different electrical setting.
+
+7
+00:00:36,000 --> 00:00:42,000
+A lightning rate cannot be read as a simple eruption forecast. Every eruption has a different electrical setting.
+
+8
+00:00:42,000 --> 00:00:48,000
+Scientists combine multiple observations. Every eruption has a different electrical setting.
+
+9
+00:00:48,000 --> 00:00:54,000
+The physics is measurable but complex. Every eruption has a different electrical setting.
+
+10
+00:00:54,000 --> 00:01:00,000
+The cloud is changing while it is being measured. Every eruption has a different electrical setting.

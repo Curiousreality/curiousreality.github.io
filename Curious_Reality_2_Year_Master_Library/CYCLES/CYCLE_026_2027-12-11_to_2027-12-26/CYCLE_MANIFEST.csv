@@ -1,0 +1,24 @@
+﻿episode_id,format,title,relationship,status,release_local,timezone,long_form_anchor
+CR-L026,LONG_FORM,How Do Termite Mounds Manage Airflow?,ANCHOR,WRITTEN_PACKAGE_COMPLETE,2027-12-11 06:00,Asia/Dhaka,CR-L026
+CR-S551,SHORT,How Does a Termite Mound Breathe?,STANDALONE,WRITTEN_PACKAGE_COMPLETE,2027-12-11 16:00,Asia/Dhaka,
+CR-S552,SHORT,Can Wind Ventilate an Enclosed Termite Mound?,LONG_RELATED,WRITTEN_PACKAGE_COMPLETE,2027-12-12 08:00,Asia/Dhaka,CR-L026
+CR-S553,SHORT,Why Do Termite Mounds Have Such Different Shapes?,STANDALONE,WRITTEN_PACKAGE_COMPLETE,2027-12-13 00:00,Asia/Dhaka,
+CR-S554,SHORT,How Can Sunlight Change Airflow Inside a Mound?,STANDALONE,WRITTEN_PACKAGE_COMPLETE,2027-12-13 16:00,Asia/Dhaka,
+CR-S555,SHORT,Where Does Carbon Dioxide Go Inside a Termite Mound?,LONG_RELATED,WRITTEN_PACKAGE_COMPLETE,2027-12-14 08:00,Asia/Dhaka,CR-L026
+CR-S556,SHORT,Do Termite Mounds Keep One Constant Temperature?,STANDALONE,WRITTEN_PACKAGE_COMPLETE,2027-12-15 00:00,Asia/Dhaka,
+CR-S557,SHORT,What Are the Hidden Channels Inside a Termite Mound?,STANDALONE,WRITTEN_PACKAGE_COMPLETE,2027-12-15 16:00,Asia/Dhaka,
+CR-S558,SHORT,How Do Termites Build a Strong Earthen Wall?,LONG_RELATED,WRITTEN_PACKAGE_COMPLETE,2027-12-16 08:00,Asia/Dhaka,CR-L026
+CR-S559,SHORT,What Happens Inside a Termite Fungus Garden?,STANDALONE,WRITTEN_PACKAGE_COMPLETE,2027-12-17 00:00,Asia/Dhaka,
+CR-S560,SHORT,Does Warm Air Always Rise Through a Termite Mound?,STANDALONE,WRITTEN_PACKAGE_COMPLETE,2027-12-17 16:00,Asia/Dhaka,
+CR-S561,SHORT,Why Does Mound Architecture Change With Climate?,LONG_RELATED,WRITTEN_PACKAGE_COMPLETE,2027-12-18 08:00,Asia/Dhaka,CR-L026
+CR-S562,SHORT,How Do Termite Mounds Exchange Oxygen?,STANDALONE,WRITTEN_PACKAGE_COMPLETE,2027-12-19 00:00,Asia/Dhaka,
+CR-S563,SHORT,Why Do Some Termite Mounds Have Tall Spires?,STANDALONE,WRITTEN_PACKAGE_COMPLETE,2027-12-19 16:00,Asia/Dhaka,
+CR-S564,SHORT,Can Wind Make Air Flow Backward Through a Mound?,LONG_RELATED,WRITTEN_PACKAGE_COMPLETE,2027-12-20 08:00,Asia/Dhaka,CR-L026
+CR-S565,SHORT,Why Is a Termite Mound Not an Air Conditioner?,STANDALONE,WRITTEN_PACKAGE_COMPLETE,2027-12-21 00:00,Asia/Dhaka,
+CR-S566,SHORT,How Do Scientists Measure Airflow Inside a Mound?,STANDALONE,WRITTEN_PACKAGE_COMPLETE,2027-12-21 16:00,Asia/Dhaka,
+CR-S567,SHORT,Can X-Rays Reveal the Inside of a Termite Mound?,LONG_RELATED,WRITTEN_PACKAGE_COMPLETE,2027-12-22 08:00,Asia/Dhaka,CR-L026
+CR-S568,SHORT,Why Does Wind Direction Matter to a Termite Mound?,STANDALONE,WRITTEN_PACKAGE_COMPLETE,2027-12-23 00:00,Asia/Dhaka,
+CR-S569,SHORT,What Is the Trade-Off Between Heat and Ventilation?,STANDALONE,WRITTEN_PACKAGE_COMPLETE,2027-12-23 16:00,Asia/Dhaka,
+CR-S570,SHORT,How Does a Termite Mound Change Over Time?,LONG_RELATED,WRITTEN_PACKAGE_COMPLETE,2027-12-24 08:00,Asia/Dhaka,CR-L026
+CR-S571,SHORT,Can Termite Mounds Inspire Better Buildings?,STANDALONE,WRITTEN_PACKAGE_COMPLETE,2027-12-25 00:00,Asia/Dhaka,
+CR-S572,SHORT,What Do Scientists Still Not Know About Termite Mounds?,STANDALONE,WRITTEN_PACKAGE_COMPLETE,2027-12-25 16:00,Asia/Dhaka,

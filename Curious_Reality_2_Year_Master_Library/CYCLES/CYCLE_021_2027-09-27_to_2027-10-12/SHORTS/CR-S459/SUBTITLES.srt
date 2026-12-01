@@ -1,0 +1,39 @@
+1
+00:00:00,000 --> 00:00:06,000
+A seafloor map can reveal polarity changes that happened millions of years ago.
+
+2
+00:00:06,000 --> 00:00:12,000
+How do magnetic stripes become a geological timeline?
+
+3
+00:00:12,000 --> 00:00:18,000
+Scientists measure magnetic anomalies across ocean crust and compare them with dated rock and seafloor ages.
+
+4
+00:00:18,000 --> 00:00:24,000
+Basalt forms at spreading ridges and records the magnetic field as it cools.
+
+5
+00:00:24,000 --> 00:00:30,000
+The crust moves away from the ridge as new material forms.
+
+6
+00:00:30,000 --> 00:00:36,000
+Alternating polarity bands appear as matching stripes on both sides.
+
+7
+00:00:36,000 --> 00:00:42,000
+The pattern can be correlated with reversal timescales.
+
+8
+00:00:42,000 --> 00:00:48,000
+The magnetic signal is measured with instruments and interpreted with geological context.
+
+9
+00:00:48,000 --> 00:00:54,000
+The seafloor’s magnetic pattern links plate motion to Earth’s magnetic history.
+
+10
+00:00:54,000 --> 00:01:00,000
+Marine geophysics ship towing a magnetometer with a map of symmetrical seafloor magnetic anomalies. The key is the mechanism, not a dramatic shortcut.

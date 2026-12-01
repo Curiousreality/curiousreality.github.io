@@ -1,0 +1,24 @@
+﻿episode_id,format,title,relationship,status,release_local,timezone,long_form_anchor
+CR-L021,LONG_FORM,Why Does Earth’s Magnetic Field Sometimes Reverse?,ANCHOR,WRITTEN_PACKAGE_COMPLETE,2027-09-27 06:00,Asia/Dhaka,CR-L021
+CR-S441,SHORT,What Keeps Earth’s Magnetic Field Running?,STANDALONE,WRITTEN_PACKAGE_COMPLETE,2027-09-27 22:00,Asia/Dhaka,
+CR-S442,SHORT,How Can Liquid Metal Generate a Magnetic Field?,LONG_RELATED,WRITTEN_PACKAGE_COMPLETE,2027-09-28 14:00,Asia/Dhaka,CR-L021
+CR-S443,SHORT,What Does a Magnetic Reversal Actually Reverse?,STANDALONE,WRITTEN_PACKAGE_COMPLETE,2027-09-29 06:00,Asia/Dhaka,
+CR-S444,SHORT,How Do Rocks Remember an Ancient Magnetic Field?,STANDALONE,WRITTEN_PACKAGE_COMPLETE,2027-09-29 22:00,Asia/Dhaka,
+CR-S445,SHORT,Why Do Lava Flows Record Magnetic Direction?,LONG_RELATED,WRITTEN_PACKAGE_COMPLETE,2027-09-30 14:00,Asia/Dhaka,CR-L021
+CR-S446,SHORT,Why Are There Magnetic Stripes on the Ocean Floor?,STANDALONE,WRITTEN_PACKAGE_COMPLETE,2027-10-01 06:00,Asia/Dhaka,
+CR-S447,SHORT,How Long Does a Magnetic Reversal Take?,STANDALONE,WRITTEN_PACKAGE_COMPLETE,2027-10-01 22:00,Asia/Dhaka,
+CR-S448,SHORT,What Is a Geomagnetic Excursion?,LONG_RELATED,WRITTEN_PACKAGE_COMPLETE,2027-10-02 14:00,Asia/Dhaka,CR-L021
+CR-S449,SHORT,Does Today’s Weaker Magnetic Field Mean a Reversal Is Near?,STANDALONE,WRITTEN_PACKAGE_COMPLETE,2027-10-03 06:00,Asia/Dhaka,
+CR-S450,SHORT,Would Earth Lose Its Magnetic Field During a Reversal?,STANDALONE,WRITTEN_PACKAGE_COMPLETE,2027-10-03 22:00,Asia/Dhaka,
+CR-S451,SHORT,Why Does Magnetic North Move?,LONG_RELATED,WRITTEN_PACKAGE_COMPLETE,2027-10-04 14:00,Asia/Dhaka,CR-L021
+CR-S452,SHORT,What Is the South Atlantic Anomaly?,STANDALONE,WRITTEN_PACKAGE_COMPLETE,2027-10-05 06:00,Asia/Dhaka,
+CR-S453,SHORT,Can Solar Storms Flip Earth’s Magnetic Poles?,STANDALONE,WRITTEN_PACKAGE_COMPLETE,2027-10-05 22:00,Asia/Dhaka,
+CR-S454,SHORT,How Can Migrating Animals Sense Magnetic Direction?,LONG_RELATED,WRITTEN_PACKAGE_COMPLETE,2027-10-06 14:00,Asia/Dhaka,CR-L021
+CR-S455,SHORT,What Is Magnetic Declination?,STANDALONE,WRITTEN_PACKAGE_COMPLETE,2027-10-07 06:00,Asia/Dhaka,
+CR-S456,SHORT,Why Are Magnetic and Geographic Poles Different?,STANDALONE,WRITTEN_PACKAGE_COMPLETE,2027-10-07 22:00,Asia/Dhaka,
+CR-S457,SHORT,How Does the Magnetosphere Deflect Charged Particles?,LONG_RELATED,WRITTEN_PACKAGE_COMPLETE,2027-10-08 14:00,Asia/Dhaka,CR-L021
+CR-S458,SHORT,Can Scientists Predict the Next Magnetic Reversal?,STANDALONE,WRITTEN_PACKAGE_COMPLETE,2027-10-09 06:00,Asia/Dhaka,
+CR-S459,SHORT,How Do Scientists Read the Magnetic Stripe Record?,STANDALONE,WRITTEN_PACKAGE_COMPLETE,2027-10-09 22:00,Asia/Dhaka,
+CR-S460,SHORT,Why Must Paleomagnetic Rock Samples Be Oriented?,LONG_RELATED,WRITTEN_PACKAGE_COMPLETE,2027-10-10 14:00,Asia/Dhaka,CR-L021
+CR-S461,SHORT,Why Doesn’t a Compass Point to the Same North Everywhere?,STANDALONE,WRITTEN_PACKAGE_COMPLETE,2027-10-11 06:00,Asia/Dhaka,
+CR-S462,SHORT,Can a Compass Work Near a Magnetic Anomaly?,STANDALONE,WRITTEN_PACKAGE_COMPLETE,2027-10-11 22:00,Asia/Dhaka,

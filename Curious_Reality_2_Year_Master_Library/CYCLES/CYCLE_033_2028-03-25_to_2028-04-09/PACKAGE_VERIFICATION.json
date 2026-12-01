@@ -1,0 +1,13 @@
+{
+  "cycle": 33,
+  "packages": 23,
+  "long_form": 1,
+  "shorts": 22,
+  "required_files_per_package": 13,
+  "package_audit": "PASS",
+  "visual_rows": 1920,
+  "long_related_shorts": 7,
+  "standalone_shorts": 15,
+  "manifest_cadence": "16h between Shorts",
+  "zip_integrity": "PENDING"
+}

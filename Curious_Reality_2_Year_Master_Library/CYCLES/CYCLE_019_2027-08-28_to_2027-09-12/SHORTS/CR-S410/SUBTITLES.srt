@@ -1,0 +1,39 @@
+1
+00:00:00,000 --> 00:00:06,000
+A hand can rest on the glass while one finger taps.
+
+2
+00:00:06,000 --> 00:00:12,000
+The sensor may see several electrical contact patterns.
+
+3
+00:00:12,000 --> 00:00:18,000
+Palm rejection uses size, shape, timing and context.
+
+4
+00:00:18,000 --> 00:00:24,000
+The controller and operating system classify likely intentional touches.
+
+5
+00:00:24,000 --> 00:00:30,000
+A broad contact can be treated differently from a fingertip.
+
+6
+00:00:30,000 --> 00:00:36,000
+Stylus-aware devices may use additional rules.
+
+7
+00:00:36,000 --> 00:00:42,000
+No rejection algorithm is perfect in every posture.
+
+8
+00:00:42,000 --> 00:00:48,000
+Edge contacts and wet skin can complicate classification.
+
+9
+00:00:48,000 --> 00:00:54,000
+The hardware reports measurements; software decides what they mean.
+
+10
+00:00:54,000 --> 00:01:00,000
+Palm rejection is pattern recognition built on touch sensing.

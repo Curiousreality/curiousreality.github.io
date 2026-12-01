@@ -1,0 +1,39 @@
+1
+00:00:00,000 --> 00:00:06,000
+A fish can swim directly over what looks like an underwater lake.
+
+2
+00:00:06,000 --> 00:00:12,000
+The fish is not swimming inside the lake.
+
+3
+00:00:12,000 --> 00:00:18,000
+It is moving through normal seawater above a dense brine layer.
+
+4
+00:00:18,000 --> 00:00:24,000
+The visible interface marks a sharp change in salinity and often oxygen.
+
+5
+00:00:24,000 --> 00:00:30,000
+Some brines are so salty and oxygen-poor that animals cannot tolerate them.
+
+6
+00:00:30,000 --> 00:00:36,000
+A creature entering the pool may become stressed or die.
+
+7
+00:00:36,000 --> 00:00:42,000
+But the edge can support microbial mats and animals that feed around them.
+
+8
+00:00:42,000 --> 00:00:48,000
+The brine interior and its shoreline are different habitats.
+
+9
+00:00:48,000 --> 00:00:54,000
+Researchers must identify exactly where each organism lives.
+
+10
+00:00:54,000 --> 00:01:00,000
+One underwater lake can contain a hostile interior and a living border.

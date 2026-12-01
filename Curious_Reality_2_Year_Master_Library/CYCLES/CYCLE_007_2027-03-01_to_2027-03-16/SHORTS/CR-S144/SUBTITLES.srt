@@ -1,0 +1,39 @@
+1
+00:00:00,000 --> 00:00:06,000
+A lightning rod does not stop lightning from forming.
+
+2
+00:00:06,000 --> 00:00:12,000
+It is part of a system designed to intercept a strike and give the current a safer path.
+
+3
+00:00:12,000 --> 00:00:18,000
+The air terminal is connected to conductive down conductors.
+
+4
+00:00:18,000 --> 00:00:24,000
+Those conductors lead toward a grounding network.
+
+5
+00:00:24,000 --> 00:00:30,000
+The system must be properly bonded so dangerous side flashes are less likely.
+
+6
+00:00:30,000 --> 00:00:36,000
+Surge protection is also needed for incoming electrical and data lines.
+
+7
+00:00:36,000 --> 00:00:42,000
+A lone metal spike on a roof is not a complete system.
+
+8
+00:00:42,000 --> 00:00:48,000
+Lightning protection must follow accepted engineering standards.
+
+9
+00:00:48,000 --> 00:00:54,000
+The aim is to control the route of the discharge.
+
+10
+00:00:54,000 --> 00:01:00,000
+It is a path-to-ground system, not a lightning-repellent.

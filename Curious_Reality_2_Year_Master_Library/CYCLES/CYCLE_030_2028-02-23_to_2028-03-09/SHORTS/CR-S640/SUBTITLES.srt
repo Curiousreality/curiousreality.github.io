@@ -1,0 +1,39 @@
+1
+00:00:00,000 --> 00:00:06,000
+The grains do not stay where the plate moves most. They migrate toward quieter lines.
+
+2
+00:00:06,000 --> 00:00:12,000
+Nodal lines are parts of a vibration mode with very small displacement.
+
+3
+00:00:12,000 --> 00:00:18,000
+Under usual demonstration conditions, particles are shaken away from antinode regions and accumulate near nodes.
+
+4
+00:00:18,000 --> 00:00:24,000
+Repeated motion redistributes grains until the nodal pattern becomes visible.
+
+5
+00:00:24,000 --> 00:00:30,000
+Harvard Chladni demonstration notes sand moves away from antinodes and gathers at nodes.
+
+6
+00:00:30,000 --> 00:00:36,000
+Particle size and air currents can alter the exact pattern.
+
+7
+00:00:36,000 --> 00:00:42,000
+A careful comparison keeps the setup and its limits visible: Particle size and air currents can alter the exact pattern.
+
+8
+00:00:42,000 --> 00:00:48,000
+The sand is a tracer that reveals the plate’s mode.
+
+9
+00:00:48,000 --> 00:00:54,000
+A real experimental setup with clear labels
+
+10
+00:00:54,000 --> 00:01:00,000
+The plate returning to rest

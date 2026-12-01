@@ -1,0 +1,39 @@
+1
+00:00:00,000 --> 00:00:06,000
+How Can a Tiny Engine Burn Raise an Orbit — the surprising part is easier to miss than it looks.
+
+2
+00:00:06,000 --> 00:00:12,000
+The key mechanism is A prograde impulse adds orbital energy and changes the trajectory..
+
+3
+00:00:12,000 --> 00:00:18,000
+A short burn in the direction of motion changes orbital velocity.
+
+4
+00:00:18,000 --> 00:00:24,000
+A burn can raise the opposite side of an elliptical orbit.
+
+5
+00:00:24,000 --> 00:00:30,000
+The orbit changes after the burn; thrust is not needed along the entire path.
+
+6
+00:00:30,000 --> 00:00:36,000
+It is more specific than the idea that A rocket has to push upward for the whole orbit..
+
+7
+00:00:36,000 --> 00:00:42,000
+The result depends on where and in which direction the burn occurs.
+
+8
+00:00:42,000 --> 00:00:48,000
+When the relevant condition changes, the result can change too.
+
+9
+00:00:48,000 --> 00:00:54,000
+That is why researchers separate the mechanism from the conditions under which it was measured.
+
+10
+00:00:54,000 --> 00:01:00,000
+Once you see A prograde impulse adds orbital energy and changes the trajectory., the original question makes much more sense.

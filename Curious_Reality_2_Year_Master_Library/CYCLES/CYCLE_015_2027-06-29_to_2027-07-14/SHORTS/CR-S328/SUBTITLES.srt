@@ -1,0 +1,39 @@
+1
+00:00:00,000 --> 00:00:06,000
+What Makes a Hadal Snailfish Different from a Shallow Fish — the surprising part is easier to miss than it looks.
+
+2
+00:00:06,000 --> 00:00:12,000
+The key mechanism is combined adaptations in pressure physiology, genome and sensory systems.
+
+3
+00:00:12,000 --> 00:00:18,000
+Hadal snailfish have unusually high muscle TMAO compared with shallow-water fish.
+
+4
+00:00:18,000 --> 00:00:24,000
+Yap Trench genomic work reported FMO3 copy number and DNA-repair-related selection signals.
+
+5
+00:00:24,000 --> 00:00:30,000
+Sensory and metabolic gene changes may suit darkness and limited food.
+
+6
+00:00:30,000 --> 00:00:36,000
+It is more specific than the idea that one single gene explains hadal survival.
+
+7
+00:00:36,000 --> 00:00:42,000
+These are population- and study-specific findings, not a complete universal blueprint.
+
+8
+00:00:42,000 --> 00:00:48,000
+When the relevant condition changes, the result can change too.
+
+9
+00:00:48,000 --> 00:00:54,000
+That is why researchers separate the mechanism from the conditions under which it was measured.
+
+10
+00:00:54,000 --> 00:01:00,000
+Once you see combined adaptations in pressure physiology, genome and sensory systems, the original question makes much more sense.

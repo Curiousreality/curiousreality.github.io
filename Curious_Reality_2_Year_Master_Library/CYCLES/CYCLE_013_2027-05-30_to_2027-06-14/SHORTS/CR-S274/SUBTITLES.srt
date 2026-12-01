@@ -1,0 +1,39 @@
+1
+00:00:00,000 --> 00:00:06,000
+Can Nitinol Be Used Inside the Human Body — the surprising part is easier to miss than it looks.
+
+2
+00:00:06,000 --> 00:00:12,000
+The key mechanism is engineered NiTi implant mechanics and surface control.
+
+3
+00:00:12,000 --> 00:00:18,000
+NiTi is used in selected medical devices such as stents and guidewires.
+
+4
+00:00:18,000 --> 00:00:24,000
+Its shape recovery and superelasticity can support minimally invasive deployment.
+
+5
+00:00:24,000 --> 00:00:30,000
+Surface condition, corrosion behaviour and nickel release require careful engineering.
+
+6
+00:00:30,000 --> 00:00:36,000
+It is more specific than the idea that every nickel-containing alloy being automatically biocompatible.
+
+7
+00:00:36,000 --> 00:00:42,000
+A medical application must be tested as a complete device, not just as a wire demo.
+
+8
+00:00:42,000 --> 00:00:48,000
+When the relevant condition changes, the result can change too.
+
+9
+00:00:48,000 --> 00:00:54,000
+That is why researchers separate the mechanism from the conditions under which it was measured.
+
+10
+00:00:54,000 --> 00:01:00,000
+Once you see engineered NiTi implant mechanics and surface control, the original question makes much more sense.

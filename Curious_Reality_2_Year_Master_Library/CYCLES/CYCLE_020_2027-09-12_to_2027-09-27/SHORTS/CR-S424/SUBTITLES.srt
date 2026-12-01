@@ -1,0 +1,39 @@
+1
+00:00:00,000 --> 00:00:06,000
+The shortest line on a map is not always the selected route.
+
+2
+00:00:06,000 --> 00:00:12,000
+Networks choose routes using policy and available connectivity.
+
+3
+00:00:12,000 --> 00:00:18,000
+Commercial agreements can influence which paths are preferred.
+
+4
+00:00:18,000 --> 00:00:24,000
+Reliability, capacity and routing attributes also matter.
+
+5
+00:00:24,000 --> 00:00:30,000
+BGP exchanges reachability, not a global speed score.
+
+6
+00:00:30,000 --> 00:00:36,000
+A physically longer path may be the permitted or preferred route.
+
+7
+00:00:36,000 --> 00:00:42,000
+A nearby network may not have a direct connection.
+
+8
+00:00:42,000 --> 00:00:48,000
+The route reflects how operators connect and manage networks.
+
+9
+00:00:48,000 --> 00:00:54,000
+Distance is only one possible performance factor.
+
+10
+00:00:54,000 --> 00:01:00,000
+Internet routing is shaped by policy as well as topology.

@@ -1,0 +1,39 @@
+1
+00:00:00,000 --> 00:00:06,000
+The planet’s magnetic pole and rotational pole are not required to share a location.
+
+2
+00:00:06,000 --> 00:00:12,000
+Why are the two north poles separated?
+
+3
+00:00:12,000 --> 00:00:18,000
+Geographic north is defined by Earth’s spin axis; magnetic north depends on the geodynamo field.
+
+4
+00:00:18,000 --> 00:00:24,000
+The magnetic field is tilted and more complex than a perfect dipole.
+
+5
+00:00:24,000 --> 00:00:30,000
+Local field direction varies across the surface.
+
+6
+00:00:30,000 --> 00:00:36,000
+The magnetic pole moves as the field changes.
+
+7
+00:00:36,000 --> 00:00:42,000
+A compass aligns with the local magnetic field, not the spin axis.
+
+8
+00:00:42,000 --> 00:00:48,000
+The magnetic pole’s location is not a physical marker on the crust.
+
+9
+00:00:48,000 --> 00:00:54,000
+The two poles describe different properties of the same planet.
+
+10
+00:00:54,000 --> 00:01:00,000
+Globe with a fixed rotational axis and offset magnetic dipole, clean geophysical diagram. The key is the mechanism, not a dramatic shortcut.

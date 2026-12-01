@@ -1,0 +1,9 @@
+{
+  "cycle": "007",
+  "long_form": "CR-L007",
+  "short_packages": 22,
+  "one_second_rows_long": 600,
+  "one_second_rows_per_short": 60,
+  "channel_duplicate_clearance": "PROVISIONAL",
+  "final_render_review": "PENDING"
+}

@@ -1,0 +1,39 @@
+1
+00:00:00,000 --> 00:00:06,000
+On the ocean floor, cameras have found something that looks like a lake.
+
+2
+00:00:06,000 --> 00:00:12,000
+It has a visible shoreline and even ripples.
+
+3
+00:00:12,000 --> 00:00:18,000
+But the water is already underwater.
+
+4
+00:00:18,000 --> 00:00:24,000
+The lake is a pool of super-salty brine.
+
+5
+00:00:24,000 --> 00:00:30,000
+Dissolved salt makes it denser than normal seawater.
+
+6
+00:00:30,000 --> 00:00:36,000
+The dense liquid settles into low places on the seafloor.
+
+7
+00:00:36,000 --> 00:00:42,000
+A boundary forms between the two kinds of water.
+
+8
+00:00:42,000 --> 00:00:48,000
+The edge can look like a shoreline from an ROV.
+
+9
+00:00:48,000 --> 00:00:54,000
+It is not a hole or an air pocket.
+
+10
+00:00:54,000 --> 00:01:00,000
+It is a different liquid resting beneath the ocean.

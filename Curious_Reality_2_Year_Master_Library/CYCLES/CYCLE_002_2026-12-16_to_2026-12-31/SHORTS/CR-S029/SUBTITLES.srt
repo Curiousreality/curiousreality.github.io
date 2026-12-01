@@ -1,0 +1,31 @@
+1
+00:00:00,000 --> 00:00:08,000
+Why Do Geese Fly in a V? Birds can use aerodynamic upwash near a neighbour’s wingtip to reduce flight cost.
+
+2
+00:00:08,000 --> 00:00:15,000
+Begin with V formation with wingtip vortices. Show the real subject clearly before adding any explanatory cutaway.
+
+3
+00:00:15,000 --> 00:00:22,000
+Then move to V formation with wingtip vortices. Follow the same feature through the change; do not substitute a generic science montage.
+
+4
+00:00:22,000 --> 00:00:30,000
+One more detail changes the picture: The key visual is V formation with wingtip vortices.
+
+5
+00:00:30,000 --> 00:00:38,000
+The important limit is this: And keep this second limit in view: The observation supports a bounded explanation, not a universal rule.
+
+6
+00:00:38,000 --> 00:00:45,000
+That boundary matters because a result observed in one setting should not automatically be applied to every species, material or environment.
+
+7
+00:00:45,000 --> 00:00:52,000
+The takeaway is a specific mechanism supported under stated conditions—not a universal rule.
+
+8
+00:00:52,000 --> 00:00:60,000
+That is why why do geese fly in a v is worth a closer look. What related question should we investigate next?

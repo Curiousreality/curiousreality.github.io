@@ -1,0 +1,39 @@
+1
+00:00:00,000 --> 00:00:06,000
+Cymatics videos make sound look like visible patterns in sand or liquid.
+
+2
+00:00:06,000 --> 00:00:12,000
+The pattern usually comes from a vibrating surface or container responding to a driven frequency.
+
+3
+00:00:12,000 --> 00:00:18,000
+The material moves according to the apparatus’ resonant modes and boundary conditions.
+
+4
+00:00:18,000 --> 00:00:24,000
+A speaker, plate or membrane can transfer vibration into particles or fluid.
+
+5
+00:00:24,000 --> 00:00:30,000
+Chladni demonstrations provide a well-defined example of visible vibration patterns.
+
+6
+00:00:30,000 --> 00:00:36,000
+The pattern is not a literal photograph of sound waves travelling through air.
+
+7
+00:00:36,000 --> 00:00:42,000
+A careful comparison keeps the setup and its limits visible: The pattern is not a literal photograph of sound waves travelling through air.
+
+8
+00:00:42,000 --> 00:00:48,000
+Cymatics can be a useful demonstration when the physical setup is explained.
+
+9
+00:00:48,000 --> 00:00:54,000
+A real experimental setup with clear labels
+
+10
+00:00:54,000 --> 00:01:00,000
+The plate returning to rest

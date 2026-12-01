@@ -1,0 +1,39 @@
+1
+00:00:00,000 --> 00:00:06,000
+A gas-filled xylem conduit has lost water transport. Cell turgor provides mechanical support to leaves.
+
+2
+00:00:06,000 --> 00:00:12,000
+Can a plant refill it? Cell turgor provides mechanical support to leaves.
+
+3
+00:00:12,000 --> 00:00:18,000
+Some species and conditions show evidence of refilling. Cell turgor provides mechanical support to leaves.
+
+4
+00:00:18,000 --> 00:00:24,000
+But the mechanisms and circumstances are still debated. Cell turgor provides mechanical support to leaves.
+
+5
+00:00:24,000 --> 00:00:30,000
+Pressure, living cells and water supply may matter. Cell turgor provides mechanical support to leaves.
+
+6
+00:00:30,000 --> 00:00:36,000
+Methods used to observe refilling can introduce artifacts. Cell turgor provides mechanical support to leaves.
+
+7
+00:00:36,000 --> 00:00:42,000
+There is no universal repair rule. Cell turgor provides mechanical support to leaves.
+
+8
+00:00:42,000 --> 00:00:48,000
+Prevention may be safer than repair. Cell turgor provides mechanical support to leaves.
+
+9
+00:00:48,000 --> 00:00:54,000
+The answer depends on the plant and the evidence. Cell turgor provides mechanical support to leaves.
+
+10
+00:00:54,000 --> 00:01:00,000
+A blocked conduit is not always easily restored. Cell turgor provides mechanical support to leaves.

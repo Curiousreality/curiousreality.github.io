@@ -1,0 +1,101 @@
+# CR-S400 — Scene cards
+
+## Scene 01 — 00:00–00:06
+**Narration:** It feels as though every point on the screen can be touched.
+**Visual:** Grid intersections vs display pixels, continuous centroid interpolation.
+**Shot type:** electronics macro / labelled field visualization
+**Camera:** slow macro push-in
+**Lighting:** controlled documentary lighting; plausible display/equipment brightness.
+**Subject movement:** only the process described in the visual motif.
+**Transition:** motivated cut at beat boundary.
+**SFX:** restrained authentic device/network ambience.
+
+## Scene 02 — 00:06–00:12
+**Narration:** But projected-capacitive panels usually use an electrode grid.
+**Visual:** Grid intersections vs display pixels, continuous centroid interpolation.
+**Shot type:** electronics macro / labelled field visualization
+**Camera:** measured lateral track
+**Lighting:** controlled documentary lighting; plausible display/equipment brightness.
+**Subject movement:** only the process described in the visual motif.
+**Transition:** motivated cut at beat boundary.
+**SFX:** restrained authentic device/network ambience.
+
+## Scene 03 — 00:12–00:18
+**Narration:** The sensor has crossing lines, not one switch per pixel.
+**Visual:** Grid intersections vs display pixels, continuous centroid interpolation.
+**Shot type:** electronics macro / labelled field visualization
+**Camera:** top-down reveal
+**Lighting:** controlled documentary lighting; plausible display/equipment brightness.
+**Subject movement:** only the process described in the visual motif.
+**Transition:** motivated cut at beat boundary.
+**SFX:** restrained authentic device/network ambience.
+
+## Scene 04 — 00:18–00:24
+**Narration:** The controller samples electrical changes at grid intersections.
+**Visual:** Grid intersections vs display pixels, continuous centroid interpolation.
+**Shot type:** electronics macro / labelled field visualization
+**Camera:** controlled rack focus
+**Lighting:** controlled documentary lighting; plausible display/equipment brightness.
+**Subject movement:** only the process described in the visual motif.
+**Transition:** motivated cut at beat boundary.
+**SFX:** restrained authentic device/network ambience.
+
+## Scene 05 — 00:24–00:30
+**Narration:** Several neighbouring readings form a contact pattern.
+**Visual:** Grid intersections vs display pixels, continuous centroid interpolation.
+**Shot type:** electronics macro / labelled field visualization
+**Camera:** short dolly
+**Lighting:** controlled documentary lighting; plausible display/equipment brightness.
+**Subject movement:** only the process described in the visual motif.
+**Transition:** motivated cut at beat boundary.
+**SFX:** restrained authentic device/network ambience.
+
+## Scene 06 — 00:30–00:36
+**Narration:** An algorithm estimates the centre of that pattern.
+**Visual:** Grid intersections vs display pixels, continuous centroid interpolation.
+**Shot type:** electronics macro / labelled field visualization
+**Camera:** locked technical cutaway
+**Lighting:** controlled documentary lighting; plausible display/equipment brightness.
+**Subject movement:** only the process described in the visual motif.
+**Transition:** motivated cut at beat boundary.
+**SFX:** restrained authentic device/network ambience.
+
+## Scene 07 — 00:36–00:42
+**Narration:** That estimate can fall between physical electrode crossings.
+**Visual:** Grid intersections vs display pixels, continuous centroid interpolation.
+**Shot type:** electronics macro / labelled field visualization
+**Camera:** precise 3D orbit
+**Lighting:** controlled documentary lighting; plausible display/equipment brightness.
+**Subject movement:** only the process described in the visual motif.
+**Transition:** motivated cut at beat boundary.
+**SFX:** restrained authentic device/network ambience.
+
+## Scene 08 — 00:42–00:48
+**Narration:** The display pixel grid is a separate system.
+**Visual:** Grid intersections vs display pixels, continuous centroid interpolation.
+**Shot type:** electronics macro / labelled field visualization
+**Camera:** steady follow
+**Lighting:** controlled documentary lighting; plausible display/equipment brightness.
+**Subject movement:** only the process described in the visual motif.
+**Transition:** motivated cut at beat boundary.
+**SFX:** restrained authentic device/network ambience.
+
+## Scene 09 — 00:48–00:54
+**Narration:** The two layers are aligned through coordinate mapping.
+**Visual:** Grid intersections vs display pixels, continuous centroid interpolation.
+**Shot type:** electronics macro / labelled field visualization
+**Camera:** static comparison
+**Lighting:** controlled documentary lighting; plausible display/equipment brightness.
+**Subject movement:** only the process described in the visual motif.
+**Transition:** motivated cut at beat boundary.
+**SFX:** restrained authentic device/network ambience.
+
+## Scene 10 — 00:54–01:00
+**Narration:** A smooth touch surface can come from a discrete sensor matrix.
+**Visual:** Grid intersections vs display pixels, continuous centroid interpolation.
+**Shot type:** electronics macro / labelled field visualization
+**Camera:** clean final hold
+**Lighting:** controlled documentary lighting; plausible display/equipment brightness.
+**Subject movement:** only the process described in the visual motif.
+**Transition:** motivated cut at beat boundary.
+**SFX:** restrained authentic device/network ambience.

@@ -1,0 +1,39 @@
+1
+00:00:00,000 --> 00:00:06,000
+A brine pool and a hydrothermal vent can both appear on the deep seafloor.
+
+2
+00:00:06,000 --> 00:00:12,000
+But they are not the same thing.
+
+3
+00:00:12,000 --> 00:00:18,000
+A hydrothermal vent releases heated, chemically altered fluid through an opening.
+
+4
+00:00:18,000 --> 00:00:24,000
+A brine pool is a body of dense, salty liquid that accumulates in a depression.
+
+5
+00:00:24,000 --> 00:00:30,000
+Some Red Sea brine pools are influenced by hydrothermal processes.
+
+6
+00:00:30,000 --> 00:00:36,000
+Other brine pools form from dissolved buried salt and seepage.
+
+7
+00:00:36,000 --> 00:00:42,000
+A vent can supply fluid, but a pool is the liquid that collects.
+
+8
+00:00:42,000 --> 00:00:48,000
+Temperature and chemistry vary between sites.
+
+9
+00:00:48,000 --> 00:00:54,000
+The geological context matters.
+
+10
+00:00:54,000 --> 00:01:00,000
+One describes a source or discharge; the other describes an accumulated body of brine.

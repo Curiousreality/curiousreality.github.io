@@ -1,0 +1,39 @@
+1
+00:00:00,000 --> 00:00:06,000
+A thundercloud can contain tiny ice crystals, supercooled droplets and something called graupel.
+
+2
+00:00:06,000 --> 00:00:12,000
+Graupel begins with a snow crystal or small ice particle.
+
+3
+00:00:12,000 --> 00:00:18,000
+Supercooled droplets collide with it and freeze onto its surface.
+
+4
+00:00:18,000 --> 00:00:24,000
+Layer by layer, it becomes a soft, lumpy ice particle.
+
+5
+00:00:24,000 --> 00:00:30,000
+It is usually less dense and less hard than hail.
+
+6
+00:00:30,000 --> 00:00:36,000
+Graupel can fall or be carried by an updraft through the cloud.
+
+7
+00:00:36,000 --> 00:00:42,000
+Its collisions with other ice particles matter for storm electrification.
+
+8
+00:00:42,000 --> 00:00:48,000
+But graupel alone does not explain every lightning flash.
+
+9
+00:00:48,000 --> 00:00:54,000
+The surrounding temperature and liquid-water conditions also matter.
+
+10
+00:00:54,000 --> 00:01:00,000
+A soft ice particle can play a major role in a storm’s hidden electricity.

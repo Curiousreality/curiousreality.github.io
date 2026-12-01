@@ -1,0 +1,24 @@
+﻿package_id,type,title,relationship,status,long_form_anchor
+CR-L018,LONG_FORM,Why Does the Moon Look Larger Near the Horizon?,ANCHOR,PACKAGED,CR-L018
+CR-S375,SHORT,Why Does the Moon Look Huge When It Rises?,STANDALONE,PACKAGED,
+CR-S376,SHORT,Does the Moon Actually Get Bigger Near the Horizon?,LONG_RELATED,PACKAGED,CR-L018
+CR-S377,SHORT,Can You Prove the Moon Illusion With a Camera?,STANDALONE,PACKAGED,
+CR-S378,SHORT,Why Is the Rising Moon Orange?,STANDALONE,PACKAGED,
+CR-S379,SHORT,Does Earth’s Atmosphere Magnify the Moon?,LONG_RELATED,PACKAGED,CR-L018
+CR-S380,SHORT,What Is the Ponzo Illusion?,STANDALONE,PACKAGED,
+CR-S381,SHORT,Why Do Trees Make the Moon Look Bigger?,STANDALONE,PACKAGED,
+CR-S382,SHORT,Can the Moon Illusion Happen Without Trees?,LONG_RELATED,PACKAGED,CR-L018
+CR-S383,SHORT,Is the Horizon Moon Closer to You?,STANDALONE,PACKAGED,
+CR-S384,SHORT,Why Does the Horizon Moon Look Squashed?,STANDALONE,PACKAGED,
+CR-S385,SHORT,Do Astronomers Agree on the Moon Illusion?,LONG_RELATED,PACKAGED,CR-L018
+CR-S386,SHORT,What Did Psychologists Discover in Moon-In-A-Picture Tests?,STANDALONE,PACKAGED,
+CR-S387,SHORT,Why Does the Moon Look Smaller When You Look Through a Tube?,STANDALONE,PACKAGED,
+CR-S388,SHORT,How Big Is the Moon Compared With Your Fingertip?,LONG_RELATED,PACKAGED,CR-L018
+CR-S389,SHORT,Can a Telephoto Lens Make the Moon Look Enormous?,STANDALONE,PACKAGED,
+CR-S390,SHORT,Why Is the Moon Illusion Different From a Supermoon?,STANDALONE,PACKAGED,
+CR-S391,SHORT,Does the Sky Look Like a Flattened Dome?,LONG_RELATED,PACKAGED,CR-L018
+CR-S392,SHORT,Why Can the Moon Look Bigger in a Photograph Than in Person?,STANDALONE,PACKAGED,
+CR-S393,SHORT,Do Clouds and Mountains Change the Moon’s Size?,STANDALONE,PACKAGED,
+CR-S394,SHORT,Why Does the Moon Look Huge Over the Ocean?,LONG_RELATED,PACKAGED,CR-L018
+CR-S395,SHORT,Is the Moon’s Colour Part of the Size Illusion?,STANDALONE,PACKAGED,
+CR-S396,SHORT,Why Has the Moon Illusion Been So Hard to Explain?,STANDALONE,PACKAGED,

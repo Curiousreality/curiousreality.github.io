@@ -1,0 +1,39 @@
+1
+00:00:00,000 --> 00:00:06,000
+A sunlit leaf can become hot. Water availability matters more than visible wetness.
+
+2
+00:00:06,000 --> 00:00:12,000
+When water evaporates, it carries heat away. Water availability matters more than visible wetness.
+
+3
+00:00:12,000 --> 00:00:18,000
+This is evaporative cooling. Water availability matters more than visible wetness.
+
+4
+00:00:18,000 --> 00:00:24,000
+Stomata allow water vapour to escape. Water availability matters more than visible wetness.
+
+5
+00:00:24,000 --> 00:00:30,000
+Water then needs to be replaced through xylem. Water availability matters more than visible wetness.
+
+6
+00:00:30,000 --> 00:00:36,000
+Cooling and water transport are linked. Water availability matters more than visible wetness.
+
+7
+00:00:36,000 --> 00:00:42,000
+Closing stomata saves water but can raise leaf temperature. Water availability matters more than visible wetness.
+
+8
+00:00:42,000 --> 00:00:48,000
+The balance changes with weather. Water availability matters more than visible wetness.
+
+9
+00:00:48,000 --> 00:00:54,000
+A leaf is both a solar collector and an evaporating surface. Water availability matters more than visible wetness.
+
+10
+00:00:54,000 --> 00:01:00,000
+Its cooling system runs on water. Water availability matters more than visible wetness.

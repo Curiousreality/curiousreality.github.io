@@ -1,0 +1,39 @@
+1
+00:00:00,000 --> 00:00:06,000
+Hotter melt generally flows more easily. Cooling changes the melt as it travels.
+
+2
+00:00:06,000 --> 00:00:12,000
+As magma cools, molecular movement slows. Cooling changes the melt as it travels.
+
+3
+00:00:12,000 --> 00:00:18,000
+The melt resists deformation more strongly. Cooling changes the melt as it travels.
+
+4
+00:00:18,000 --> 00:00:24,000
+Crystals can also begin to form. Cooling changes the melt as it travels.
+
+5
+00:00:24,000 --> 00:00:30,000
+More crystals can increase the effective resistance to flow. Cooling changes the melt as it travels.
+
+6
+00:00:30,000 --> 00:00:36,000
+Cooling changes both melt and mixture. Cooling changes the melt as it travels.
+
+7
+00:00:36,000 --> 00:00:42,000
+The effect depends on composition. Cooling changes the melt as it travels.
+
+8
+00:00:42,000 --> 00:00:48,000
+A flow can stiffen while travelling. Cooling changes the melt as it travels.
+
+9
+00:00:48,000 --> 00:00:54,000
+A moving lava front may slow as it cools. Cooling changes the melt as it travels.
+
+10
+00:00:54,000 --> 00:01:00,000
+Temperature changes the mechanics of the eruption. Cooling changes the melt as it travels.

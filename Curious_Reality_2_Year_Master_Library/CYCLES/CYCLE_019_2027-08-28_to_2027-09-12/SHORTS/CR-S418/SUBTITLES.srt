@@ -1,0 +1,39 @@
+1
+00:00:00,000 --> 00:00:06,000
+The sensor grid does not have to use simple straight strips.
+
+2
+00:00:06,000 --> 00:00:12,000
+Electrodes can be diamond-shaped, interleaved or arranged in other patterns.
+
+3
+00:00:12,000 --> 00:00:18,000
+The geometry changes how the electric field spreads.
+
+4
+00:00:18,000 --> 00:00:24,000
+It also changes wiring, resistance and parasitic capacitance.
+
+5
+00:00:24,000 --> 00:00:30,000
+Designers optimise sensitivity and signal-to-noise ratio.
+
+6
+00:00:30,000 --> 00:00:36,000
+The display beneath the sensor creates additional constraints.
+
+7
+00:00:36,000 --> 00:00:42,000
+Some layouts need crossovers or shielding layers.
+
+8
+00:00:42,000 --> 00:00:48,000
+A pattern that works well in one panel may not suit another.
+
+9
+00:00:48,000 --> 00:00:54,000
+The shape is a design trade-off, not decoration.
+
+10
+00:00:54,000 --> 00:01:00,000
+Touch accuracy begins with electrode geometry.

@@ -1,0 +1,39 @@
+1
+00:00:00,000 --> 00:00:06,000
+From the ground, the thundercloud can hide the sprite above it.
+
+2
+00:00:06,000 --> 00:00:12,000
+An astronaut on the International Space Station can look down over the cloud tops.
+
+3
+00:00:12,000 --> 00:00:18,000
+That changes the viewing angle.
+
+4
+00:00:18,000 --> 00:00:24,000
+Sprites can appear against the dark upper atmosphere beyond the cloud.
+
+5
+00:00:24,000 --> 00:00:30,000
+Astronauts use low-light cameras and time-lapse sequences to capture them.
+
+6
+00:00:30,000 --> 00:00:36,000
+The events may occupy only a few frames.
+
+7
+00:00:36,000 --> 00:00:42,000
+The ISS also supports instruments that measure optical and other signals.
+
+8
+00:00:42,000 --> 00:00:48,000
+Images help scientists locate and compare events.
+
+9
+00:00:48,000 --> 00:00:54,000
+The camera still needs the right direction and timing.
+
+10
+00:00:54,000 --> 00:01:00,000
+From orbit, the top of a thunderstorm becomes a window into the atmosphere above it.

@@ -1,0 +1,39 @@
+1
+00:00:00,000 --> 00:00:06,000
+Sometimes a glacier moves not only within its ice, but across the ground beneath it.
+
+2
+00:00:06,000 --> 00:00:12,000
+What lets the bottom of a glacier slip?
+
+3
+00:00:12,000 --> 00:00:18,000
+Basal sliding occurs when ice moves relative to the bed beneath it.
+
+4
+00:00:18,000 --> 00:00:24,000
+Meltwater can form a thin layer between ice and bedrock.
+
+5
+00:00:24,000 --> 00:00:30,000
+Water pressure and bed roughness affect how much friction remains.
+
+6
+00:00:30,000 --> 00:00:36,000
+Water-saturated soft sediment can also deform beneath ice.
+
+7
+00:00:36,000 --> 00:00:42,000
+Cold ice frozen to its bed may slide very little.
+
+8
+00:00:42,000 --> 00:00:48,000
+Basal sliding varies by glacier and by conditions beneath it.
+
+9
+00:00:48,000 --> 00:00:54,000
+The glacier bed is an active part of the flow system.
+
+10
+00:00:54,000 --> 00:01:00,000
+Cross-section of a glacier over rough bedrock with a thin basal water film, labelled schematic. The key is the mechanism, not a dramatic shortcut.

@@ -1,0 +1,39 @@
+1
+00:00:00,000 --> 00:00:06,000
+A compass can behave strangely near certain rocks, even when a global reversal is nowhere in sight.
+
+2
+00:00:06,000 --> 00:00:12,000
+How can local geology disturb a compass?
+
+3
+00:00:12,000 --> 00:00:18,000
+Some rocks contain strongly magnetized minerals that create local magnetic anomalies.
+
+4
+00:00:18,000 --> 00:00:24,000
+A compass responds to the magnetic field at its exact location.
+
+5
+00:00:24,000 --> 00:00:30,000
+Nearby magnetized rock can add a local component to that field.
+
+6
+00:00:30,000 --> 00:00:36,000
+The needle may deviate from the regional magnetic direction.
+
+7
+00:00:36,000 --> 00:00:42,000
+Geophysicists measure these anomalies to learn about buried geology.
+
+8
+00:00:42,000 --> 00:00:48,000
+A local anomaly is not the same as a global polarity reversal.
+
+9
+00:00:48,000 --> 00:00:54,000
+A compass is sensitive to the field around it, including local geological variations.
+
+10
+00:00:54,000 --> 00:01:00,000
+Field geologist takes compass bearings beside magnetized basalt; local field vectors shown as a restrained map. The key is the mechanism, not a dramatic shortcut.

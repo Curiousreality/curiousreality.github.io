@@ -1,0 +1,39 @@
+1
+00:00:00,000 --> 00:00:06,000
+A normal video can miss most of a dragonfly’s wing movement.
+
+2
+00:00:06,000 --> 00:00:12,000
+Researchers use high-speed cameras to capture the motion.
+
+3
+00:00:12,000 --> 00:00:18,000
+Multiple views help reconstruct wing position in three dimensions.
+
+4
+00:00:18,000 --> 00:00:24,000
+Body landmarks reveal orientation and turning.
+
+5
+00:00:24,000 --> 00:00:30,000
+A tracking system follows the insect through a flight arena.
+
+6
+00:00:30,000 --> 00:00:36,000
+Particle image velocimetry can reveal the surrounding air movement.
+
+7
+00:00:36,000 --> 00:00:42,000
+Micro-CT scans show the wing structure.
+
+8
+00:00:42,000 --> 00:00:48,000
+Computer models combine these measurements.
+
+9
+00:00:48,000 --> 00:00:54,000
+Each method answers a different question.
+
+10
+00:00:54,000 --> 00:01:00,000
+The result is a scientific reconstruction grounded in real measurements.

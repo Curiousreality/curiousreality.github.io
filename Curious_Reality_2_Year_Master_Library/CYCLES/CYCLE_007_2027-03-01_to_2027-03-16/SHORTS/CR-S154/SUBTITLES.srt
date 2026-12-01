@@ -1,0 +1,39 @@
+1
+00:00:00,000 --> 00:00:06,000
+Two photographs of the same storm can make its lightning look completely different.
+
+2
+00:00:06,000 --> 00:00:12,000
+A camera records light over an exposure interval, not as a perfect instant.
+
+3
+00:00:12,000 --> 00:00:18,000
+A longer exposure can collect more of the flash and its surroundings.
+
+4
+00:00:18,000 --> 00:00:24,000
+A very bright return stroke can saturate a sensor and appear wider than the actual channel.
+
+5
+00:00:24,000 --> 00:00:30,000
+Repeated strokes may be combined into one image.
+
+6
+00:00:30,000 --> 00:00:36,000
+Branches can also appear or disappear depending on which part of the channel is illuminated.
+
+7
+00:00:36,000 --> 00:00:42,000
+High-speed cameras reveal stages that an ordinary photograph blends together.
+
+8
+00:00:42,000 --> 00:00:48,000
+A single image is evidence of the flash, but not a complete record of its sequence.
+
+9
+00:00:48,000 --> 00:00:54,000
+Scientific cameras and everyday cameras serve different purposes.
+
+10
+00:00:54,000 --> 00:01:00,000
+The photograph is shaped by both lightning and the way it was recorded.

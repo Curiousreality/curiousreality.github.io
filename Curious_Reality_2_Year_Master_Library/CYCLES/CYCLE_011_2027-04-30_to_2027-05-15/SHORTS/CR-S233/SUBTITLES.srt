@@ -1,0 +1,39 @@
+1
+00:00:00,000 --> 00:00:06,000
+A dragonfly nymph lives underwater, but it still needs oxygen.
+
+2
+00:00:06,000 --> 00:00:12,000
+Many nymphs exchange gases using gill structures inside the rectal chamber.
+
+3
+00:00:12,000 --> 00:00:18,000
+Water moves through the chamber and across the gill surfaces.
+
+4
+00:00:18,000 --> 00:00:24,000
+Oxygen can diffuse from the water into the body.
+
+5
+00:00:24,000 --> 00:00:30,000
+The details differ across dragonfly groups.
+
+6
+00:00:30,000 --> 00:00:36,000
+Some late-stage nymphs can also use air through spiracles.
+
+7
+00:00:36,000 --> 00:00:42,000
+Researchers have documented flexible gas-exchange strategies in certain families.
+
+8
+00:00:42,000 --> 00:00:48,000
+That can matter when water oxygen is low or metamorphosis approaches.
+
+9
+00:00:48,000 --> 00:00:54,000
+The nymph’s breathing system is very different from the adult’s.
+
+10
+00:00:54,000 --> 00:01:00,000
+A future flying insect begins with an aquatic respiratory system.

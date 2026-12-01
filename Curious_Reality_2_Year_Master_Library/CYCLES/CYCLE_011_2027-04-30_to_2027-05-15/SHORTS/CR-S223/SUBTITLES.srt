@@ -1,0 +1,39 @@
+1
+00:00:00,000 --> 00:00:06,000
+A dragonfly can hover without moving forward.
+
+2
+00:00:06,000 --> 00:00:12,000
+But hovering still requires enough upward force to balance its weight.
+
+3
+00:00:12,000 --> 00:00:18,000
+The forewings and hindwings create interacting wakes.
+
+4
+00:00:18,000 --> 00:00:24,000
+Changing their phase changes how those wakes meet.
+
+5
+00:00:24,000 --> 00:00:30,000
+Researchers found that out-of-phase motion can be efficient in steady hovering.
+
+6
+00:00:30,000 --> 00:00:36,000
+The same wing relationship is not necessarily ideal for takeoff.
+
+7
+00:00:36,000 --> 00:00:42,000
+During takeoff, in-phase motion can add force for acceleration.
+
+8
+00:00:42,000 --> 00:00:48,000
+This is a change in aerodynamic performance, not a conscious gear shift.
+
+9
+00:00:48,000 --> 00:00:54,000
+The insect adjusts wing motion through its flight-control system.
+
+10
+00:00:54,000 --> 00:01:00,000
+Hovering is an active balance of forces, not a frozen position.

@@ -1,0 +1,39 @@
+1
+00:00:00,000 --> 00:00:06,000
+Water does not always enter a lake from the shore.
+
+2
+00:00:06,000 --> 00:00:12,000
+Groundwater can move through pores and fractures below the surface.
+
+3
+00:00:12,000 --> 00:00:18,000
+If the underground water table is high enough, it can discharge into a lake.
+
+4
+00:00:18,000 --> 00:00:24,000
+The path depends on rock permeability and pressure.
+
+5
+00:00:24,000 --> 00:00:30,000
+Groundwater can carry dissolved minerals and gases.
+
+6
+00:00:30,000 --> 00:00:36,000
+In some volcanic lakes, it can also deliver carbon dioxide from deeper geological sources.
+
+7
+00:00:36,000 --> 00:00:42,000
+The chemistry depends on the rocks and gases along the path.
+
+8
+00:00:42,000 --> 00:00:48,000
+Scientists use water chemistry and isotopes to investigate the source.
+
+9
+00:00:48,000 --> 00:00:54,000
+A spring below the surface can be invisible from the shoreline.
+
+10
+00:00:54,000 --> 00:01:00,000
+The lake may be connected to a much larger underground system.

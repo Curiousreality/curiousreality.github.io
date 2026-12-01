@@ -1,0 +1,39 @@
+1
+00:00:00,000 --> 00:00:06,000
+For years, it was tempting to assume both hummingbird strokes did equal work.
+
+2
+00:00:06,000 --> 00:00:12,000
+A wake study tested that assumption in rufous hummingbirds.
+
+3
+00:00:12,000 --> 00:00:18,000
+Researchers measured the air moving below the hovering birds.
+
+4
+00:00:18,000 --> 00:00:24,000
+Their estimate was about 75 percent of support on the downstroke.
+
+5
+00:00:24,000 --> 00:00:30,000
+The upstroke contributed about 25 percent.
+
+6
+00:00:30,000 --> 00:00:36,000
+A later model of ruby-throated hummingbirds found a similar imbalance.
+
+7
+00:00:36,000 --> 00:00:42,000
+Those are study-specific results, not a universal number for every species.
+
+8
+00:00:42,000 --> 00:00:48,000
+The upstroke still matters.
+
+9
+00:00:48,000 --> 00:00:54,000
+The wing turns and changes how it meets the air.
+
+10
+00:00:54,000 --> 00:01:00,000
+Hummingbird hovering is powerful because both halves are coordinated.

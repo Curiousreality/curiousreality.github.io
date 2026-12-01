@@ -1,0 +1,39 @@
+1
+00:00:00,000 --> 00:00:06,000
+Why Can Cold Weather Slow E Ink?
+
+2
+00:00:06,000 --> 00:00:12,000
+The hidden clue is the movement of charged pigment through fluid.
+
+3
+00:00:12,000 --> 00:00:18,000
+Temperature changes particle mobility and the response of the electrophoretic medium.
+
+4
+00:00:18,000 --> 00:00:24,000
+The evidence is specific: E Ink specifies operating-temperature ranges for its products and waveform research considers response behaviour.
+
+5
+00:00:24,000 --> 00:00:30,000
+This matters because cold affects the engineered fluid and update response rather than freezing the display as a solid block.
+
+6
+00:00:30,000 --> 00:00:36,000
+A common misconception is the screen freezes like water.
+
+7
+00:00:36,000 --> 00:00:42,000
+The important limit is limits vary by product and should be checked for the actual panel; another error is all E Ink devices fail at the same temperature.
+
+8
+00:00:42,000 --> 00:00:48,000
+Engineers or researchers test this by testing the same update waveform inside a controlled temperature chamber; they also check comparing update time and grayscale at specified panel temperatures.
+
+9
+00:00:48,000 --> 00:00:54,000
+The result is not magic or a perfect system; it is a physical process with measurable trade-offs and operating conditions.
+
+10
+00:00:54,000 --> 00:01:00,000
+The takeaway: the particles still move, but their motion can change with temperature.

@@ -1,0 +1,39 @@
+1
+00:00:00,000 --> 00:00:06,000
+A simple fluid-filled cyst may look dark inside on ultrasound.
+
+2
+00:00:06,000 --> 00:00:12,000
+The fluid often produces few internal echoes.
+
+3
+00:00:12,000 --> 00:00:18,000
+Its boundary can create a bright outline.
+
+4
+00:00:18,000 --> 00:00:24,000
+Sound may pass through fluid with relatively little scattering.
+
+5
+00:00:24,000 --> 00:00:30,000
+The tissue behind it can appear brighter.
+
+6
+00:00:30,000 --> 00:00:36,000
+This is called posterior acoustic enhancement.
+
+7
+00:00:36,000 --> 00:00:42,000
+But not every dark area is a simple cyst.
+
+8
+00:00:42,000 --> 00:00:48,000
+Image appearance requires trained clinical interpretation.
+
+9
+00:00:48,000 --> 00:00:54,000
+The physics explains the pattern, not a diagnosis.
+
+10
+00:00:54,000 --> 00:01:00,000
+A dark centre can be an echo-poor fluid space.

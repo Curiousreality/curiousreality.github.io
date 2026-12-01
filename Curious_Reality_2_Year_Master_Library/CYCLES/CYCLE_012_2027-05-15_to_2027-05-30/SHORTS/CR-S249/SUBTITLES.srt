@@ -1,0 +1,39 @@
+1
+00:00:00,000 --> 00:00:06,000
+Hovering looks effortless because the bird stays in one place.
+
+2
+00:00:06,000 --> 00:00:12,000
+But the wings are continually accelerating and supporting the body.
+
+3
+00:00:12,000 --> 00:00:18,000
+Researchers measured energy use in Anna’s and Allen’s hummingbirds.
+
+4
+00:00:18,000 --> 00:00:24,000
+Most tested individuals used more energy hovering than at intermediate forward speeds.
+
+5
+00:00:24,000 --> 00:00:30,000
+At higher speeds, costs rose again.
+
+6
+00:00:30,000 --> 00:00:36,000
+The lowest cost was found at an intermediate speed in those experiments.
+
+7
+00:00:36,000 --> 00:00:42,000
+This is not a rule for every species or condition.
+
+8
+00:00:42,000 --> 00:00:48,000
+A bird still needs to hover to feed from unsupported flowers.
+
+9
+00:00:48,000 --> 00:00:54,000
+Energy cost must be balanced against food access.
+
+10
+00:00:54,000 --> 00:01:00,000
+The still position can be the most demanding way to feed.

@@ -1,0 +1,39 @@
+1
+00:00:00,000 --> 00:00:06,000
+A camera can capture a visible flash. Radio detection reveals hidden discharges.
+
+2
+00:00:06,000 --> 00:00:12,000
+But ash and darkness can hide it. Radio detection reveals hidden discharges.
+
+3
+00:00:12,000 --> 00:00:18,000
+Radio sensors detect electromagnetic pulses. Radio detection reveals hidden discharges.
+
+4
+00:00:18,000 --> 00:00:24,000
+Networks can compare arrival times. Radio detection reveals hidden discharges.
+
+5
+00:00:24,000 --> 00:00:30,000
+That helps locate a discharge. Radio detection reveals hidden discharges.
+
+6
+00:00:30,000 --> 00:00:36,000
+Satellite instruments provide another view. Radio detection reveals hidden discharges.
+
+7
+00:00:36,000 --> 00:00:42,000
+Each method has limits. Radio detection reveals hidden discharges.
+
+8
+00:00:42,000 --> 00:00:48,000
+Combining them gives a fuller picture. Radio detection reveals hidden discharges.
+
+9
+00:00:48,000 --> 00:00:54,000
+A flash can be measured even when it is hard to see. Radio detection reveals hidden discharges.
+
+10
+00:00:54,000 --> 00:01:00,000
+Volcanic monitoring uses more than cameras. Radio detection reveals hidden discharges.

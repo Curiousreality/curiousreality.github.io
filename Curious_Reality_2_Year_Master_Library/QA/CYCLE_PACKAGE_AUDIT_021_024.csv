@@ -1,0 +1,93 @@
+﻿cycle,episode_id,format,title,required_files_present,required_files_total,visual_rows,visual_rows_expected,missing_files,structural_result
+21,CR-L021,LONG_FORM,Why Does Earth’s Magnetic Field Sometimes Reverse?,13,13,600,600,,PASS
+21,CR-S441,SHORT,What Keeps Earth’s Magnetic Field Running?,13,13,60,60,,PASS
+21,CR-S442,SHORT,How Can Liquid Metal Generate a Magnetic Field?,13,13,60,60,,PASS
+21,CR-S443,SHORT,What Does a Magnetic Reversal Actually Reverse?,13,13,60,60,,PASS
+21,CR-S444,SHORT,How Do Rocks Remember an Ancient Magnetic Field?,13,13,60,60,,PASS
+21,CR-S445,SHORT,Why Do Lava Flows Record Magnetic Direction?,13,13,60,60,,PASS
+21,CR-S446,SHORT,Why Are There Magnetic Stripes on the Ocean Floor?,13,13,60,60,,PASS
+21,CR-S447,SHORT,How Long Does a Magnetic Reversal Take?,13,13,60,60,,PASS
+21,CR-S448,SHORT,What Is a Geomagnetic Excursion?,13,13,60,60,,PASS
+21,CR-S449,SHORT,Does Today’s Weaker Magnetic Field Mean a Reversal Is Near?,13,13,60,60,,PASS
+21,CR-S450,SHORT,Would Earth Lose Its Magnetic Field During a Reversal?,13,13,60,60,,PASS
+21,CR-S451,SHORT,Why Does Magnetic North Move?,13,13,60,60,,PASS
+21,CR-S452,SHORT,What Is the South Atlantic Anomaly?,13,13,60,60,,PASS
+21,CR-S453,SHORT,Can Solar Storms Flip Earth’s Magnetic Poles?,13,13,60,60,,PASS
+21,CR-S454,SHORT,How Can Migrating Animals Sense Magnetic Direction?,13,13,60,60,,PASS
+21,CR-S455,SHORT,What Is Magnetic Declination?,13,13,60,60,,PASS
+21,CR-S456,SHORT,Why Are Magnetic and Geographic Poles Different?,13,13,60,60,,PASS
+21,CR-S457,SHORT,How Does the Magnetosphere Deflect Charged Particles?,13,13,60,60,,PASS
+21,CR-S458,SHORT,Can Scientists Predict the Next Magnetic Reversal?,13,13,60,60,,PASS
+21,CR-S459,SHORT,How Do Scientists Read the Magnetic Stripe Record?,13,13,60,60,,PASS
+21,CR-S460,SHORT,Why Must Paleomagnetic Rock Samples Be Oriented?,13,13,60,60,,PASS
+21,CR-S461,SHORT,Why Doesn’t a Compass Point to the Same North Everywhere?,13,13,60,60,,PASS
+21,CR-S462,SHORT,Can a Compass Work Near a Magnetic Anomaly?,13,13,60,60,,PASS
+22,CR-L022,LONG_FORM,How Do Glaciers Flow Like Slow Rivers?,13,13,600,600,,PASS
+22,CR-S463,SHORT,How Does Snow Turn into Firn?,13,13,60,60,,PASS
+22,CR-S464,SHORT,Why Can Solid Ice Creep Down a Mountain?,13,13,60,60,,PASS
+22,CR-S465,SHORT,What Makes a Glacier Slide at Its Base?,13,13,60,60,,PASS
+22,CR-S466,SHORT,Why Does the Top of a Glacier Move Faster Than Its Base?,13,13,60,60,,PASS
+22,CR-S467,SHORT,Where Does a Glacier Gain and Lose Its Ice?,13,13,60,60,,PASS
+22,CR-S468,SHORT,How Does a Glacier Carve a U-Shaped Valley?,13,13,60,60,,PASS
+22,CR-S469,SHORT,What Is a Moulin in a Glacier?,13,13,60,60,,PASS
+22,CR-S470,SHORT,Why Do Crevasses Open in Glacier Ice?,13,13,60,60,,PASS
+22,CR-S471,SHORT,How Can Glacier Ice Be Both Brittle and Ductile?,13,13,60,60,,PASS
+22,CR-S472,SHORT,Why Does a Glacier Retreat If Its Ice Keeps Moving Forward?,13,13,60,60,,PASS
+22,CR-S473,SHORT,What Is a Glacier Surge?,13,13,60,60,,PASS
+22,CR-S474,SHORT,How Can Ice Cores Preserve Ancient Climate Clues?,13,13,60,60,,PASS
+22,CR-S475,SHORT,Why Does Glacier Ice Look Blue?,13,13,60,60,,PASS
+22,CR-S476,SHORT,What Are Moraines?,13,13,60,60,,PASS
+22,CR-S477,SHORT,How Does a Glacier Create an Iceberg?,13,13,60,60,,PASS
+22,CR-S478,SHORT,How Is Sea Ice Different from a Glacier?,13,13,60,60,,PASS
+22,CR-S479,SHORT,Why Do Glaciers Form on High Mountains?,13,13,60,60,,PASS
+22,CR-S480,SHORT,What Are Ogives on a Glacier?,13,13,60,60,,PASS
+22,CR-S481,SHORT,Why Can Glacier Meltwater Change River Flow?,13,13,60,60,,PASS
+22,CR-S482,SHORT,What Is the Snowline on a Glacier?,13,13,60,60,,PASS
+22,CR-S483,SHORT,How Do Scientists Measure Glacier Speed?,13,13,60,60,,PASS
+22,CR-S484,SHORT,How Do Glaciers Carry Rocks Inside the Ice?,13,13,60,60,,PASS
+23,CR-L023,LONG_FORM,How Does a Refrigerator Move Heat Out of a Cold Box?,13,13,600,600,,PASS
+23,CR-S485,SHORT,Why Does Metal Feel Colder Than Wood?,13,13,60,60,,PASS
+23,CR-S486,SHORT,How Does a Refrigerator Remove Heat From Its Interior?,13,13,60,60,,PASS
+23,CR-S487,SHORT,How Does a Thermos Slow Heat Transfer?,13,13,60,60,,PASS
+23,CR-S488,SHORT,Why Does Ice Cream Stay Scoopable?,13,13,60,60,,PASS
+23,CR-S489,SHORT,Why Does Refrigerant Boil Inside the Evaporator?,13,13,60,60,,PASS
+23,CR-S490,SHORT,How Can a Heat Pump Warm a Home in Winter?,13,13,60,60,,PASS
+23,CR-S491,SHORT,Why Does Condensation Form on a Cold Glass?,13,13,60,60,,PASS
+23,CR-S492,SHORT,Why Does the Compressor Make Refrigerant Hotter?,13,13,60,60,,PASS
+23,CR-S493,SHORT,Why Does Salt Melt Ice?,13,13,60,60,,PASS
+23,CR-S494,SHORT,Why Do Freezers Need Defrost Cycles?,13,13,60,60,,PASS
+23,CR-S495,SHORT,Why Is the Condenser Coil Warm?,13,13,60,60,,PASS
+23,CR-S496,SHORT,Why Does Hot Air Rise?,13,13,60,60,,PASS
+23,CR-S497,SHORT,Why Does a Pressure Cooker Cook Faster?,13,13,60,60,,PASS
+23,CR-S498,SHORT,What Does the Refrigerator Expansion Tube Actually Do?,13,13,60,60,,PASS
+23,CR-S499,SHORT,Why Do Radiators Have Fins?,13,13,60,60,,PASS
+23,CR-S500,SHORT,Why Can a Vacuum Flask Have Shiny Walls?,13,13,60,60,,PASS
+23,CR-S501,SHORT,Why Does Opening a Fridge Door Not Cool a Room?,13,13,60,60,,PASS
+23,CR-S502,SHORT,Why Does Water Take So Long to Heat Up?,13,13,60,60,,PASS
+23,CR-S503,SHORT,How Do Heat Pipes Move Heat So Efficiently?,13,13,60,60,,PASS
+23,CR-S504,SHORT,Why Does a Refrigerator Need a Thermostat?,13,13,60,60,,PASS
+23,CR-S505,SHORT,Why Does a Fan Cool You Without Cooling the Room?,13,13,60,60,,PASS
+23,CR-S506,SHORT,Why Does a Refrigerator Sometimes Have Two Evaporators?,13,13,60,60,,PASS
+24,CR-L024,LONG_FORM,How Can Headphones Cancel Noise Without Blocking It?,13,13,600,600,,PASS
+24,CR-S507,SHORT,Why Does Sound Not Travel Through a Vacuum?,13,13,60,60,,PASS
+24,CR-S508,SHORT,How Can Two Sounds Cancel Each Other?,13,13,60,60,,PASS
+24,CR-S509,SHORT,Why Can You Hear Around a Corner?,13,13,60,60,,PASS
+24,CR-S510,SHORT,Why Does Bass Often Travel Farther Than Treble?,13,13,60,60,,PASS
+24,CR-S511,SHORT,How Do ANC Headphones Detect Noise Before You Hear It?,13,13,60,60,,PASS
+24,CR-S512,SHORT,What Is the Difference Between Echo and Reverberation?,13,13,60,60,,PASS
+24,CR-S513,SHORT,Why Does an Empty Room Sound So Different?,13,13,60,60,,PASS
+24,CR-S514,SHORT,What Is the Anti-Noise Made by Headphones?,13,13,60,60,,PASS
+24,CR-S515,SHORT,Why Can Two Close Tones Make a Pulsing Sound?,13,13,60,60,,PASS
+24,CR-S516,SHORT,How Does a Microphone Turn Sound Into a Signal?,13,13,60,60,,PASS
+24,CR-S517,SHORT,Why Does Noise Cancellation Work Best on Low Rumbles?,13,13,60,60,,PASS
+24,CR-S518,SHORT,How Do Earplugs Block Sound Without Electronics?,13,13,60,60,,PASS
+24,CR-S519,SHORT,Why Do Headphones Leak Sound?,13,13,60,60,,PASS
+24,CR-S520,SHORT,Why Does a Good Ear-Cup Seal Matter for ANC?,13,13,60,60,,PASS
+24,CR-S521,SHORT,Why Does Wind Make Microphones Sound Rumbly?,13,13,60,60,,PASS
+24,CR-S522,SHORT,What Does Phase Mean in a Sound Wave?,13,13,60,60,,PASS
+24,CR-S523,SHORT,How Does Transparency Mode Let Outside Sound In?,13,13,60,60,,PASS
+24,CR-S524,SHORT,Why Does Sound Usually Get Quieter With Distance?,13,13,60,60,,PASS
+24,CR-S525,SHORT,Why Do Concert Speakers Need Timing Delays?,13,13,60,60,,PASS
+24,CR-S526,SHORT,Why Can a Sudden Bang Escape Noise Cancellation?,13,13,60,60,,PASS
+24,CR-S527,SHORT,How Do Inner-Ear Hair Cells Detect Sound?,13,13,60,60,,PASS
+24,CR-S528,SHORT,Why Can You Feel Very Low Sounds as Vibration?,13,13,60,60,,PASS

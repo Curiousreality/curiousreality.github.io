@@ -1,0 +1,39 @@
+1
+00:00:00,000 --> 00:00:06,000
+Doppler ultrasound looks at moving scatterers in blood.
+
+2
+00:00:06,000 --> 00:00:12,000
+Moving red blood cells change the frequency of returning echoes.
+
+3
+00:00:12,000 --> 00:00:18,000
+The shift depends on motion relative to the beam.
+
+4
+00:00:18,000 --> 00:00:24,000
+The machine uses it to estimate flow.
+
+5
+00:00:24,000 --> 00:00:30,000
+Angle matters because the beam sees only one component of motion.
+
+6
+00:00:30,000 --> 00:00:36,000
+Colour Doppler overlays direction and velocity-related information.
+
+7
+00:00:36,000 --> 00:00:42,000
+The colours are not the blood’s actual colour.
+
+8
+00:00:42,000 --> 00:00:48,000
+Settings and scale affect what appears.
+
+9
+00:00:48,000 --> 00:00:54,000
+Doppler adds motion information to anatomy.
+
+10
+00:00:54,000 --> 00:01:00,000
+It turns a frequency shift into a flow estimate.

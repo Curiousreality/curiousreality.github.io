@@ -1,0 +1,39 @@
+1
+00:00:00,000 --> 00:00:06,000
+How Does a Self-Expanding Stent Open — the surprising part is easier to miss than it looks.
+
+2
+00:00:06,000 --> 00:00:12,000
+The key mechanism is constrained delivery followed by shape recovery.
+
+3
+00:00:12,000 --> 00:00:18,000
+Some stents are delivered in a compressed or constrained geometry.
+
+4
+00:00:18,000 --> 00:00:24,000
+When released under the intended conditions, the material can recover its designed diameter.
+
+5
+00:00:24,000 --> 00:00:30,000
+The vessel model shows how a scaffold supports a passage.
+
+6
+00:00:30,000 --> 00:00:36,000
+It is more specific than the idea that a stent inflating like a balloon in every design.
+
+7
+00:00:36,000 --> 00:00:42,000
+Actual devices rely on detailed design, surface treatment and clinical testing.
+
+8
+00:00:42,000 --> 00:00:48,000
+When the relevant condition changes, the result can change too.
+
+9
+00:00:48,000 --> 00:00:54,000
+That is why researchers separate the mechanism from the conditions under which it was measured.
+
+10
+00:00:54,000 --> 00:01:00,000
+Once you see constrained delivery followed by shape recovery, the original question makes much more sense.

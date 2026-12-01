@@ -1,0 +1,228 @@
+{
+  "cycle": 18,
+  "window": "2027-08-13_to_2027-08-28",
+  "anchor": "CR-L018",
+  "package_count": 23,
+  "required_files_per_package": 13,
+  "required_files_nonempty": 299,
+  "missing_files": [],
+  "empty_files": [],
+  "placeholder_hits": [],
+  "bad_visual_rows": [],
+  "long_related_shorts": 7,
+  "standalone_shorts": 15,
+  "packages": [
+    {
+      "id": "CR-L018",
+      "type": "LONG_FORM",
+      "title": "Why Does the Moon Look Larger Near the Horizon?",
+      "relationship": "ANCHOR",
+      "files": 13,
+      "visual_rows": 600,
+      "narration_words": 1457
+    },
+    {
+      "id": "CR-S375",
+      "type": "SHORT",
+      "title": "Why Does the Moon Look Huge When It Rises?",
+      "relationship": "STANDALONE",
+      "files": 13,
+      "visual_rows": 60,
+      "narration_words": 161
+    },
+    {
+      "id": "CR-S376",
+      "type": "SHORT",
+      "title": "Does the Moon Actually Get Bigger Near the Horizon?",
+      "relationship": "LONG_RELATED",
+      "files": 13,
+      "visual_rows": 60,
+      "narration_words": 153
+    },
+    {
+      "id": "CR-S377",
+      "type": "SHORT",
+      "title": "Can You Prove the Moon Illusion With a Camera?",
+      "relationship": "STANDALONE",
+      "files": 13,
+      "visual_rows": 60,
+      "narration_words": 157
+    },
+    {
+      "id": "CR-S378",
+      "type": "SHORT",
+      "title": "Why Is the Rising Moon Orange?",
+      "relationship": "STANDALONE",
+      "files": 13,
+      "visual_rows": 60,
+      "narration_words": 143
+    },
+    {
+      "id": "CR-S379",
+      "type": "SHORT",
+      "title": "Does Earth\u2019s Atmosphere Magnify the Moon?",
+      "relationship": "LONG_RELATED",
+      "files": 13,
+      "visual_rows": 60,
+      "narration_words": 146
+    },
+    {
+      "id": "CR-S380",
+      "type": "SHORT",
+      "title": "What Is the Ponzo Illusion?",
+      "relationship": "STANDALONE",
+      "files": 13,
+      "visual_rows": 60,
+      "narration_words": 148
+    },
+    {
+      "id": "CR-S381",
+      "type": "SHORT",
+      "title": "Why Do Trees Make the Moon Look Bigger?",
+      "relationship": "STANDALONE",
+      "files": 13,
+      "visual_rows": 60,
+      "narration_words": 152
+    },
+    {
+      "id": "CR-S382",
+      "type": "SHORT",
+      "title": "Can the Moon Illusion Happen Without Trees?",
+      "relationship": "LONG_RELATED",
+      "files": 13,
+      "visual_rows": 60,
+      "narration_words": 144
+    },
+    {
+      "id": "CR-S383",
+      "type": "SHORT",
+      "title": "Is the Horizon Moon Closer to You?",
+      "relationship": "STANDALONE",
+      "files": 13,
+      "visual_rows": 60,
+      "narration_words": 153
+    },
+    {
+      "id": "CR-S384",
+      "type": "SHORT",
+      "title": "Why Does the Horizon Moon Look Squashed?",
+      "relationship": "STANDALONE",
+      "files": 13,
+      "visual_rows": 60,
+      "narration_words": 149
+    },
+    {
+      "id": "CR-S385",
+      "type": "SHORT",
+      "title": "Do Astronomers Agree on the Moon Illusion?",
+      "relationship": "LONG_RELATED",
+      "files": 13,
+      "visual_rows": 60,
+      "narration_words": 138
+    },
+    {
+      "id": "CR-S386",
+      "type": "SHORT",
+      "title": "What Did Psychologists Discover in Moon-In-A-Picture Tests?",
+      "relationship": "STANDALONE",
+      "files": 13,
+      "visual_rows": 60,
+      "narration_words": 153
+    },
+    {
+      "id": "CR-S387",
+      "type": "SHORT",
+      "title": "Why Does the Moon Look Smaller When You Look Through a Tube?",
+      "relationship": "STANDALONE",
+      "files": 13,
+      "visual_rows": 60,
+      "narration_words": 152
+    },
+    {
+      "id": "CR-S388",
+      "type": "SHORT",
+      "title": "How Big Is the Moon Compared With Your Fingertip?",
+      "relationship": "LONG_RELATED",
+      "files": 13,
+      "visual_rows": 60,
+      "narration_words": 163
+    },
+    {
+      "id": "CR-S389",
+      "type": "SHORT",
+      "title": "Can a Telephoto Lens Make the Moon Look Enormous?",
+      "relationship": "STANDALONE",
+      "files": 13,
+      "visual_rows": 60,
+      "narration_words": 159
+    },
+    {
+      "id": "CR-S390",
+      "type": "SHORT",
+      "title": "Why Is the Moon Illusion Different From a Supermoon?",
+      "relationship": "STANDALONE",
+      "files": 13,
+      "visual_rows": 60,
+      "narration_words": 161
+    },
+    {
+      "id": "CR-S391",
+      "type": "SHORT",
+      "title": "Does the Sky Look Like a Flattened Dome?",
+      "relationship": "LONG_RELATED",
+      "files": 13,
+      "visual_rows": 60,
+      "narration_words": 145
+    },
+    {
+      "id": "CR-S392",
+      "type": "SHORT",
+      "title": "Why Can the Moon Look Bigger in a Photograph Than in Person?",
+      "relationship": "STANDALONE",
+      "files": 13,
+      "visual_rows": 60,
+      "narration_words": 164
+    },
+    {
+      "id": "CR-S393",
+      "type": "SHORT",
+      "title": "Do Clouds and Mountains Change the Moon\u2019s Size?",
+      "relationship": "STANDALONE",
+      "files": 13,
+      "visual_rows": 60,
+      "narration_words": 151
+    },
+    {
+      "id": "CR-S394",
+      "type": "SHORT",
+      "title": "Why Does the Moon Look Huge Over the Ocean?",
+      "relationship": "LONG_RELATED",
+      "files": 13,
+      "visual_rows": 60,
+      "narration_words": 154
+    },
+    {
+      "id": "CR-S395",
+      "type": "SHORT",
+      "title": "Is the Moon\u2019s Colour Part of the Size Illusion?",
+      "relationship": "STANDALONE",
+      "files": 13,
+      "visual_rows": 60,
+      "narration_words": 159
+    },
+    {
+      "id": "CR-S396",
+      "type": "SHORT",
+      "title": "Why Has the Moon Illusion Been So Hard to Explain?",
+      "relationship": "STANDALONE",
+      "files": 13,
+      "visual_rows": 60,
+      "narration_words": 152
+    }
+  ],
+  "written_quality_note": "Structural QA verifies all required files, script length floor, SRT presence, and exact per-second visual coverage. External specialist review, channel duplicate clearance and rendered media QC remain open.",
+  "zip_entries": 303,
+  "zip_test": null,
+  "zip_bytes": 325804,
+  "sha256": "ae21b1d173e856f746b15a596de562cad2b699addda18c8a9e16c3dd12b990db"
+}

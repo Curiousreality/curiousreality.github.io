@@ -1,0 +1,39 @@
+1
+00:00:00,000 --> 00:00:06,000
+A lake can be monitored even when its danger is invisible.
+
+2
+00:00:06,000 --> 00:00:12,000
+Scientists measure temperature, conductivity and pressure at different depths.
+
+3
+00:00:12,000 --> 00:00:18,000
+They collect water samples to analyse dissolved carbon dioxide.
+
+4
+00:00:18,000 --> 00:00:24,000
+Repeated profiles reveal whether the deep layer is changing.
+
+5
+00:00:24,000 --> 00:00:30,000
+Isotope measurements can help trace gas sources.
+
+6
+00:00:30,000 --> 00:00:36,000
+Lake Nyos has been studied with long-term observation and controlled degassing systems.
+
+7
+00:00:36,000 --> 00:00:42,000
+A pipe can bring deep water upward in an engineered process.
+
+8
+00:00:42,000 --> 00:00:48,000
+The design and operation require specialist oversight.
+
+9
+00:00:48,000 --> 00:00:54,000
+Monitoring does not mean every lake needs the same system.
+
+10
+00:00:54,000 --> 00:01:00,000
+The method begins with understanding the specific lake.

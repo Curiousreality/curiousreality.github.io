@@ -1,0 +1,39 @@
+1
+00:00:00,000 --> 00:00:06,000
+A dragonfly spends much of its life before it ever flies.
+
+2
+00:00:06,000 --> 00:00:12,000
+The young stage is called a nymph.
+
+3
+00:00:12,000 --> 00:00:18,000
+It lives underwater in ponds, lakes or streams.
+
+4
+00:00:18,000 --> 00:00:24,000
+It does not look like a miniature adult.
+
+5
+00:00:24,000 --> 00:00:30,000
+Its body is adapted for an aquatic life.
+
+6
+00:00:30,000 --> 00:00:36,000
+It hunts small animals in the water.
+
+7
+00:00:36,000 --> 00:00:42,000
+It grows through repeated moults.
+
+8
+00:00:42,000 --> 00:00:48,000
+Eventually it leaves the water and becomes a winged adult.
+
+9
+00:00:48,000 --> 00:00:54,000
+The nymph and adult occupy very different environments.
+
+10
+00:00:54,000 --> 00:01:00,000
+A dragonfly’s life begins beneath the surface.

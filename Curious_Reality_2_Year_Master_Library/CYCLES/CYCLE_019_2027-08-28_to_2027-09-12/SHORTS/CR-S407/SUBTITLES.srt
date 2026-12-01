@@ -1,0 +1,39 @@
+1
+00:00:00,000 --> 00:00:06,000
+Skin and a conductive field can couple through a thin cover layer.
+
+2
+00:00:06,000 --> 00:00:12,000
+A glove adds another insulating distance.
+
+3
+00:00:12,000 --> 00:00:18,000
+Water changes the electric field in a different way.
+
+4
+00:00:18,000 --> 00:00:24,000
+A small amount of moisture may improve some contact coupling.
+
+5
+00:00:24,000 --> 00:00:30,000
+A broad water film can create false or unstable changes.
+
+6
+00:00:30,000 --> 00:00:36,000
+Controller algorithms must classify the spatial pattern.
+
+7
+00:00:36,000 --> 00:00:42,000
+The result varies with water amount and device construction.
+
+8
+00:00:42,000 --> 00:00:48,000
+A single demo’s result cannot describe all screens.
+
+9
+00:00:48,000 --> 00:00:54,000
+Moisture is not simply good or bad for touch.
+
+10
+00:00:54,000 --> 00:01:00,000
+The sensor responds to the electrical pattern it receives.

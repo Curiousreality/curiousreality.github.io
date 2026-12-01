@@ -1,0 +1,24 @@
+﻿package_id,type,title,relationship,status,long_form_anchor
+CR-L014,LONG_FORM,Why Does a Rechargeable Battery Gradually Lose Capacity?,ANCHOR,PACKAGED,CR-L014
+CR-S287,SHORT,Why Does a Battery Lose Capacity While Sitting Unused?,STANDALONE,PACKAGED,
+CR-S288,SHORT,What Is the SEI Layer Inside a Battery?,LONG_RELATED,PACKAGED,CR-L014
+CR-S289,SHORT,Can Lithium Metal Build Up Inside a Rechargeable Battery?,STANDALONE,PACKAGED,
+CR-S290,SHORT,Why Does Fast Charging Sometimes Age a Battery Faster?,STANDALONE,PACKAGED,
+CR-S291,SHORT,Why Does a Battery Feel Weak Before It Is Empty?,LONG_RELATED,PACKAGED,CR-L014
+CR-S292,SHORT,What Makes Battery Electrodes Crack?,STANDALONE,PACKAGED,
+CR-S293,SHORT,Can a Battery Lose Lithium Without Losing Its Lithium Atoms?,STANDALONE,PACKAGED,
+CR-S294,SHORT,Why Does Heat Change Battery Ageing?,LONG_RELATED,PACKAGED,CR-L014
+CR-S295,SHORT,What Is the Difference Between Capacity Fade and Power Fade?,STANDALONE,PACKAGED,
+CR-S296,SHORT,Why Can a Battery Swell?,STANDALONE,PACKAGED,
+CR-S297,SHORT,What Is Calendar Ageing?,LONG_RELATED,PACKAGED,CR-L014
+CR-S298,SHORT,Does Charging to 100 Percent Always Damage a Battery?,STANDALONE,PACKAGED,
+CR-S299,SHORT,What Does Depth of Discharge Mean?,STANDALONE,PACKAGED,
+CR-S300,SHORT,Can a Battery Have Similar Capacity but Different Health?,LONG_RELATED,PACKAGED,CR-L014
+CR-S301,SHORT,How Do Scientists Measure Battery Ageing?,STANDALONE,PACKAGED,
+CR-S302,SHORT,What Does a Battery Management System Actually Know?,STANDALONE,PACKAGED,
+CR-S303,SHORT,Why Do Different Battery Chemistries Age Differently?,LONG_RELATED,PACKAGED,CR-L014
+CR-S304,SHORT,What Is Loss of Active Material?,STANDALONE,PACKAGED,
+CR-S305,SHORT,Can Battery Degradation Cause More Than One Problem at Once?,STANDALONE,PACKAGED,
+CR-S306,SHORT,Why Does a Cold Battery Deliver Less Power?,LONG_RELATED,PACKAGED,CR-L014
+CR-S307,SHORT,What Happens to a Battery at the End of Its Life?,STANDALONE,PACKAGED,
+CR-S308,SHORT,Why Can Two Old Batteries Behave So Differently?,STANDALONE,PACKAGED,

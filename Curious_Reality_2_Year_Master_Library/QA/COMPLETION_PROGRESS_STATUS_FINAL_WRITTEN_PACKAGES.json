@@ -1,0 +1,41 @@
+{
+  "snapshot": "2026-12-01",
+  "target": {
+    "long_form": 49,
+    "shorts": 1096,
+    "total": 1145
+  },
+  "complete": {
+    "long_form": 49,
+    "shorts": 1096,
+    "total": 1145
+  },
+  "completion_percent": 100.0,
+  "full_detail_packages": 805,
+  "compact_packages": 340,
+  "remaining_written_packages": 0,
+  "scheduled_short_slots": 1072,
+  "additional_complete_unscheduled_shorts": 24,
+  "qa": {
+    "unique_ids": 1145,
+    "missing_package_ids": 0,
+    "duplicate_package_ids": 0,
+    "required_files_missing": 0,
+    "empty_required_files": 0,
+    "wrong_visual_units": 0,
+    "wrong_aspect_ratio": 0,
+    "stale_production_slot_placeholders_removed": 0,
+    "zip_integrity": "PASSED",
+    "archive_sha256_authority": "External .sha256 sidecar file"
+  },
+  "release_clearance_not_included": [
+    "independent claim-by-claim source relevance audit",
+    "channel-wide duplicate clearance",
+    "independent subject-matter review",
+    "rendered thumbnail assets",
+    "recorded voice-over",
+    "licensed footage confirmation",
+    "final rendered video/audio QC",
+    "cadence assignment for the 24 additional Shorts"
+  ]
+}

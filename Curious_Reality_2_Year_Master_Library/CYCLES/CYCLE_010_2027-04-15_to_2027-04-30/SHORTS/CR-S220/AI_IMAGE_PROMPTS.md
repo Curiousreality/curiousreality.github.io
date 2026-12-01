@@ -1,0 +1,31 @@
+# CR-S220 — AI image prompts
+
+### Scene 01
+SCENE 01 | 16:9 landscape, premium Curious Reality Natural Discovery documentary frame. Depict Lake Nyos documentary landscape Explain the concept faithfully: Lake Nyos changed how scientists think about a natural hazard. Use clear distinction between directly documented Lake Nyos observations and labelled explanatory CGI. Preserve real lake scale, topography, water stratification and gas behaviour. Physically plausible light, materials and fluid motion; scientific CGI must read as a reconstruction, never as an actual camera view. No text, logo, watermark, fake UI or decorative arrows.
+
+### Scene 02
+SCENE 02 | 16:9 landscape, premium Curious Reality Natural Discovery documentary frame. Depict 1986 date and location map, respectful treatment Explain the concept faithfully: In 1986, carbon dioxide released from the lake caused more than 1,700 deaths. Use clear distinction between directly documented Lake Nyos observations and labelled explanatory CGI. Preserve real lake scale, topography, water stratification and gas behaviour. Physically plausible light, materials and fluid motion; scientific CGI must read as a reconstruction, never as an actual camera view. No text, logo, watermark, fake UI or decorative arrows.
+
+### Scene 03
+SCENE 03 | 16:9 landscape, premium Curious Reality Natural Discovery documentary frame. Depict deep dissolved CO2 reservoir in cross-section Explain the concept faithfully: The gas had been stored dissolved in deep water. Use clear distinction between directly documented Lake Nyos observations and labelled explanatory CGI. Preserve real lake scale, topography, water stratification and gas behaviour. Physically plausible light, materials and fluid motion; scientific CGI must read as a reconstruction, never as an actual camera view. No text, logo, watermark, fake UI or decorative arrows.
+
+### Scene 04
+SCENE 04 | 16:9 landscape, premium Curious Reality Natural Discovery documentary frame. Depict ordinary surface above hidden deep layer Explain the concept faithfully: The lake surface did not reveal the size of the hidden reservoir. Use clear distinction between directly documented Lake Nyos observations and labelled explanatory CGI. Preserve real lake scale, topography, water stratification and gas behaviour. Physically plausible light, materials and fluid motion; scientific CGI must read as a reconstruction, never as an actual camera view. No text, logo, watermark, fake UI or decorative arrows.
+
+### Scene 05
+SCENE 05 | 16:9 landscape, premium Curious Reality Natural Discovery documentary frame. Depict rising water parcel and pressure decrease Explain the concept faithfully: Pressure loss helped the gas escape when deep water rose. Use clear distinction between directly documented Lake Nyos observations and labelled explanatory CGI. Preserve real lake scale, topography, water stratification and gas behaviour. Physically plausible light, materials and fluid motion; scientific CGI must read as a reconstruction, never as an actual camera view. No text, logo, watermark, fake UI or decorative arrows.
+
+### Scene 06
+SCENE 06 | 16:9 landscape, premium Curious Reality Natural Discovery documentary frame. Depict valley terrain with gas-flow model Explain the concept faithfully: The release spread through nearby valleys. Use clear distinction between directly documented Lake Nyos observations and labelled explanatory CGI. Preserve real lake scale, topography, water stratification and gas behaviour. Physically plausible light, materials and fluid motion; scientific CGI must read as a reconstruction, never as an actual camera view. No text, logo, watermark, fake UI or decorative arrows.
+
+### Scene 07
+SCENE 07 | 16:9 landscape, premium Curious Reality Natural Discovery documentary frame. Depict researchers collect water and isotope data Explain the concept faithfully: Researchers used chemistry, isotopes and depth profiles to understand the event. Use clear distinction between directly documented Lake Nyos observations and labelled explanatory CGI. Preserve real lake scale, topography, water stratification and gas behaviour. Physically plausible light, materials and fluid motion; scientific CGI must read as a reconstruction, never as an actual camera view. No text, logo, watermark, fake UI or decorative arrows.
+
+### Scene 08
+SCENE 08 | 16:9 landscape, premium Curious Reality Natural Discovery documentary frame. Depict FACT versus debated trigger evidence board Explain the concept faithfully: The exact trigger remains a separate question from the measured gas reservoir. Use clear distinction between directly documented Lake Nyos observations and labelled explanatory CGI. Preserve real lake scale, topography, water stratification and gas behaviour. Physically plausible light, materials and fluid motion; scientific CGI must read as a reconstruction, never as an actual camera view. No text, logo, watermark, fake UI or decorative arrows.
+
+### Scene 09
+SCENE 09 | 16:9 landscape, premium Curious Reality Natural Discovery documentary frame. Depict monitoring instruments profile the lake Explain the concept faithfully: Monitoring now focuses on what instruments reveal below the surface. Use clear distinction between directly documented Lake Nyos observations and labelled explanatory CGI. Preserve real lake scale, topography, water stratification and gas behaviour. Physically plausible light, materials and fluid motion; scientific CGI must read as a reconstruction, never as an actual camera view. No text, logo, watermark, fake UI or decorative arrows.
+
+### Scene 10
+SCENE 10 | 16:9 landscape, premium Curious Reality Natural Discovery documentary frame. Depict calm lake surface with measured cross-section overlay Explain the concept faithfully: A calm landscape can still require careful scientific observation. Use clear distinction between directly documented Lake Nyos observations and labelled explanatory CGI. Preserve real lake scale, topography, water stratification and gas behaviour. Physically plausible light, materials and fluid motion; scientific CGI must read as a reconstruction, never as an actual camera view. No text, logo, watermark, fake UI or decorative arrows.

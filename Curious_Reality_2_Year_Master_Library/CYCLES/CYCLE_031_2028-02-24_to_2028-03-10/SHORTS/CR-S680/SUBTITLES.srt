@@ -1,0 +1,39 @@
+1
+00:00:00,000 --> 00:00:06,000
+The familiar MRI scanner has a cylindrical bore.
+
+2
+00:00:06,000 --> 00:00:12,000
+The main magnet and gradient system surround the imaging region.
+
+3
+00:00:12,000 --> 00:00:18,000
+The patient table moves the target anatomy into the region of strongest uniform field.
+
+4
+00:00:18,000 --> 00:00:24,000
+Radiofrequency coils are positioned to transmit and receive.
+
+5
+00:00:24,000 --> 00:00:30,000
+Some scanners use different magnet geometries.
+
+6
+00:00:30,000 --> 00:00:36,000
+Open designs exist, but performance and applications vary.
+
+7
+00:00:36,000 --> 00:00:42,000
+The tunnel is an engineering arrangement, not a camera lens.
+
+8
+00:00:42,000 --> 00:00:48,000
+The geometry helps create a controlled magnetic environment.
+
+9
+00:00:48,000 --> 00:00:54,000
+Patient comfort and scanner design are separate considerations.
+
+10
+00:00:54,000 --> 00:01:00,000
+The machine surrounds the body with the fields needed for measurement.

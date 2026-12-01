@@ -1,0 +1,39 @@
+1
+00:00:00,000 --> 00:00:06,000
+A limnic eruption is a sudden release of dissolved gas from lake water.
+
+2
+00:00:06,000 --> 00:00:12,000
+It is different from a lava eruption.
+
+3
+00:00:12,000 --> 00:00:18,000
+The gas can be stored in deep water under pressure.
+
+4
+00:00:18,000 --> 00:00:24,000
+If gas-rich water rises, pressure decreases.
+
+5
+00:00:24,000 --> 00:00:30,000
+Dissolved gas can form bubbles.
+
+6
+00:00:30,000 --> 00:00:36,000
+Those bubbles can accelerate the rise and trigger further degassing.
+
+7
+00:00:36,000 --> 00:00:42,000
+The best-known disaster happened at Lake Nyos in Cameroon in 1986.
+
+8
+00:00:42,000 --> 00:00:48,000
+The released carbon dioxide spread into nearby valleys.
+
+9
+00:00:48,000 --> 00:00:54,000
+The event showed that a calm lake can conceal a serious hazard.
+
+10
+00:00:54,000 --> 00:01:00,000
+Scientists now monitor specific lakes for dissolved gas and water-column stability.

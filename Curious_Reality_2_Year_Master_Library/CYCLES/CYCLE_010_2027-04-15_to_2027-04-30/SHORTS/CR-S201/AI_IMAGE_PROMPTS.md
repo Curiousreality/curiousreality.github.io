@@ -1,0 +1,31 @@
+# CR-S201 — AI image prompts
+
+### Scene 01
+SCENE 01 | 16:9 landscape, premium Curious Reality Natural Discovery documentary frame. Depict lake surface with hidden layered cross-section Explain the concept faithfully: A lake can look like one body of water and still contain separate layers. Use clear distinction between directly documented Lake Nyos observations and labelled explanatory CGI. Preserve real lake scale, topography, water stratification and gas behaviour. Physically plausible light, materials and fluid motion; scientific CGI must read as a reconstruction, never as an actual camera view. No text, logo, watermark, fake UI or decorative arrows.
+
+### Scene 02
+SCENE 02 | 16:9 landscape, premium Curious Reality Natural Discovery documentary frame. Depict temperature and salinity determine density Explain the concept faithfully: Water density changes with temperature and dissolved substances. Use clear distinction between directly documented Lake Nyos observations and labelled explanatory CGI. Preserve real lake scale, topography, water stratification and gas behaviour. Physically plausible light, materials and fluid motion; scientific CGI must read as a reconstruction, never as an actual camera view. No text, logo, watermark, fake UI or decorative arrows.
+
+### Scene 03
+SCENE 03 | 16:9 landscape, premium Curious Reality Natural Discovery documentary frame. Depict dense layer settles beneath lighter water Explain the concept faithfully: Denser water can remain beneath less dense water. Use clear distinction between directly documented Lake Nyos observations and labelled explanatory CGI. Preserve real lake scale, topography, water stratification and gas behaviour. Physically plausible light, materials and fluid motion; scientific CGI must read as a reconstruction, never as an actual camera view. No text, logo, watermark, fake UI or decorative arrows.
+
+### Scene 04
+SCENE 04 | 16:9 landscape, premium Curious Reality Natural Discovery documentary frame. Depict chemocline marked in a scientific cutaway Explain the concept faithfully: A sharp transition between layers is called a chemocline when chemistry changes strongly. Use clear distinction between directly documented Lake Nyos observations and labelled explanatory CGI. Preserve real lake scale, topography, water stratification and gas behaviour. Physically plausible light, materials and fluid motion; scientific CGI must read as a reconstruction, never as an actual camera view. No text, logo, watermark, fake UI or decorative arrows.
+
+### Scene 05
+SCENE 05 | 16:9 landscape, premium Curious Reality Natural Discovery documentary frame. Depict weak vertical mixing shown with restrained arrows Explain the concept faithfully: In some lakes, the layers mix only slowly. Use clear distinction between directly documented Lake Nyos observations and labelled explanatory CGI. Preserve real lake scale, topography, water stratification and gas behaviour. Physically plausible light, materials and fluid motion; scientific CGI must read as a reconstruction, never as an actual camera view. No text, logo, watermark, fake UI or decorative arrows.
+
+### Scene 06
+SCENE 06 | 16:9 landscape, premium Curious Reality Natural Discovery documentary frame. Depict deep layer separated from atmosphere Explain the concept faithfully: That can isolate deep water from the atmosphere for long periods. Use clear distinction between directly documented Lake Nyos observations and labelled explanatory CGI. Preserve real lake scale, topography, water stratification and gas behaviour. Physically plausible light, materials and fluid motion; scientific CGI must read as a reconstruction, never as an actual camera view. No text, logo, watermark, fake UI or decorative arrows.
+
+### Scene 07
+SCENE 07 | 16:9 landscape, premium Curious Reality Natural Discovery documentary frame. Depict gas concentration accumulates at depth Explain the concept faithfully: Dissolved gases and minerals may accumulate below the boundary. Use clear distinction between directly documented Lake Nyos observations and labelled explanatory CGI. Preserve real lake scale, topography, water stratification and gas behaviour. Physically plausible light, materials and fluid motion; scientific CGI must read as a reconstruction, never as an actual camera view. No text, logo, watermark, fake UI or decorative arrows.
+
+### Scene 08
+SCENE 08 | 16:9 landscape, premium Curious Reality Natural Discovery documentary frame. Depict seasonal changes alter upper-layer depth Explain the concept faithfully: The strength of layering varies with season, depth and local chemistry. Use clear distinction between directly documented Lake Nyos observations and labelled explanatory CGI. Preserve real lake scale, topography, water stratification and gas behaviour. Physically plausible light, materials and fluid motion; scientific CGI must read as a reconstruction, never as an actual camera view. No text, logo, watermark, fake UI or decorative arrows.
+
+### Scene 09
+SCENE 09 | 16:9 landscape, premium Curious Reality Natural Discovery documentary frame. Depict CTD profile reveals discontinuity Explain the concept faithfully: Scientists measure profiles instead of judging from the surface. Use clear distinction between directly documented Lake Nyos observations and labelled explanatory CGI. Preserve real lake scale, topography, water stratification and gas behaviour. Physically plausible light, materials and fluid motion; scientific CGI must read as a reconstruction, never as an actual camera view. No text, logo, watermark, fake UI or decorative arrows.
+
+### Scene 10
+SCENE 10 | 16:9 landscape, premium Curious Reality Natural Discovery documentary frame. Depict layered lake fills the frame Explain the concept faithfully: A lake is sometimes a stack of environments, not a single uniform container. Use clear distinction between directly documented Lake Nyos observations and labelled explanatory CGI. Preserve real lake scale, topography, water stratification and gas behaviour. Physically plausible light, materials and fluid motion; scientific CGI must read as a reconstruction, never as an actual camera view. No text, logo, watermark, fake UI or decorative arrows.

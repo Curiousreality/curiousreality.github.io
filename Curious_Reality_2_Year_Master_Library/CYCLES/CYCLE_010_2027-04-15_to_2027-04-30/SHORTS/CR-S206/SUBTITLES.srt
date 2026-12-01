@@ -1,0 +1,39 @@
+1
+00:00:00,000 --> 00:00:06,000
+Could a relatively small disturbance release a huge amount of gas?
+
+2
+00:00:06,000 --> 00:00:12,000
+In a gas-rich lake, that possibility has been studied for decades.
+
+3
+00:00:12,000 --> 00:00:18,000
+A disturbance could displace deep water upward.
+
+4
+00:00:18,000 --> 00:00:24,000
+As the water rises, pressure falls and gas can escape.
+
+5
+00:00:24,000 --> 00:00:30,000
+Bubbles can then add buoyancy to the rising mixture.
+
+6
+00:00:30,000 --> 00:00:36,000
+Researchers have examined landslides, water-column disturbances and changing groundwater inputs.
+
+7
+00:00:36,000 --> 00:00:42,000
+But the exact trigger of the 1986 Lake Nyos event remains debated.
+
+8
+00:00:42,000 --> 00:00:48,000
+The deep carbon dioxide reservoir is strongly supported by measurements.
+
+9
+00:00:48,000 --> 00:00:54,000
+The precise initiating event is less certain.
+
+10
+00:00:54,000 --> 00:01:00,000
+Good science keeps those two confidence levels separate.

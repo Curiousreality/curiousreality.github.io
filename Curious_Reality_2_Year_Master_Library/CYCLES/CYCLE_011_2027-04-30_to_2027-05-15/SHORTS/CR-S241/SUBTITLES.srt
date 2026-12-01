@@ -1,0 +1,39 @@
+1
+00:00:00,000 --> 00:00:06,000
+Engineers study dragonflies because their wings are light and structurally complex.
+
+2
+00:00:06,000 --> 00:00:12,000
+A network of veins supports a thin membrane.
+
+3
+00:00:12,000 --> 00:00:18,000
+Corrugation adds stiffness without requiring a solid heavy surface.
+
+4
+00:00:18,000 --> 00:00:24,000
+Flexible joints allow controlled deformation.
+
+5
+00:00:24,000 --> 00:00:30,000
+The four-wing arrangement creates options for phase control.
+
+6
+00:00:30,000 --> 00:00:36,000
+These ideas can inspire small flapping-wing vehicles.
+
+7
+00:00:36,000 --> 00:00:42,000
+But a robot also needs motors, sensors, power and a control system.
+
+8
+00:00:42,000 --> 00:00:48,000
+Copying the shape alone does not copy the biology.
+
+9
+00:00:48,000 --> 00:00:54,000
+Researchers test mechanisms separately before combining them.
+
+10
+00:00:54,000 --> 00:01:00,000
+Nature offers design principles, not a ready-made blueprint.

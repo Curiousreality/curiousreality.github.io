@@ -1,0 +1,39 @@
+1
+00:00:00,000 --> 00:00:06,000
+Ultrasound can update an image many times each second.
+
+2
+00:00:06,000 --> 00:00:12,000
+The probe repeatedly sends and receives pulses.
+
+3
+00:00:12,000 --> 00:00:18,000
+Each frame is assembled from many scan lines.
+
+4
+00:00:18,000 --> 00:00:24,000
+That allows moving structures to appear in near real time.
+
+5
+00:00:24,000 --> 00:00:30,000
+Heart valves open and close as the cycle repeats.
+
+6
+00:00:30,000 --> 00:00:36,000
+Frame rate depends on depth, sector width and imaging settings.
+
+7
+00:00:36,000 --> 00:00:42,000
+A very deep or wide view may update more slowly.
+
+8
+00:00:42,000 --> 00:00:48,000
+The screen is refreshed from new echoes.
+
+9
+00:00:48,000 --> 00:00:54,000
+A heartbeat becomes a sequence of measured positions.
+
+10
+00:00:54,000 --> 00:01:00,000
+The machine is not recording a video camera view; it is rebuilding frames from sound.

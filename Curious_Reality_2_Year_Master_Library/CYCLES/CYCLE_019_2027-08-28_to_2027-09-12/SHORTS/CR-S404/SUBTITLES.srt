@@ -1,0 +1,39 @@
+1
+00:00:00,000 --> 00:00:06,000
+The electrode grid alone cannot interpret a touch.
+
+2
+00:00:06,000 --> 00:00:12,000
+A controller drives transmitter lines and measures receiver signals.
+
+3
+00:00:12,000 --> 00:00:18,000
+It samples the panel repeatedly.
+
+4
+00:00:18,000 --> 00:00:24,000
+It compares signals with baselines and thresholds.
+
+5
+00:00:24,000 --> 00:00:30,000
+It filters noise from the display and environment.
+
+6
+00:00:30,000 --> 00:00:36,000
+It groups changed nodes into possible contacts.
+
+7
+00:00:36,000 --> 00:00:42,000
+It reports coordinate data to the device processor.
+
+8
+00:00:42,000 --> 00:00:48,000
+The operating system interprets taps, drags and gestures.
+
+9
+00:00:48,000 --> 00:00:54,000
+The display controller handles pixels separately.
+
+10
+00:00:54,000 --> 00:01:00,000
+Touch is a chain of analogue measurement and digital decisions.

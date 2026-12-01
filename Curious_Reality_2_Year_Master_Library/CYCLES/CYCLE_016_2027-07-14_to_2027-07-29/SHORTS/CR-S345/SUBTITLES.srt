@@ -1,0 +1,39 @@
+1
+00:00:00,000 --> 00:00:06,000
+What Is the Difference Between Freezing Tolerance and Freeze Avoidance — the surprising part is easier to miss than it looks.
+
+2
+00:00:06,000 --> 00:00:12,000
+The key mechanism is surviving ice formation versus preventing body fluids from freezing.
+
+3
+00:00:12,000 --> 00:00:18,000
+Freeze-tolerant animals survive ice forming in parts of their bodies.
+
+4
+00:00:18,000 --> 00:00:24,000
+Freeze avoidance relies on preventing internal ice formation under certain conditions.
+
+5
+00:00:24,000 --> 00:00:30,000
+Wood frogs are a classic vertebrate model of freeze tolerance.
+
+6
+00:00:30,000 --> 00:00:36,000
+It is more specific than the idea that all winter animals use the same strategy.
+
+7
+00:00:36,000 --> 00:00:42,000
+These strategies involve different physiological problems and limits.
+
+8
+00:00:42,000 --> 00:00:48,000
+When the relevant condition changes, the result can change too.
+
+9
+00:00:48,000 --> 00:00:54,000
+That is why researchers separate the mechanism from the conditions under which it was measured.
+
+10
+00:00:54,000 --> 00:01:00,000
+Once you see surviving ice formation versus preventing body fluids from freezing, the original question makes much more sense.

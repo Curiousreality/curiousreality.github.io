@@ -1,0 +1,39 @@
+1
+00:00:00,000 --> 00:00:06,000
+Sprites are real, but most people never see one.
+
+2
+00:00:06,000 --> 00:00:12,000
+They last only a few milliseconds.
+
+3
+00:00:12,000 --> 00:00:18,000
+They happen high above thunderstorms, not along the familiar cloud-to-ground path.
+
+4
+00:00:18,000 --> 00:00:24,000
+From the ground, the storm itself can block the view.
+
+5
+00:00:24,000 --> 00:00:30,000
+The sprite is also faint compared with the bright lightning below.
+
+6
+00:00:30,000 --> 00:00:36,000
+A camera needs the right direction, sensitivity and timing.
+
+7
+00:00:36,000 --> 00:00:42,000
+High-speed instruments make the event easier to study.
+
+8
+00:00:42,000 --> 00:00:48,000
+Astronauts can sometimes see sprites from above the cloud tops.
+
+9
+00:00:48,000 --> 00:00:54,000
+A missed flash does not mean the event did not happen.
+
+10
+00:00:54,000 --> 00:01:00,000
+It means the observer was not in the right place at the right moment.

@@ -1,0 +1,101 @@
+# CR-S399 — Scene cards
+
+## Scene 01 — 00:00–00:06
+**Narration:** Two fingers create two separate electrical disturbances on the sensor.
+**Visual:** Two simultaneous finger clusters, separate coordinate trails, pinch gesture.
+**Shot type:** electronics macro / labelled field visualization
+**Camera:** slow macro push-in
+**Lighting:** controlled documentary lighting; plausible display/equipment brightness.
+**Subject movement:** only the process described in the visual motif.
+**Transition:** motivated cut at beat boundary.
+**SFX:** restrained authentic device/network ambience.
+
+## Scene 02 — 00:06–00:12
+**Narration:** A mutual-capacitance grid measures transmitter-receiver intersections.
+**Visual:** Two simultaneous finger clusters, separate coordinate trails, pinch gesture.
+**Shot type:** electronics macro / labelled field visualization
+**Camera:** measured lateral track
+**Lighting:** controlled documentary lighting; plausible display/equipment brightness.
+**Subject movement:** only the process described in the visual motif.
+**Transition:** motivated cut at beat boundary.
+**SFX:** restrained authentic device/network ambience.
+
+## Scene 03 — 00:12–00:18
+**Narration:** Each finger changes the field near a group of nodes.
+**Visual:** Two simultaneous finger clusters, separate coordinate trails, pinch gesture.
+**Shot type:** electronics macro / labelled field visualization
+**Camera:** top-down reveal
+**Lighting:** controlled documentary lighting; plausible display/equipment brightness.
+**Subject movement:** only the process described in the visual motif.
+**Transition:** motivated cut at beat boundary.
+**SFX:** restrained authentic device/network ambience.
+
+## Scene 04 — 00:18–00:24
+**Narration:** The controller scans many intersections across the panel.
+**Visual:** Two simultaneous finger clusters, separate coordinate trails, pinch gesture.
+**Shot type:** electronics macro / labelled field visualization
+**Camera:** controlled rack focus
+**Lighting:** controlled documentary lighting; plausible display/equipment brightness.
+**Subject movement:** only the process described in the visual motif.
+**Transition:** motivated cut at beat boundary.
+**SFX:** restrained authentic device/network ambience.
+
+## Scene 05 — 00:24–00:30
+**Narration:** It looks for two spatially distinct clusters of change.
+**Visual:** Two simultaneous finger clusters, separate coordinate trails, pinch gesture.
+**Shot type:** electronics macro / labelled field visualization
+**Camera:** short dolly
+**Lighting:** controlled documentary lighting; plausible display/equipment brightness.
+**Subject movement:** only the process described in the visual motif.
+**Transition:** motivated cut at beat boundary.
+**SFX:** restrained authentic device/network ambience.
+
+## Scene 06 — 00:30–00:36
+**Narration:** Those clusters can be converted into separate X/Y positions.
+**Visual:** Two simultaneous finger clusters, separate coordinate trails, pinch gesture.
+**Shot type:** electronics macro / labelled field visualization
+**Camera:** locked technical cutaway
+**Lighting:** controlled documentary lighting; plausible display/equipment brightness.
+**Subject movement:** only the process described in the visual motif.
+**Transition:** motivated cut at beat boundary.
+**SFX:** restrained authentic device/network ambience.
+
+## Scene 07 — 00:36–00:42
+**Narration:** The software then tracks both positions over time.
+**Visual:** Two simultaneous finger clusters, separate coordinate trails, pinch gesture.
+**Shot type:** electronics macro / labelled field visualization
+**Camera:** precise 3D orbit
+**Lighting:** controlled documentary lighting; plausible display/equipment brightness.
+**Subject movement:** only the process described in the visual motif.
+**Transition:** motivated cut at beat boundary.
+**SFX:** restrained authentic device/network ambience.
+
+## Scene 08 — 00:42–00:48
+**Narration:** That makes a pinch gesture possible.
+**Visual:** Two simultaneous finger clusters, separate coordinate trails, pinch gesture.
+**Shot type:** electronics macro / labelled field visualization
+**Camera:** steady follow
+**Lighting:** controlled documentary lighting; plausible display/equipment brightness.
+**Subject movement:** only the process described in the visual motif.
+**Transition:** motivated cut at beat boundary.
+**SFX:** restrained authentic device/network ambience.
+
+## Scene 09 — 00:48–00:54
+**Narration:** Closely spaced touches and electrical noise still create limits.
+**Visual:** Two simultaneous finger clusters, separate coordinate trails, pinch gesture.
+**Shot type:** electronics macro / labelled field visualization
+**Camera:** static comparison
+**Lighting:** controlled documentary lighting; plausible display/equipment brightness.
+**Subject movement:** only the process described in the visual motif.
+**Transition:** motivated cut at beat boundary.
+**SFX:** restrained authentic device/network ambience.
+
+## Scene 10 — 00:54–01:00
+**Narration:** Multi-touch is a measurement and classification problem, not magic.
+**Visual:** Two simultaneous finger clusters, separate coordinate trails, pinch gesture.
+**Shot type:** electronics macro / labelled field visualization
+**Camera:** clean final hold
+**Lighting:** controlled documentary lighting; plausible display/equipment brightness.
+**Subject movement:** only the process described in the visual motif.
+**Transition:** motivated cut at beat boundary.
+**SFX:** restrained authentic device/network ambience.

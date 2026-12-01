@@ -1,0 +1,39 @@
+1
+00:00:00,000 --> 00:00:06,000
+A hummingbird does not use one wingbeat for every flight.
+
+2
+00:00:06,000 --> 00:00:12,000
+Hovering and forward flight demand different aerodynamic forces.
+
+3
+00:00:12,000 --> 00:00:18,000
+The body angle changes with speed.
+
+4
+00:00:18,000 --> 00:00:24,000
+The wing stroke plane can tilt.
+
+5
+00:00:24,000 --> 00:00:30,000
+The angle of attack and stroke amplitude can also change.
+
+6
+00:00:30,000 --> 00:00:36,000
+A 500-frame-per-second study measured these adjustments in a wind tunnel.
+
+7
+00:00:36,000 --> 00:00:42,000
+Wingbeat frequency alone did not explain the changes.
+
+8
+00:00:42,000 --> 00:00:48,000
+The wingtip path and wrist position changed too.
+
+9
+00:00:48,000 --> 00:00:54,000
+The bird retunes several variables at once.
+
+10
+00:00:54,000 --> 00:01:00,000
+Flight is a flexible control problem, not one fixed motion.

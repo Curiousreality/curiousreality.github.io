@@ -1,0 +1,39 @@
+1
+00:00:00,000 --> 00:00:06,000
+A thunderstorm can create flashes of light far above its own cloud tops.
+
+2
+00:00:06,000 --> 00:00:12,000
+Scientists call them transient luminous events, or TLEs.
+
+3
+00:00:12,000 --> 00:00:18,000
+They include sprites, blue jets, elves and other short-lived phenomena.
+
+4
+00:00:18,000 --> 00:00:24,000
+They are not all the same type of lightning.
+
+5
+00:00:24,000 --> 00:00:30,000
+Some glow high in the mesosphere.
+
+6
+00:00:30,000 --> 00:00:36,000
+Others rise directly from the top of a storm.
+
+7
+00:00:36,000 --> 00:00:42,000
+Some spread sideways in a ring that lasts less than a millisecond.
+
+8
+00:00:42,000 --> 00:00:48,000
+Their shapes, colours and altitudes are different clues.
+
+9
+00:00:48,000 --> 00:00:54,000
+Researchers use cameras and instruments to capture them.
+
+10
+00:00:54,000 --> 00:01:00,000
+The atmosphere above the storm is electrically active too.

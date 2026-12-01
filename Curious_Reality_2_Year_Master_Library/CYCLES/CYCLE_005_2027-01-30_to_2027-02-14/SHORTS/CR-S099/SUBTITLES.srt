@@ -1,0 +1,39 @@
+1
+00:00:00,000 --> 00:00:06,000
+A moving sandpile is not always flowing everywhere at once.
+
+2
+00:00:06,000 --> 00:00:12,000
+Sometimes only a thin layer near the surface moves.
+
+3
+00:00:12,000 --> 00:00:18,000
+Below it, the grains can remain almost stationary.
+
+4
+00:00:18,000 --> 00:00:24,000
+The moving layer slides over a packed region underneath.
+
+5
+00:00:24,000 --> 00:00:30,000
+This is one reason granular flow differs from ordinary water flow.
+
+6
+00:00:30,000 --> 00:00:36,000
+The pile can preserve a stable overall shape while grains move locally.
+
+7
+00:00:36,000 --> 00:00:42,000
+Friction and grain contacts determine where motion starts and stops.
+
+8
+00:00:42,000 --> 00:00:48,000
+Change the slope or add more material, and the flowing layer can grow.
+
+9
+00:00:48,000 --> 00:00:54,000
+The same pile can contain solid-like and liquid-like regions together.
+
+10
+00:00:54,000 --> 00:01:00,000
+Granular matter is defined by its collective behaviour, not one simple state.

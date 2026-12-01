@@ -1,0 +1,39 @@
+1
+00:00:00,000 --> 00:00:06,000
+A metal spoon and a wooden spoon can sit in the same room.
+
+2
+00:00:06,000 --> 00:00:12,000
+Touch them both, and the metal seems dramatically colder.
+
+3
+00:00:12,000 --> 00:00:18,000
+But unless one was moved recently, their temperatures may be identical.
+
+4
+00:00:18,000 --> 00:00:24,000
+Your skin is not measuring temperature directly; it is sensing heat flow.
+
+5
+00:00:24,000 --> 00:00:30,000
+Metal conducts thermal energy far faster than wood.
+
+6
+00:00:30,000 --> 00:00:36,000
+So heat leaves your warmer fingers and spreads through the metal quickly.
+
+7
+00:00:36,000 --> 00:00:42,000
+Wood is a poor conductor, so the nearby surface warms and slows transfer.
+
+8
+00:00:42,000 --> 00:00:48,000
+Your nerves interpret that faster heat loss as a colder sensation.
+
+9
+00:00:48,000 --> 00:00:54,000
+Leave both objects long enough, and they approach the same room temperature.
+
+10
+00:00:54,000 --> 00:01:00,000
+The difference is not how cold they are, but how quickly they take your heat.

@@ -1,0 +1,30 @@
+{
+  "checkpoint": "v16",
+  "new_cycles": [
+    35,
+    36
+  ],
+  "new_packages": 46,
+  "long_form": 2,
+  "shorts": 44,
+  "required_nonempty_files": 598,
+  "visual_rows": 3840,
+  "related_per_cycle": 7,
+  "standalone_per_cycle": 15,
+  "structural_audit": "PASS",
+  "master_zip_test": "PASS",
+  "master_entries": 10228,
+  "master_bytes": 11701746,
+  "master_sha256": "443abe0c030df99a30ddd51ecc2bdecbdcc5ab71252896e7e169b83c6cd769f1",
+  "whole_library_final": false,
+  "open_gates": [
+    "channel duplicate verification",
+    "specialist sign-off",
+    "rendered thumbnails",
+    "voice recording",
+    "licensed footage",
+    "final edit QC",
+    "24 missing schedule slots",
+    "2 legacy package audit failures"
+  ]
+}

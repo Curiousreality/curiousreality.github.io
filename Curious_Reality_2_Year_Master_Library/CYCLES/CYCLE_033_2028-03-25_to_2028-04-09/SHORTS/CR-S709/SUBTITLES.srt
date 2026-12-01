@@ -1,0 +1,39 @@
+1
+00:00:00,000 --> 00:00:06,000
+A tree relies on continuous water columns. The bubble interrupts a route that was continuous.
+
+2
+00:00:06,000 --> 00:00:12,000
+Under severe tension, a gas bubble can form or expand. The bubble interrupts a route that was continuous.
+
+3
+00:00:12,000 --> 00:00:18,000
+That event is called cavitation. The bubble interrupts a route that was continuous.
+
+4
+00:00:18,000 --> 00:00:24,000
+A gas-filled conduit becomes an embolism. The bubble interrupts a route that was continuous.
+
+5
+00:00:24,000 --> 00:00:30,000
+The blocked pathway carries less water. The bubble interrupts a route that was continuous.
+
+6
+00:00:30,000 --> 00:00:36,000
+Neighbouring conduits may keep the flow going. The bubble interrupts a route that was continuous.
+
+7
+00:00:36,000 --> 00:00:42,000
+Pit membranes help restrict air spread. The bubble interrupts a route that was continuous.
+
+8
+00:00:42,000 --> 00:00:48,000
+Drought can increase the risk. The bubble interrupts a route that was continuous.
+
+9
+00:00:48,000 --> 00:00:54,000
+The tree has a hydraulic safety problem. The bubble interrupts a route that was continuous.
+
+10
+00:00:54,000 --> 00:01:00,000
+Its plumbing can fail from the inside. The bubble interrupts a route that was continuous.

@@ -1,0 +1,39 @@
+1
+00:00:00,000 --> 00:00:06,000
+Why Do E-Ink Driving Waveforms Matter?
+
+2
+00:00:06,000 --> 00:00:12,000
+The hidden clue is the exact voltage sequence needed to move particles.
+
+3
+00:00:12,000 --> 00:00:18,000
+The waveform guides particles from their previous optical state toward a target state.
+
+4
+00:00:18,000 --> 00:00:24,000
+The evidence is specific: the 2026 review connects waveform design to response time, ghosting, flicker, power and reliability.
+
+5
+00:00:24,000 --> 00:00:30,000
+This matters because waveform quality is panel- and state-dependent, and DC balance must be managed.
+
+6
+00:00:30,000 --> 00:00:36,000
+A common misconception is one voltage pulse can create every grey or colour transition.
+
+7
+00:00:36,000 --> 00:00:42,000
+The important limit is different panels and previous states require different drive strategies; another error is the waveform is just a static brightness setting.
+
+8
+00:00:42,000 --> 00:00:48,000
+Engineers or researchers test this by comparing measured voltage sequences and optical response for two transitions; they also check measuring particle response and residual image after each update sequence.
+
+9
+00:00:48,000 --> 00:00:54,000
+The result is not magic or a perfect system; it is a physical process with measurable trade-offs and operating conditions.
+
+10
+00:00:54,000 --> 00:01:00,000
+The takeaway: the waveform is the choreography that makes the material change reliably.

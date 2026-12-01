@@ -1,0 +1,39 @@
+1
+00:00:00,000 --> 00:00:06,000
+A receiver coil can hear signal, but not its address by itself.
+
+2
+00:00:06,000 --> 00:00:12,000
+MRI adds small magnetic-field gradients across the body.
+
+3
+00:00:12,000 --> 00:00:18,000
+A gradient makes the local field vary with position.
+
+4
+00:00:18,000 --> 00:00:24,000
+That changes the precession frequency or accumulated phase.
+
+5
+00:00:24,000 --> 00:00:30,000
+One gradient selects a slice.
+
+6
+00:00:30,000 --> 00:00:36,000
+Other gradients encode position within that slice.
+
+7
+00:00:36,000 --> 00:00:42,000
+The scanner combines the encoded measurements.
+
+8
+00:00:42,000 --> 00:00:48,000
+Gradients are much weaker than the main field.
+
+9
+00:00:48,000 --> 00:00:54,000
+Their carefully timed changes carry spatial information.
+
+10
+00:00:54,000 --> 00:01:00,000
+The scanner turns a signal into a location-coded measurement before reconstruction.

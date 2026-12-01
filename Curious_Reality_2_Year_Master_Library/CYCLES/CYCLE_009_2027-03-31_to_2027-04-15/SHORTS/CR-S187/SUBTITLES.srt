@@ -1,0 +1,39 @@
+1
+00:00:00,000 --> 00:00:06,000
+At the edge of some brine pools, life does not depend directly on sunlight.
+
+2
+00:00:06,000 --> 00:00:12,000
+Microbes can use chemical reactions to obtain energy.
+
+3
+00:00:12,000 --> 00:00:18,000
+This process is called chemosynthesis.
+
+4
+00:00:18,000 --> 00:00:24,000
+Compounds such as methane or sulfide can provide chemical energy in the right microbial pathways.
+
+5
+00:00:24,000 --> 00:00:30,000
+The microbes form mats or support food webs around seeps and brine boundaries.
+
+6
+00:00:30,000 --> 00:00:36,000
+Mussels and other animals may gather where microbial food is available.
+
+7
+00:00:36,000 --> 00:00:42,000
+The pool interior may still be too salty or low in oxygen for many animals.
+
+8
+00:00:42,000 --> 00:00:48,000
+The living edge is not proof that every part of the pool is habitable.
+
+9
+00:00:48,000 --> 00:00:54,000
+Chemistry determines where organisms can survive.
+
+10
+00:00:54,000 --> 00:01:00,000
+In the deep ocean, chemical energy can build an ecosystem without sunlight.

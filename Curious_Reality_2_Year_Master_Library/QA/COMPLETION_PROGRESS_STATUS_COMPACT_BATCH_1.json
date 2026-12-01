@@ -1,0 +1,31 @@
+{
+  "snapshot_date": "2026-12-01",
+  "target": {
+    "long_form": 49,
+    "shorts": 1096,
+    "total": 1145
+  },
+  "completed": {
+    "long_form": 40,
+    "shorts": 880,
+    "total": 920,
+    "total_percent": 80.35,
+    "long_form_percent": 81.63,
+    "shorts_percent": 80.29
+  },
+  "remaining": {
+    "long_form": 9,
+    "shorts": 216,
+    "total": 225
+  },
+  "standards": {
+    "full_detail_packages": 805,
+    "compact_packages": 115,
+    "full_detail_visual_rows": 67200,
+    "compact_visual_scenes": 950
+  },
+  "schedule_short_slots_existing": 1072,
+  "schedule_short_slots_target": 1096,
+  "bonus_short_slots_unassigned": 24,
+  "counting_rule": "Full-detail: 13 non-empty files and 600/60 one-second visual rows. Compact: 6 non-empty files, 14/8 topic-specific visual scenes, full script, research, prompt, thumbnail/SEO, subtitles and QA."
+}

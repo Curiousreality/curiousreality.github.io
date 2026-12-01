@@ -1,0 +1,39 @@
+1
+00:00:00,000 --> 00:00:06,000
+How Does Partial Refresh Save Power?
+
+2
+00:00:06,000 --> 00:00:12,000
+The hidden clue is only the changed region receives a new waveform.
+
+3
+00:00:12,000 --> 00:00:18,000
+The controller updates selected pixels or regions instead of refreshing the entire panel.
+
+4
+00:00:18,000 --> 00:00:24,000
+The evidence is specific: E Ink states that unchanged regions do not require updating in supported partial-update modes.
+
+5
+00:00:24,000 --> 00:00:30,000
+This matters because the optical layer itself updates locally where a visible change is needed.
+
+6
+00:00:30,000 --> 00:00:36,000
+A common misconception is partial refresh means only the page file changes in memory.
+
+7
+00:00:36,000 --> 00:00:42,000
+The important limit is repeated partial updates can increase ghosting and may require a broader refresh; another error is every pixel must be rewritten on every update.
+
+8
+00:00:42,000 --> 00:00:48,000
+Engineers or researchers test this by changing one number on a shelf label while measuring the active update region; they also check comparing active pixel regions during full and partial refresh.
+
+9
+00:00:48,000 --> 00:00:54,000
+The result is not magic or a perfect system; it is a physical process with measurable trade-offs and operating conditions.
+
+10
+00:00:54,000 --> 00:01:00,000
+The takeaway: a small visual change can require a small physical update.

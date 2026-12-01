@@ -1,0 +1,39 @@
+1
+00:00:00,000 --> 00:00:06,000
+A thin smartphone cover glass can be strengthened by swapping ions near its surface.
+
+2
+00:00:06,000 --> 00:00:12,000
+The glass is placed in a hot molten salt bath.
+
+3
+00:00:12,000 --> 00:00:18,000
+Larger potassium ions move into the glass and replace smaller sodium ions.
+
+4
+00:00:18,000 --> 00:00:24,000
+The larger ions crowd the surface region as the glass cools.
+
+5
+00:00:24,000 --> 00:00:30,000
+That creates a compressive layer at the surface.
+
+6
+00:00:30,000 --> 00:00:36,000
+Compression helps resist the tension that would open tiny surface flaws.
+
+7
+00:00:36,000 --> 00:00:42,000
+This is chemical strengthening, not the same as thermal tempering.
+
+8
+00:00:42,000 --> 00:00:48,000
+It is useful for thin sheets where a strong thermal gradient is difficult.
+
+9
+00:00:48,000 --> 00:00:54,000
+The treatment improves damage resistance, but glass can still crack.
+
+10
+00:00:54,000 --> 00:01:00,000
+The strength comes from a hidden stress layer, not an unbreakable screen.

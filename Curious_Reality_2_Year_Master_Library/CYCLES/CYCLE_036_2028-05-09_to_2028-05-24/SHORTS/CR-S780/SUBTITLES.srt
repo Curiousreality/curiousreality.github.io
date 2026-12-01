@@ -1,0 +1,39 @@
+1
+00:00:00,000 --> 00:00:06,000
+Some magma is too viscous to travel far. The dome grows as new magma arrives.
+
+2
+00:00:06,000 --> 00:00:12,000
+It emerges slowly near the vent. The dome grows as new magma arrives.
+
+3
+00:00:12,000 --> 00:00:18,000
+The material piles up. The dome grows as new magma arrives.
+
+4
+00:00:18,000 --> 00:00:24,000
+A steep-sided lava dome can form. The dome grows as new magma arrives.
+
+5
+00:00:24,000 --> 00:00:30,000
+The dome may crack and shed blocks. The dome grows as new magma arrives.
+
+6
+00:00:30,000 --> 00:00:36,000
+New magma can push from below. The dome grows as new magma arrives.
+
+7
+00:00:36,000 --> 00:00:42,000
+Dome growth rates vary. The dome grows as new magma arrives.
+
+8
+00:00:42,000 --> 00:00:48,000
+A dome can be unstable. The dome grows as new magma arrives.
+
+9
+00:00:48,000 --> 00:00:54,000
+Its slow movement can still create major hazards. The dome grows as new magma arrives.
+
+10
+00:00:54,000 --> 00:01:00,000
+Viscosity shapes the volcano itself. The dome grows as new magma arrives.

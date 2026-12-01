@@ -1,0 +1,39 @@
+1
+00:00:00,000 --> 00:00:06,000
+Lightning and thunder are created at almost the same moment.
+
+2
+00:00:06,000 --> 00:00:12,000
+But your eyes receive the flash before your ears receive the sound.
+
+3
+00:00:12,000 --> 00:00:18,000
+Light reaches you so quickly that the delay is negligible at everyday distances.
+
+4
+00:00:18,000 --> 00:00:24,000
+Sound travels much more slowly through air.
+
+5
+00:00:24,000 --> 00:00:30,000
+A storm may strike several kilometres away before its thunder reaches you.
+
+6
+00:00:30,000 --> 00:00:36,000
+The flash is visible first, then the sound follows.
+
+7
+00:00:36,000 --> 00:00:42,000
+Count the seconds between them and you can estimate how far away it is.
+
+8
+00:00:42,000 --> 00:00:48,000
+That estimate is rough because sound speed changes with air temperature and wind.
+
+9
+00:00:48,000 --> 00:00:54,000
+Thunder itself is air expanding violently around a lightning channel.
+
+10
+00:00:54,000 --> 00:01:00,000
+The delay is not a delay in lightning; it is a difference in travel speed.

@@ -1,0 +1,39 @@
+1
+00:00:00,000 --> 00:00:06,000
+A dragonfly catching prey in midair cannot aim only at where the insect is now.
+
+2
+00:00:06,000 --> 00:00:12,000
+The target keeps moving while the dragonfly accelerates.
+
+3
+00:00:12,000 --> 00:00:18,000
+So the dragonfly must use information about motion.
+
+4
+00:00:18,000 --> 00:00:24,000
+Studies found that gaze direction and takeoff timing help set up interception.
+
+5
+00:00:24,000 --> 00:00:30,000
+Neural recordings have identified target-selective descending neurons.
+
+6
+00:00:30,000 --> 00:00:36,000
+These neurons carry directional information toward flight motor centres.
+
+7
+00:00:36,000 --> 00:00:42,000
+This is a biological sensorimotor circuit.
+
+8
+00:00:42,000 --> 00:00:48,000
+It is not evidence that the insect consciously calculates equations.
+
+9
+00:00:48,000 --> 00:00:54,000
+The system turns visual motion into useful steering information.
+
+10
+00:00:54,000 --> 00:01:00,000
+Prediction is built into the way the nervous system controls flight.

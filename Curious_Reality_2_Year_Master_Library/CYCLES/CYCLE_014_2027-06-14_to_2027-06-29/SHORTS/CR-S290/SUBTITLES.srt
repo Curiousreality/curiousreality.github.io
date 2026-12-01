@@ -1,0 +1,39 @@
+1
+00:00:00,000 --> 00:00:06,000
+Why Does Fast Charging Sometimes Age a Battery Faster — the surprising part is easier to miss than it looks.
+
+2
+00:00:06,000 --> 00:00:12,000
+The key mechanism is transport limitation and lithium plating risk.
+
+3
+00:00:12,000 --> 00:00:18,000
+A high charging current pushes lithium ions toward the graphite anode quickly.
+
+4
+00:00:18,000 --> 00:00:24,000
+If insertion cannot keep pace, surface plating can become more likely.
+
+5
+00:00:24,000 --> 00:00:30,000
+Low temperature and high state of charge can further constrain insertion.
+
+6
+00:00:30,000 --> 00:00:36,000
+It is more specific than the idea that a fixed number of battery cycles being lost every time you plug in.
+
+7
+00:00:36,000 --> 00:00:42,000
+The effect is conditional; fast charging does not guarantee plating in every cell.
+
+8
+00:00:42,000 --> 00:00:48,000
+When the relevant condition changes, the result can change too.
+
+9
+00:00:48,000 --> 00:00:54,000
+That is why researchers separate the mechanism from the conditions under which it was measured.
+
+10
+00:00:54,000 --> 00:01:00,000
+Once you see transport limitation and lithium plating risk, the original question makes much more sense.

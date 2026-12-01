@@ -1,0 +1,39 @@
+1
+00:00:00,000 --> 00:00:06,000
+A hummingbird looks motionless in front of a flower.
+
+2
+00:00:06,000 --> 00:00:12,000
+But its wings are never still.
+
+3
+00:00:12,000 --> 00:00:18,000
+Every stroke produces force and changes the air around the bird.
+
+4
+00:00:18,000 --> 00:00:24,000
+The bird makes corrections to keep its body in place.
+
+5
+00:00:24,000 --> 00:00:30,000
+Small changes in wing path and body angle alter the force direction.
+
+6
+00:00:30,000 --> 00:00:36,000
+The head can remain close to the flower while the body makes tiny movements.
+
+7
+00:00:36,000 --> 00:00:42,000
+High-speed tracking reveals these adjustments.
+
+8
+00:00:42,000 --> 00:00:48,000
+Hovering is a dynamic balance, not a frozen pose.
+
+9
+00:00:48,000 --> 00:00:54,000
+The bird constantly responds to its own movement.
+
+10
+00:00:54,000 --> 00:01:00,000
+Stillness is the result of motion under control.

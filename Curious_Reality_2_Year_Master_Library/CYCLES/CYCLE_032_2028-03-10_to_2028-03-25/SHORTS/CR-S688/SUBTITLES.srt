@@ -1,0 +1,39 @@
+1
+00:00:00,000 --> 00:00:06,000
+Ultrasound needs a good path into the body.
+
+2
+00:00:06,000 --> 00:00:12,000
+Air and soft tissue have a large acoustic impedance mismatch.
+
+3
+00:00:12,000 --> 00:00:18,000
+The boundary reflects much of the sound.
+
+4
+00:00:18,000 --> 00:00:24,000
+The beam may not reach deeper structures.
+
+5
+00:00:24,000 --> 00:00:30,000
+That is one reason gas-filled bowel can limit an abdominal view.
+
+6
+00:00:30,000 --> 00:00:36,000
+Gel helps remove air at the skin surface.
+
+7
+00:00:36,000 --> 00:00:42,000
+But it cannot remove gas inside the body.
+
+8
+00:00:42,000 --> 00:00:48,000
+The probe may need a different window.
+
+9
+00:00:48,000 --> 00:00:54,000
+Air is nearly invisible to the beam beyond its interface.
+
+10
+00:00:54,000 --> 00:01:00,000
+Ultrasound sees best when sound can travel and return.

@@ -1,0 +1,39 @@
+1
+00:00:00,000 --> 00:00:06,000
+The machine does not photograph organs with light.
+
+2
+00:00:06,000 --> 00:00:12,000
+It sends sound pulses and listens to returning echoes.
+
+3
+00:00:12,000 --> 00:00:18,000
+Echo timing estimates depth.
+
+4
+00:00:18,000 --> 00:00:24,000
+Echo strength influences brightness.
+
+5
+00:00:24,000 --> 00:00:30,000
+The scanner converts those measurements into pixels.
+
+6
+00:00:30,000 --> 00:00:36,000
+Strong reflections can appear bright.
+
+7
+00:00:36,000 --> 00:00:42,000
+Weak signals can appear dark.
+
+8
+00:00:42,000 --> 00:00:48,000
+Processing changes the displayed map.
+
+9
+00:00:48,000 --> 00:00:54,000
+A grayscale image is built from many echo events.
+
+10
+00:00:54,000 --> 00:01:00,000
+It is an echo map, not a photograph.

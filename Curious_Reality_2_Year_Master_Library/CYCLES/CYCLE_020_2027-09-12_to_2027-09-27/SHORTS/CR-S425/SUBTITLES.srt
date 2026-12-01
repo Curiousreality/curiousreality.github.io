@@ -1,0 +1,39 @@
+1
+00:00:00,000 --> 00:00:06,000
+A fibre link can fail without ending every connection on the internet.
+
+2
+00:00:06,000 --> 00:00:12,000
+Routers detect that a link or route is unavailable.
+
+3
+00:00:12,000 --> 00:00:18,000
+A routing protocol can withdraw or change reachability information.
+
+4
+00:00:18,000 --> 00:00:24,000
+Other available routes may become preferable.
+
+5
+00:00:24,000 --> 00:00:30,000
+BGP updates spread between neighbouring Autonomous Systems.
+
+6
+00:00:30,000 --> 00:00:36,000
+Routers revise route selection and forwarding state.
+
+7
+00:00:36,000 --> 00:00:42,000
+Traffic can move to another path if one exists.
+
+8
+00:00:42,000 --> 00:00:48,000
+The process takes time and capacity may be limited.
+
+9
+00:00:48,000 --> 00:00:54,000
+Some sessions continue; others may experience delay or loss.
+
+10
+00:00:54,000 --> 00:01:00,000
+Resilience comes from alternative connections, not from one perfect cable.

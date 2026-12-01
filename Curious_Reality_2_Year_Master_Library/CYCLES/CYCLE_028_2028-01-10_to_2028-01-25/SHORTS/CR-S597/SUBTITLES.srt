@@ -1,0 +1,39 @@
+1
+00:00:00,000 --> 00:00:06,000
+A leaf is thin, yet water and sugars travel through a branching network.
+
+2
+00:00:06,000 --> 00:00:12,000
+The key is not a single trick; it is leaf vascular network.
+
+3
+00:00:12,000 --> 00:00:18,000
+Xylem and phloem distribute water, minerals and photosynthetic products through the leaf.
+
+4
+00:00:18,000 --> 00:00:24,000
+A closer view of the structure shows how the mechanism works at the relevant scale.
+
+5
+00:00:24,000 --> 00:00:30,000
+Vein patterns vary by plant lineage and leaf geometry.
+
+6
+00:00:30,000 --> 00:00:36,000
+A comparison with a different condition reveals where the explanation applies and where it does not.
+
+7
+00:00:36,000 --> 00:00:42,000
+The pattern is a transport network, not decoration.
+
+8
+00:00:42,000 --> 00:00:48,000
+The visible result is produced by several small physical or biological steps working together.
+
+9
+00:00:48,000 --> 00:00:54,000
+That is why the same observation can change when the species, material or environment changes.
+
+10
+00:00:54,000 --> 00:01:00,000
+Once you know what to look for, the hidden mechanism becomes easier to recognize.

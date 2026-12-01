@@ -1,0 +1,39 @@
+1
+00:00:00,000 --> 00:00:06,000
+Some glaciers can suddenly speed up, moving metres in a day.
+
+2
+00:00:06,000 --> 00:00:12,000
+What makes a glacier surge?
+
+3
+00:00:12,000 --> 00:00:18,000
+A surge is an unusual episode of rapid advance or increased ice flow in certain glaciers.
+
+4
+00:00:18,000 --> 00:00:24,000
+The speed-up can persist for weeks or months.
+
+5
+00:00:24,000 --> 00:00:30,000
+Changes in water storage and drainage at the bed may play a role.
+
+6
+00:00:30,000 --> 00:00:36,000
+The timing and mechanism vary among surge-type glaciers.
+
+7
+00:00:36,000 --> 00:00:42,000
+Most glaciers do not exhibit regular surges.
+
+8
+00:00:42,000 --> 00:00:48,000
+A documented fast surge is an exceptional case, not the normal speed of glaciers.
+
+9
+00:00:48,000 --> 00:00:54,000
+A surge is a special dynamic state, not a universal glacier behavior.
+
+10
+00:00:54,000 --> 00:01:00,000
+Time-series satellite imagery of a surge-type glacier with carefully sourced movement arrows. The key is the mechanism, not a dramatic shortcut.

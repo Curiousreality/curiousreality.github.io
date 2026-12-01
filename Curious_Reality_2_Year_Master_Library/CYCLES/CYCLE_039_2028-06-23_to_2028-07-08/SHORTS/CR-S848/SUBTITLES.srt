@@ -1,0 +1,39 @@
+1
+00:00:00,000 --> 00:00:06,000
+Why Does an E-Reader Front Light Use Extra Power?
+
+2
+00:00:06,000 --> 00:00:12,000
+The hidden clue is LED light being added above a reflective page.
+
+3
+00:00:12,000 --> 00:00:18,000
+The front light illuminates the surface so ambient light is not the only source.
+
+4
+00:00:18,000 --> 00:00:24,000
+The evidence is specific: E Ink’s reflective image does not require hold power, but an added light source consumes energy while operating.
+
+5
+00:00:24,000 --> 00:00:30,000
+This matters because the lighting layer is separate from the bistable electrophoretic image.
+
+6
+00:00:30,000 --> 00:00:36,000
+A common misconception is the page itself becomes emissive when the front light is on.
+
+7
+00:00:36,000 --> 00:00:42,000
+The important limit is front-light brightness and circuitry differ among devices; another error is E Ink uses the same backlight as an LCD.
+
+8
+00:00:42,000 --> 00:00:48,000
+Engineers or researchers test this by measuring front-light power while the page remains static; they also check turning the front light off while checking whether the page image remains visible.
+
+9
+00:00:48,000 --> 00:00:54,000
+The result is not magic or a perfect system; it is a physical process with measurable trade-offs and operating conditions.
+
+10
+00:00:54,000 --> 00:01:00,000
+The takeaway: the image can stay while the added illumination is switched off.

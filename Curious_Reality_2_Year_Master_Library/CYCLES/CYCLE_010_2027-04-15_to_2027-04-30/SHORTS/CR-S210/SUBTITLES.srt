@@ -1,0 +1,39 @@
+1
+00:00:00,000 --> 00:00:06,000
+A dangerous carbon dioxide release may not look like a cloud.
+
+2
+00:00:06,000 --> 00:00:12,000
+Carbon dioxide is colourless and odourless.
+
+3
+00:00:12,000 --> 00:00:18,000
+It does not produce a reliable visible warning at dangerous concentrations.
+
+4
+00:00:18,000 --> 00:00:24,000
+A camera cannot show the gas itself without special instrumentation or tracer visualization.
+
+5
+00:00:24,000 --> 00:00:30,000
+The Lake Nyos release was a real atmospheric hazard despite its invisibility.
+
+6
+00:00:30,000 --> 00:00:36,000
+The gas moved through terrain and exposed people and animals.
+
+7
+00:00:36,000 --> 00:00:42,000
+Ordinary appearance is not proof that the air is safe.
+
+8
+00:00:42,000 --> 00:00:48,000
+Specialized instruments are needed to measure concentration.
+
+9
+00:00:48,000 --> 00:00:54,000
+Never approach a suspected gas release to investigate by sight or smell.
+
+10
+00:00:54,000 --> 00:01:00,000
+The invisible nature of the hazard is part of the risk.

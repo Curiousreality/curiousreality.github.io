@@ -1,0 +1,39 @@
+1
+00:00:00,000 --> 00:00:06,000
+A lava flow can spread across a slope. Texture records movement and cooling history.
+
+2
+00:00:06,000 --> 00:00:12,000
+Some flow becomes concentrated in a channel. Texture records movement and cooling history.
+
+3
+00:00:12,000 --> 00:00:18,000
+The channel directs hot lava. Texture records movement and cooling history.
+
+4
+00:00:18,000 --> 00:00:24,000
+The insulated interior can stay molten longer. Texture records movement and cooling history.
+
+5
+00:00:24,000 --> 00:00:30,000
+Slope and supply affect speed. Texture records movement and cooling history.
+
+6
+00:00:30,000 --> 00:00:36,000
+A lava tube can transport it farther. Texture records movement and cooling history.
+
+7
+00:00:36,000 --> 00:00:42,000
+The surface crust changes the flow. Texture records movement and cooling history.
+
+8
+00:00:42,000 --> 00:00:48,000
+Flow speed varies widely by setting. Texture records movement and cooling history.
+
+9
+00:00:48,000 --> 00:00:54,000
+A channel is not a fixed-speed conveyor. Texture records movement and cooling history.
+
+10
+00:00:54,000 --> 00:01:00,000
+The landscape helps guide molten rock. Texture records movement and cooling history.

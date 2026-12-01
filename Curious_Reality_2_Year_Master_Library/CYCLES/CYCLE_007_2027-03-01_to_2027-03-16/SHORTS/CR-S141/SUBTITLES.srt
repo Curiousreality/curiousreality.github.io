@@ -1,0 +1,39 @@
+1
+00:00:00,000 --> 00:00:06,000
+Thunder begins with an extremely fast heating of air around a lightning channel.
+
+2
+00:00:06,000 --> 00:00:12,000
+That air expands so quickly that it compresses the surrounding air.
+
+3
+00:00:12,000 --> 00:00:18,000
+A shock wave forms.
+
+4
+00:00:18,000 --> 00:00:24,000
+As it travels outward, the disturbance becomes the sound wave you hear.
+
+5
+00:00:24,000 --> 00:00:30,000
+A nearby part of the channel can produce a sharp crack.
+
+6
+00:00:30,000 --> 00:00:36,000
+A longer channel can send sound from many distances.
+
+7
+00:00:36,000 --> 00:00:42,000
+The waves reach you at different times.
+
+8
+00:00:42,000 --> 00:00:48,000
+That can turn the sound into a rolling rumble.
+
+9
+00:00:48,000 --> 00:00:54,000
+Thunder is not a separate event after lightning.
+
+10
+00:00:54,000 --> 00:01:00,000
+It is the sound made by the lightning channel itself.

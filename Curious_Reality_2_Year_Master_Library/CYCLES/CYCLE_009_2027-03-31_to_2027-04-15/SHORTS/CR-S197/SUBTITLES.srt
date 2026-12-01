@@ -1,0 +1,39 @@
+1
+00:00:00,000 --> 00:00:06,000
+At the edge of some underwater lakes, the seafloor can be covered in microbial mats.
+
+2
+00:00:06,000 --> 00:00:12,000
+The mats form where microorganisms use available chemical compounds.
+
+3
+00:00:12,000 --> 00:00:18,000
+Methane, sulfide and other compounds can support different metabolisms.
+
+4
+00:00:18,000 --> 00:00:24,000
+The exact food source depends on the local brine and seep chemistry.
+
+5
+00:00:24,000 --> 00:00:30,000
+Microbes build dense communities that can attract other animals.
+
+6
+00:00:30,000 --> 00:00:36,000
+The mats do not mean the whole brine pool is safe for larger life.
+
+7
+00:00:36,000 --> 00:00:42,000
+Conditions can change dramatically over a few centimetres.
+
+8
+00:00:42,000 --> 00:00:48,000
+Researchers sample the edge and the brine interior separately.
+
+9
+00:00:48,000 --> 00:00:54,000
+The boundary is a chemical gradient and a habitat transition.
+
+10
+00:00:54,000 --> 00:01:00,000
+The strange lake can have a living shoreline.

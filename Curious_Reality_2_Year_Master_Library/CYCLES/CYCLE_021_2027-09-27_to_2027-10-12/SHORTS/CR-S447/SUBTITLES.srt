@@ -1,0 +1,39 @@
+1
+00:00:00,000 --> 00:00:06,000
+A magnetic reversal is not a compass needle snapping around in a second.
+
+2
+00:00:06,000 --> 00:00:12,000
+How long can the transition take?
+
+3
+00:00:12,000 --> 00:00:18,000
+Geological records indicate that reversals usually unfold over much longer periods than a human lifetime.
+
+4
+00:00:18,000 --> 00:00:24,000
+USGS describes reversals as taking hundreds to thousands of years.
+
+5
+00:00:24,000 --> 00:00:30,000
+Different records resolve the transition with different precision.
+
+6
+00:00:30,000 --> 00:00:36,000
+A recent research interpretation suggests at least one event may have been unusually fast.
+
+7
+00:00:36,000 --> 00:00:42,000
+That special case should not be treated as a universal duration.
+
+8
+00:00:42,000 --> 00:00:48,000
+The next reversal’s duration cannot be forecast from these past examples.
+
+9
+00:00:48,000 --> 00:00:54,000
+A reversal is a long geophysical transition, not an instant planetary flip.
+
+10
+00:00:54,000 --> 00:01:00,000
+Paleomagnetic polarity transition shown on a geological timeline spanning centuries to millennia, not an instantaneous flip. The key is the mechanism, not a dramatic shortcut.

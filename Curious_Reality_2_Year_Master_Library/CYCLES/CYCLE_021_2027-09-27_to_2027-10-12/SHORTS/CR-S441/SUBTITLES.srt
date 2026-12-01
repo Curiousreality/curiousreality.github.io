@@ -1,0 +1,39 @@
+1
+00:00:00,000 --> 00:00:06,000
+Earth has a magnetic field, but no permanent bar magnet at its centre.
+
+2
+00:00:06,000 --> 00:00:12,000
+What keeps a planet-sized magnetic field alive?
+
+3
+00:00:12,000 --> 00:00:18,000
+Deep below the mantle, Earth’s outer core contains moving, electrically conducting liquid metal.
+
+4
+00:00:18,000 --> 00:00:24,000
+Heat and compositional buoyancy help drive motion in the fluid.
+
+5
+00:00:24,000 --> 00:00:30,000
+Earth’s rotation organizes some of the large-scale flow through Coriolis effects.
+
+6
+00:00:30,000 --> 00:00:36,000
+Moving conductive fluid sustains electric currents.
+
+7
+00:00:36,000 --> 00:00:42,000
+Those currents generate magnetic fields in a self-sustaining geodynamo.
+
+8
+00:00:42,000 --> 00:00:48,000
+The real geodynamo is turbulent and complex; a simple bar-magnet drawing is only an approximation.
+
+9
+00:00:48,000 --> 00:00:54,000
+The field is a product of moving liquid metal, not a fixed magnet inside Earth.
+
+10
+00:00:54,000 --> 00:01:00,000
+A cutaway Earth with convection in the liquid outer core, rotating flow and magnetic field lines, labelled explanatory CGI. The key is the mechanism, not a dramatic shortcut.

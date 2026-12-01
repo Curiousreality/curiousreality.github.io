@@ -1,0 +1,39 @@
+1
+00:00:00,000 --> 00:00:06,000
+Some dunes produce a deep booming sound when sand avalanches down their slopes.
+
+2
+00:00:06,000 --> 00:00:12,000
+Not every dune can do it.
+
+3
+00:00:12,000 --> 00:00:18,000
+Singing dunes are associated with dry, well-sorted grains.
+
+4
+00:00:18,000 --> 00:00:24,000
+The sound begins during an avalanche on the slip face.
+
+5
+00:00:24,000 --> 00:00:30,000
+In controlled studies, the sound has a well-defined frequency.
+
+6
+00:00:30,000 --> 00:00:36,000
+Grain diameter is strongly linked to the frequency in the studied systems.
+
+7
+00:00:36,000 --> 00:00:42,000
+The grains move together in a way that can synchronize vibrations.
+
+8
+00:00:42,000 --> 00:00:48,000
+The exact conditions vary between dunes and experiments.
+
+9
+00:00:48,000 --> 00:00:54,000
+The sound is not a hidden animal or underground engine.
+
+10
+00:00:54,000 --> 00:01:00,000
+It is a collective acoustic effect produced by moving grains.

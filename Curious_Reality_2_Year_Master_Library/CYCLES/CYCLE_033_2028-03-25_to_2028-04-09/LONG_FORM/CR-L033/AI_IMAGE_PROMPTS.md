@@ -1,0 +1,121 @@
+# CR-L033 — AI image prompts
+
+## IMG-01
+16:9 premium cinematic science documentary frame. Ground-to-crown reveal of a giant redwood in scale, camera cranes from root flare to canopy, sunlight threads through foliage. Accurate plant anatomy and scale, realistic materials and natural light. Conceptual internal/molecular/physiological visualization must be clearly labelled as conceptual, not a literal camera image. No text, logos, watermarks or invented anatomy. Natural Discovery / Palette D accents (Warm Ivory #F2F0E6; Deep Forest Green #183F35; Natural Green #4F7860; Earthy Orange #DC813F; Charcoal #292B27; Warm Sand #B69A71; Deep Brown #292622).
+
+## IMG-02
+16:9 premium cinematic science documentary frame. Extreme macro of a leaf surface, moist mesophyll and a stomatal pore opening in a clearly conceptual botanical cutaway. Accurate plant anatomy and scale, realistic materials and natural light. Conceptual internal/molecular/physiological visualization must be clearly labelled as conceptual, not a literal camera image. No text, logos, watermarks or invented anatomy. Natural Discovery / Palette D accents (Warm Ivory #F2F0E6; Deep Forest Green #183F35; Natural Green #4F7860; Earthy Orange #DC813F; Charcoal #292B27; Warm Sand #B69A71; Deep Brown #292622).
+
+## IMG-03
+16:9 premium cinematic science documentary frame. Leaf underside with guard cells parting; water vapour particles leave into moving air while carbon dioxide arrows move inward. Accurate plant anatomy and scale, realistic materials and natural light. Conceptual internal/molecular/physiological visualization must be clearly labelled as conceptual, not a literal camera image. No text, logos, watermarks or invented anatomy. Natural Discovery / Palette D accents (Warm Ivory #F2F0E6; Deep Forest Green #183F35; Natural Green #4F7860; Earthy Orange #DC813F; Charcoal #292B27; Warm Sand #B69A71; Deep Brown #292622).
+
+## IMG-04
+16:9 premium cinematic science documentary frame. Microscopic curved meniscus on a mesophyll cell wall, water surface curvature changing as molecules evaporate. Accurate plant anatomy and scale, realistic materials and natural light. Conceptual internal/molecular/physiological visualization must be clearly labelled as conceptual, not a literal camera image. No text, logos, watermarks or invented anatomy. Natural Discovery / Palette D accents (Warm Ivory #F2F0E6; Deep Forest Green #183F35; Natural Green #4F7860; Earthy Orange #DC813F; Charcoal #292B27; Warm Sand #B69A71; Deep Brown #292622).
+
+## IMG-05
+16:9 premium cinematic science documentary frame. Connected translucent water column in xylem develops tension; pressure visualization moves from leaf to stem. Accurate plant anatomy and scale, realistic materials and natural light. Conceptual internal/molecular/physiological visualization must be clearly labelled as conceptual, not a literal camera image. No text, logos, watermarks or invented anatomy. Natural Discovery / Palette D accents (Warm Ivory #F2F0E6; Deep Forest Green #183F35; Natural Green #4F7860; Earthy Orange #DC813F; Charcoal #292B27; Warm Sand #B69A71; Deep Brown #292622).
+
+## IMG-06
+16:9 premium cinematic science documentary frame. Cross-section of stem showing rings and xylem zone; camera pushes from wood texture into conducting tissue. Accurate plant anatomy and scale, realistic materials and natural light. Conceptual internal/molecular/physiological visualization must be clearly labelled as conceptual, not a literal camera image. No text, logos, watermarks or invented anatomy. Natural Discovery / Palette D accents (Warm Ivory #F2F0E6; Deep Forest Green #183F35; Natural Green #4F7860; Earthy Orange #DC813F; Charcoal #292B27; Warm Sand #B69A71; Deep Brown #292622).
+
+## IMG-07
+16:9 premium cinematic science documentary frame. Molecular-scale water molecules linked by hydrogen-bond network; pull propagates along the connected liquid column. Accurate plant anatomy and scale, realistic materials and natural light. Conceptual internal/molecular/physiological visualization must be clearly labelled as conceptual, not a literal camera image. No text, logos, watermarks or invented anatomy. Natural Discovery / Palette D accents (Warm Ivory #F2F0E6; Deep Forest Green #183F35; Natural Green #4F7860; Earthy Orange #DC813F; Charcoal #292B27; Warm Sand #B69A71; Deep Brown #292622).
+
+## IMG-08
+16:9 premium cinematic science documentary frame. Water film at xylem wall; adhesion and conduit geometry shown with restrained scientific labels. Accurate plant anatomy and scale, realistic materials and natural light. Conceptual internal/molecular/physiological visualization must be clearly labelled as conceptual, not a literal camera image. No text, logos, watermarks or invented anatomy. Natural Discovery / Palette D accents (Warm Ivory #F2F0E6; Deep Forest Green #183F35; Natural Green #4F7860; Earthy Orange #DC813F; Charcoal #292B27; Warm Sand #B69A71; Deep Brown #292622).
+
+## IMG-09
+16:9 premium cinematic science documentary frame. Full plant hydraulic route diagram from soil to leaf; evaporative pull highlighted rather than a fictional pump. Accurate plant anatomy and scale, realistic materials and natural light. Conceptual internal/molecular/physiological visualization must be clearly labelled as conceptual, not a literal camera image. No text, logos, watermarks or invented anatomy. Natural Discovery / Palette D accents (Warm Ivory #F2F0E6; Deep Forest Green #183F35; Natural Green #4F7860; Earthy Orange #DC813F; Charcoal #292B27; Warm Sand #B69A71; Deep Brown #292622).
+
+## IMG-10
+16:9 premium cinematic science documentary frame. Continuous water chain visual runs through root, trunk and leaf; one molecule exits to vapour and the column shifts upward. Accurate plant anatomy and scale, realistic materials and natural light. Conceptual internal/molecular/physiological visualization must be clearly labelled as conceptual, not a literal camera image. No text, logos, watermarks or invented anatomy. Natural Discovery / Palette D accents (Warm Ivory #F2F0E6; Deep Forest Green #183F35; Natural Green #4F7860; Earthy Orange #DC813F; Charcoal #292B27; Warm Sand #B69A71; Deep Brown #292622).
+
+## IMG-11
+16:9 premium cinematic science documentary frame. Leaf meniscus evaporation sequence; replacement molecule enters from the upstream liquid phase. Accurate plant anatomy and scale, realistic materials and natural light. Conceptual internal/molecular/physiological visualization must be clearly labelled as conceptual, not a literal camera image. No text, logos, watermarks or invented anatomy. Natural Discovery / Palette D accents (Warm Ivory #F2F0E6; Deep Forest Green #183F35; Natural Green #4F7860; Earthy Orange #DC813F; Charcoal #292B27; Warm Sand #B69A71; Deep Brown #292622).
+
+## IMG-12
+16:9 premium cinematic science documentary frame. Leaf-to-root schematic with arrows indicating tension transmitted through xylem conduits. Accurate plant anatomy and scale, realistic materials and natural light. Conceptual internal/molecular/physiological visualization must be clearly labelled as conceptual, not a literal camera image. No text, logos, watermarks or invented anatomy. Natural Discovery / Palette D accents (Warm Ivory #F2F0E6; Deep Forest Green #183F35; Natural Green #4F7860; Earthy Orange #DC813F; Charcoal #292B27; Warm Sand #B69A71; Deep Brown #292622).
+
+## IMG-13
+16:9 premium cinematic science documentary frame. Root hairs in soil pore water; water potential gradient shown conceptually around root surface. Accurate plant anatomy and scale, realistic materials and natural light. Conceptual internal/molecular/physiological visualization must be clearly labelled as conceptual, not a literal camera image. No text, logos, watermarks or invented anatomy. Natural Discovery / Palette D accents (Warm Ivory #F2F0E6; Deep Forest Green #183F35; Natural Green #4F7860; Earthy Orange #DC813F; Charcoal #292B27; Warm Sand #B69A71; Deep Brown #292622).
+
+## IMG-14
+16:9 premium cinematic science documentary frame. Root transverse section; apoplast and symplast pathways traced separately toward central stele. Accurate plant anatomy and scale, realistic materials and natural light. Conceptual internal/molecular/physiological visualization must be clearly labelled as conceptual, not a literal camera image. No text, logos, watermarks or invented anatomy. Natural Discovery / Palette D accents (Warm Ivory #F2F0E6; Deep Forest Green #183F35; Natural Green #4F7860; Earthy Orange #DC813F; Charcoal #292B27; Warm Sand #B69A71; Deep Brown #292622).
+
+## IMG-15
+16:9 premium cinematic science documentary frame. Xylem vessel and tracheid anatomical comparison, realistic plant tissue micrograph-inspired CGI labelled conceptual. Accurate plant anatomy and scale, realistic materials and natural light. Conceptual internal/molecular/physiological visualization must be clearly labelled as conceptual, not a literal camera image. No text, logos, watermarks or invented anatomy. Natural Discovery / Palette D accents (Warm Ivory #F2F0E6; Deep Forest Green #183F35; Natural Green #4F7860; Earthy Orange #DC813F; Charcoal #292B27; Warm Sand #B69A71; Deep Brown #292622).
+
+## IMG-16
+16:9 premium cinematic science documentary frame. Pit membrane between adjacent conduits, water passes while air bubble is resisted in the boundary. Accurate plant anatomy and scale, realistic materials and natural light. Conceptual internal/molecular/physiological visualization must be clearly labelled as conceptual, not a literal camera image. No text, logos, watermarks or invented anatomy. Natural Discovery / Palette D accents (Warm Ivory #F2F0E6; Deep Forest Green #183F35; Natural Green #4F7860; Earthy Orange #DC813F; Charcoal #292B27; Warm Sand #B69A71; Deep Brown #292622).
+
+## IMG-17
+16:9 premium cinematic science documentary frame. Vertical stem cutaway with gravity vector and increasing tension along height; water column remains continuous. Accurate plant anatomy and scale, realistic materials and natural light. Conceptual internal/molecular/physiological visualization must be clearly labelled as conceptual, not a literal camera image. No text, logos, watermarks or invented anatomy. Natural Discovery / Palette D accents (Warm Ivory #F2F0E6; Deep Forest Green #183F35; Natural Green #4F7860; Earthy Orange #DC813F; Charcoal #292B27; Warm Sand #B69A71; Deep Brown #292622).
+
+## IMG-18
+16:9 premium cinematic science documentary frame. High canopy leaf compared with root-level water potential, restrained gradient visualization in tall tree. Accurate plant anatomy and scale, realistic materials and natural light. Conceptual internal/molecular/physiological visualization must be clearly labelled as conceptual, not a literal camera image. No text, logos, watermarks or invented anatomy. Natural Discovery / Palette D accents (Warm Ivory #F2F0E6; Deep Forest Green #183F35; Natural Green #4F7860; Earthy Orange #DC813F; Charcoal #292B27; Warm Sand #B69A71; Deep Brown #292622).
+
+## IMG-19
+16:9 premium cinematic science documentary frame. Evaporation-driven flow represented as a continuous pull; no mechanical pump visible, camera tracks upward. Accurate plant anatomy and scale, realistic materials and natural light. Conceptual internal/molecular/physiological visualization must be clearly labelled as conceptual, not a literal camera image. No text, logos, watermarks or invented anatomy. Natural Discovery / Palette D accents (Warm Ivory #F2F0E6; Deep Forest Green #183F35; Natural Green #4F7860; Earthy Orange #DC813F; Charcoal #292B27; Warm Sand #B69A71; Deep Brown #292622).
+
+## IMG-20
+16:9 premium cinematic science documentary frame. Leaf thermal close-up with evaporative cooling map, photosynthetic chloroplasts and water flow linked. Accurate plant anatomy and scale, realistic materials and natural light. Conceptual internal/molecular/physiological visualization must be clearly labelled as conceptual, not a literal camera image. No text, logos, watermarks or invented anatomy. Natural Discovery / Palette D accents (Warm Ivory #F2F0E6; Deep Forest Green #183F35; Natural Green #4F7860; Earthy Orange #DC813F; Charcoal #292B27; Warm Sand #B69A71; Deep Brown #292622).
+
+## IMG-21
+16:9 premium cinematic science documentary frame. Canopy under humid vs dry conditions, water-vapour flux density visualized without unsupported numeric overlay. Accurate plant anatomy and scale, realistic materials and natural light. Conceptual internal/molecular/physiological visualization must be clearly labelled as conceptual, not a literal camera image. No text, logos, watermarks or invented anatomy. Natural Discovery / Palette D accents (Warm Ivory #F2F0E6; Deep Forest Green #183F35; Natural Green #4F7860; Earthy Orange #DC813F; Charcoal #292B27; Warm Sand #B69A71; Deep Brown #292622).
+
+## IMG-22
+16:9 premium cinematic science documentary frame. Stomata alternately open and close as humidity and plant water status change. Accurate plant anatomy and scale, realistic materials and natural light. Conceptual internal/molecular/physiological visualization must be clearly labelled as conceptual, not a literal camera image. No text, logos, watermarks or invented anatomy. Natural Discovery / Palette D accents (Warm Ivory #F2F0E6; Deep Forest Green #183F35; Natural Green #4F7860; Earthy Orange #DC813F; Charcoal #292B27; Warm Sand #B69A71; Deep Brown #292622).
+
+## IMG-23
+16:9 premium cinematic science documentary frame. Droughted soil and dry air; stomata narrow while photosynthesis indicator decreases. Accurate plant anatomy and scale, realistic materials and natural light. Conceptual internal/molecular/physiological visualization must be clearly labelled as conceptual, not a literal camera image. No text, logos, watermarks or invented anatomy. Natural Discovery / Palette D accents (Warm Ivory #F2F0E6; Deep Forest Green #183F35; Natural Green #4F7860; Earthy Orange #DC813F; Charcoal #292B27; Warm Sand #B69A71; Deep Brown #292622).
+
+## IMG-24
+16:9 premium cinematic science documentary frame. Xylem conduit with a cavitation bubble nucleating and expanding, clearly labelled conceptual simulation. Accurate plant anatomy and scale, realistic materials and natural light. Conceptual internal/molecular/physiological visualization must be clearly labelled as conceptual, not a literal camera image. No text, logos, watermarks or invented anatomy. Natural Discovery / Palette D accents (Warm Ivory #F2F0E6; Deep Forest Green #183F35; Natural Green #4F7860; Earthy Orange #DC813F; Charcoal #292B27; Warm Sand #B69A71; Deep Brown #292622).
+
+## IMG-25
+16:9 premium cinematic science documentary frame. Air-filled embolized conduit beside functioning xylem, flow diverts through neighbouring pathway. Accurate plant anatomy and scale, realistic materials and natural light. Conceptual internal/molecular/physiological visualization must be clearly labelled as conceptual, not a literal camera image. No text, logos, watermarks or invented anatomy. Natural Discovery / Palette D accents (Warm Ivory #F2F0E6; Deep Forest Green #183F35; Natural Green #4F7860; Earthy Orange #DC813F; Charcoal #292B27; Warm Sand #B69A71; Deep Brown #292622).
+
+## IMG-26
+16:9 premium cinematic science documentary frame. Pit membrane air-seeding demonstration across adjacent vessels, pressure difference shown with simple arrows. Accurate plant anatomy and scale, realistic materials and natural light. Conceptual internal/molecular/physiological visualization must be clearly labelled as conceptual, not a literal camera image. No text, logos, watermarks or invented anatomy. Natural Discovery / Palette D accents (Warm Ivory #F2F0E6; Deep Forest Green #183F35; Natural Green #4F7860; Earthy Orange #DC813F; Charcoal #292B27; Warm Sand #B69A71; Deep Brown #292622).
+
+## IMG-27
+16:9 premium cinematic science documentary frame. Compare efficient wide conduit and safer narrower conduit with explicit trade-off labels, no universal winner. Accurate plant anatomy and scale, realistic materials and natural light. Conceptual internal/molecular/physiological visualization must be clearly labelled as conceptual, not a literal camera image. No text, logos, watermarks or invented anatomy. Natural Discovery / Palette D accents (Warm Ivory #F2F0E6; Deep Forest Green #183F35; Natural Green #4F7860; Earthy Orange #DC813F; Charcoal #292B27; Warm Sand #B69A71; Deep Brown #292622).
+
+## IMG-28
+16:9 premium cinematic science documentary frame. Wood section reveals vessel size, tracheids, pits and wall thickness; layers appear in macro focus. Accurate plant anatomy and scale, realistic materials and natural light. Conceptual internal/molecular/physiological visualization must be clearly labelled as conceptual, not a literal camera image. No text, logos, watermarks or invented anatomy. Natural Discovery / Palette D accents (Warm Ivory #F2F0E6; Deep Forest Green #183F35; Natural Green #4F7860; Earthy Orange #DC813F; Charcoal #292B27; Warm Sand #B69A71; Deep Brown #292622).
+
+## IMG-29
+16:9 premium cinematic science documentary frame. Tree ring sample sequence across wet and dry growing periods; anatomical variation highlighted cautiously. Accurate plant anatomy and scale, realistic materials and natural light. Conceptual internal/molecular/physiological visualization must be clearly labelled as conceptual, not a literal camera image. No text, logos, watermarks or invented anatomy. Natural Discovery / Palette D accents (Warm Ivory #F2F0E6; Deep Forest Green #183F35; Natural Green #4F7860; Earthy Orange #DC813F; Charcoal #292B27; Warm Sand #B69A71; Deep Brown #292622).
+
+## IMG-30
+16:9 premium cinematic science documentary frame. Vertical giant tree profile showing height-related water potential; crown leaves shown as hydraulic endpoints. Accurate plant anatomy and scale, realistic materials and natural light. Conceptual internal/molecular/physiological visualization must be clearly labelled as conceptual, not a literal camera image. No text, logos, watermarks or invented anatomy. Natural Discovery / Palette D accents (Warm Ivory #F2F0E6; Deep Forest Green #183F35; Natural Green #4F7860; Earthy Orange #DC813F; Charcoal #292B27; Warm Sand #B69A71; Deep Brown #292622).
+
+## IMG-31
+16:9 premium cinematic science documentary frame. Leaf size and stomatal density vary along crown with species-specific annotation, not a universal rule. Accurate plant anatomy and scale, realistic materials and natural light. Conceptual internal/molecular/physiological visualization must be clearly labelled as conceptual, not a literal camera image. No text, logos, watermarks or invented anatomy. Natural Discovery / Palette D accents (Warm Ivory #F2F0E6; Deep Forest Green #183F35; Natural Green #4F7860; Earthy Orange #DC813F; Charcoal #292B27; Warm Sand #B69A71; Deep Brown #292622).
+
+## IMG-32
+16:9 premium cinematic science documentary frame. Capillary tube compared with a giant tree, then the simplistic capillary-only explanation fades away. Accurate plant anatomy and scale, realistic materials and natural light. Conceptual internal/molecular/physiological visualization must be clearly labelled as conceptual, not a literal camera image. No text, logos, watermarks or invented anatomy. Natural Discovery / Palette D accents (Warm Ivory #F2F0E6; Deep Forest Green #183F35; Natural Green #4F7860; Earthy Orange #DC813F; Charcoal #292B27; Warm Sand #B69A71; Deep Brown #292622).
+
+## IMG-33
+16:9 premium cinematic science documentary frame. Water column under negative pressure with tension meter and bubble threshold, conceptual not literal apparatus. Accurate plant anatomy and scale, realistic materials and natural light. Conceptual internal/molecular/physiological visualization must be clearly labelled as conceptual, not a literal camera image. No text, logos, watermarks or invented anatomy. Natural Discovery / Palette D accents (Warm Ivory #F2F0E6; Deep Forest Green #183F35; Natural Green #4F7860; Earthy Orange #DC813F; Charcoal #292B27; Warm Sand #B69A71; Deep Brown #292622).
+
+## IMG-34
+16:9 premium cinematic science documentary frame. Plant hydraulics vulnerability curve appears alongside a centrifuge/bench measurement demonstration, axes labelled. Accurate plant anatomy and scale, realistic materials and natural light. Conceptual internal/molecular/physiological visualization must be clearly labelled as conceptual, not a literal camera image. No text, logos, watermarks or invented anatomy. Natural Discovery / Palette D accents (Warm Ivory #F2F0E6; Deep Forest Green #183F35; Natural Green #4F7860; Earthy Orange #DC813F; Charcoal #292B27; Warm Sand #B69A71; Deep Brown #292622).
+
+## IMG-35
+16:9 premium cinematic science documentary frame. Tree responses to drought: stomatal closure, root growth, leaf shedding and new wood anatomy in separate panels. Accurate plant anatomy and scale, realistic materials and natural light. Conceptual internal/molecular/physiological visualization must be clearly labelled as conceptual, not a literal camera image. No text, logos, watermarks or invented anatomy. Natural Discovery / Palette D accents (Warm Ivory #F2F0E6; Deep Forest Green #183F35; Natural Green #4F7860; Earthy Orange #DC813F; Charcoal #292B27; Warm Sand #B69A71; Deep Brown #292622).
+
+## IMG-36
+16:9 premium cinematic science documentary frame. Healthy canopy transitions to water-stressed canopy; flow weakens, leaf temperature rises, restrained visual language. Accurate plant anatomy and scale, realistic materials and natural light. Conceptual internal/molecular/physiological visualization must be clearly labelled as conceptual, not a literal camera image. No text, logos, watermarks or invented anatomy. Natural Discovery / Palette D accents (Warm Ivory #F2F0E6; Deep Forest Green #183F35; Natural Green #4F7860; Earthy Orange #DC813F; Charcoal #292B27; Warm Sand #B69A71; Deep Brown #292622).
+
+## IMG-37
+16:9 premium cinematic science documentary frame. Aerial canopy with countless leaf surfaces; tiny water-vapour paths rise into the moving atmosphere. Accurate plant anatomy and scale, realistic materials and natural light. Conceptual internal/molecular/physiological visualization must be clearly labelled as conceptual, not a literal camera image. No text, logos, watermarks or invented anatomy. Natural Discovery / Palette D accents (Warm Ivory #F2F0E6; Deep Forest Green #183F35; Natural Green #4F7860; Earthy Orange #DC813F; Charcoal #292B27; Warm Sand #B69A71; Deep Brown #292622).
+
+## IMG-38
+16:9 premium cinematic science documentary frame. Trunk cutaway reveals structured xylem network, camera pulls back to intact living trunk. Accurate plant anatomy and scale, realistic materials and natural light. Conceptual internal/molecular/physiological visualization must be clearly labelled as conceptual, not a literal camera image. No text, logos, watermarks or invented anatomy. Natural Discovery / Palette D accents (Warm Ivory #F2F0E6; Deep Forest Green #183F35; Natural Green #4F7860; Earthy Orange #DC813F; Charcoal #292B27; Warm Sand #B69A71; Deep Brown #292622).
+
+## IMG-39
+16:9 premium cinematic science documentary frame. Final giant tree shot: water path subtly illuminates from root to crown, then resolves into real foliage. Accurate plant anatomy and scale, realistic materials and natural light. Conceptual internal/molecular/physiological visualization must be clearly labelled as conceptual, not a literal camera image. No text, logos, watermarks or invented anatomy. Natural Discovery / Palette D accents (Warm Ivory #F2F0E6; Deep Forest Green #183F35; Natural Green #4F7860; Earthy Orange #DC813F; Charcoal #292B27; Warm Sand #B69A71; Deep Brown #292622).
+
+## IMG-40
+16:9 premium cinematic science documentary frame. Extreme wide canopy silhouette at sunrise; the camera glides from a leaf back along the trunk to reveal the entire connected hydraulic system. Accurate plant anatomy and scale, realistic materials and natural light. Conceptual internal/molecular/physiological visualization must be clearly labelled as conceptual, not a literal camera image. No text, logos, watermarks or invented anatomy. Natural Discovery / Palette D accents (Warm Ivory #F2F0E6; Deep Forest Green #183F35; Natural Green #4F7860; Earthy Orange #DC813F; Charcoal #292B27; Warm Sand #B69A71; Deep Brown #292622).

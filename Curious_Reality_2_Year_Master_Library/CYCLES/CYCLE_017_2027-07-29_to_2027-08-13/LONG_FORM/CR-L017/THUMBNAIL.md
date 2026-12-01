@@ -1,0 +1,6 @@
+# CR-L017 — Thumbnail design
+
+**Concept:** One recognisable satellite above the curved blue limb of Earth. Its tiny silhouette and the planet's curvature create the central question: how can it keep falling without hitting the ground?
+**Text:** No text preferred. Avoid formula-heavy or explanatory typography.
+**Composition:** Satellite placed in the upper-right third; Earth curvature dominates the lower half; a thin, physically plausible orbit arc is optional but should not read as a glowing force field. One focal subject, controlled negative space, mobile-first silhouette.
+**Generation prompt:** 16:9 premium photorealistic Curious Reality Natural Discovery documentary thumbnail. A single realistic low-Earth-orbit satellite with credible solar panels and antenna geometry moving above a dramatically curved but scale-plausible Earth limb, deep space beyond, subtle atmospheric blue line, one crisp focal silhouette, physically believable sunlight and shadows, high-altitude cinematic documentary photography aesthetic, strong contrast, minimal composition, warm ivory and deep forest-green grading accents, natural materials, no fantasy glow, no giant orbit rings, no arrows, no labels, no text, no logos, no watermark, no additional spacecraft.

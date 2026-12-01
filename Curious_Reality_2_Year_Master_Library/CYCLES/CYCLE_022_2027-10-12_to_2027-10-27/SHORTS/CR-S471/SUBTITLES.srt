@@ -1,0 +1,39 @@
+1
+00:00:00,000 --> 00:00:06,000
+The same glacier can crack at the surface and slowly deform deeper inside.
+
+2
+00:00:06,000 --> 00:00:12,000
+How can ice behave in two different ways?
+
+3
+00:00:12,000 --> 00:00:18,000
+Near the surface, ice can fracture under tension; deeper ice is under greater pressure and can deform over time.
+
+4
+00:00:18,000 --> 00:00:24,000
+Crevasses are brittle fractures in the glacier.
+
+5
+00:00:24,000 --> 00:00:30,000
+Deeper layers can fold and deform without opening a visible crack.
+
+6
+00:00:30,000 --> 00:00:36,000
+Temperature and stress also influence the behavior.
+
+7
+00:00:36,000 --> 00:00:42,000
+Glaciologists classify structures as brittle or ductile to infer flow history.
+
+8
+00:00:42,000 --> 00:00:48,000
+The transition is not one universal depth; it depends on stress, temperature and local conditions.
+
+9
+00:00:48,000 --> 00:00:54,000
+A glacier’s surface and interior preserve different records of deformation.
+
+10
+00:00:54,000 --> 00:01:00,000
+Cross-section with surface crevasses above deeper folded ice layers, two deformation regimes. The key is the mechanism, not a dramatic shortcut.

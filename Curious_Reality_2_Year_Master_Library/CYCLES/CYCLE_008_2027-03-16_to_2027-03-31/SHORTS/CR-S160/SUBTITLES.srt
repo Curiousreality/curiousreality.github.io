@@ -1,0 +1,39 @@
+1
+00:00:00,000 --> 00:00:06,000
+One of the fastest flashes above a storm is called an elve.
+
+2
+00:00:06,000 --> 00:00:12,000
+The name stands for Emissions of Light and Very Low Frequency perturbations due to Electromagnetic Pulse Sources.
+
+3
+00:00:12,000 --> 00:00:18,000
+A lightning discharge sends an electromagnetic pulse upward.
+
+4
+00:00:18,000 --> 00:00:24,000
+When it reaches the lower ionosphere, it excites atmospheric molecules.
+
+5
+00:00:24,000 --> 00:00:30,000
+The light spreads outward as a huge expanding ring.
+
+6
+00:00:30,000 --> 00:00:36,000
+An elve can span hundreds of kilometres.
+
+7
+00:00:36,000 --> 00:00:42,000
+But it may last less than a millisecond.
+
+8
+00:00:42,000 --> 00:00:48,000
+That makes it easy to miss without specialised instruments.
+
+9
+00:00:48,000 --> 00:00:54,000
+It is not a vertical jet.
+
+10
+00:00:54,000 --> 00:01:00,000
+It is more like a rapidly expanding ripple of light.

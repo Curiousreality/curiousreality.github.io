@@ -1,0 +1,24 @@
+﻿package_id,type,title,relationship,status,long_form_anchor
+CR-L016,LONG_FORM,How Can a Wood Frog Survive Being Partly Frozen?,ANCHOR,PACKAGED,CR-L016
+CR-S331,SHORT,Can a Wood Frog Really Freeze Solid and Come Back?,STANDALONE,PACKAGED,
+CR-S332,SHORT,How Much of a Wood Frog Can Turn to Ice?,LONG_RELATED,PACKAGED,CR-L016
+CR-S333,SHORT,Why Does a Frozen Wood Frog Need So Much Glucose?,STANDALONE,PACKAGED,
+CR-S334,SHORT,Does the Wood Frog’s Heart Really Stop?,STANDALONE,PACKAGED,
+CR-S335,SHORT,Can a Frog Breathe While Frozen?,LONG_RELATED,PACKAGED,CR-L016
+CR-S336,SHORT,How Does a Frog Stop Ice from Destroying Its Cells?,STANDALONE,PACKAGED,
+CR-S337,SHORT,Why Do Northern Wood Frogs Survive Colder Freezing Than Southern Ones?,STANDALONE,PACKAGED,
+CR-S338,SHORT,What Happens Inside a Wood Frog’s Liver Before Winter?,LONG_RELATED,PACKAGED,CR-L016
+CR-S339,SHORT,Can Wood Frogs Survive for Months Without a Heartbeat?,STANDALONE,PACKAGED,
+CR-S340,SHORT,Why Does Wood Frog Blood Become Packed with Protective Chemicals?,STANDALONE,PACKAGED,
+CR-S341,SHORT,Do Freeze-Thaw Cycles Help Wood Frogs Prepare for Winter?,LONG_RELATED,PACKAGED,CR-L016
+CR-S342,SHORT,What Happens When the Wood Frog Finally Thaws?,STANDALONE,PACKAGED,
+CR-S343,SHORT,Why Does a Frozen Frog’s Body Shrink?,STANDALONE,PACKAGED,
+CR-S344,SHORT,Can a Wood Frog Survive Minus 16 Degrees Celsius?,LONG_RELATED,PACKAGED,CR-L016
+CR-S345,SHORT,What Is the Difference Between Freezing Tolerance and Freeze Avoidance?,STANDALONE,PACKAGED,
+CR-S346,SHORT,Why Does the Liver Release Glucose Before the Frog Is Fully Frozen?,STANDALONE,PACKAGED,
+CR-S347,SHORT,How Does a Frog Survive Without Oxygen During Freezing?,LONG_RELATED,PACKAGED,CR-L016
+CR-S348,SHORT,Can a Wood Frog’s Brain Survive Being Frozen?,STANDALONE,PACKAGED,
+CR-S349,SHORT,Does Every Wood Frog Freeze to the Same Limit?,STANDALONE,PACKAGED,
+CR-S350,SHORT,How Does Urea Help a Wood Frog Survive Winter?,LONG_RELATED,PACKAGED,CR-L016
+CR-S351,SHORT,Why Does Freezing Not Kill Every Wood Frog Cell?,STANDALONE,PACKAGED,
+CR-S352,SHORT,Could Wood Frog Freeze Tolerance Help Preserve Human Organs?,STANDALONE,PACKAGED,

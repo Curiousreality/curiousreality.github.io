@@ -1,0 +1,30 @@
+{
+  "checkpoint": "v15",
+  "new_cycles": [
+    33,
+    34
+  ],
+  "new_packages": 46,
+  "new_long_form": 2,
+  "new_shorts": 44,
+  "new_required_nonempty_files": 598,
+  "new_visual_rows": 3840,
+  "related_shorts_per_cycle": 7,
+  "standalone_shorts_per_cycle": 15,
+  "all_package_structural_audits_pass": true,
+  "zip_test": "PASS",
+  "master_entries": 9667,
+  "master_bytes": 11007990,
+  "master_sha256": "d8fc5f263ef063c61e6e221e7f4239cfeaaf4977100077148a13b04e4c05e2ac",
+  "legacy_failures_preserved": 2,
+  "complete_two_year_library": false,
+  "open_gates": [
+    "channel duplicate clearance",
+    "independent specialist sign-off",
+    "rendered thumbnails",
+    "recorded narration",
+    "licensed footage",
+    "final video/audio QC",
+    "24 missing Short schedule slots"
+  ]
+}

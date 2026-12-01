@@ -1,0 +1,39 @@
+1
+00:00:00,000 --> 00:00:06,000
+Cold honey crawls from a spoon; warm honey pours more easily.
+
+2
+00:00:06,000 --> 00:00:12,000
+The reason is viscosity, a liquid’s resistance to flow.
+
+3
+00:00:12,000 --> 00:00:18,000
+Honey contains concentrated sugars and relatively little water.
+
+4
+00:00:18,000 --> 00:00:24,000
+As temperature rises, its molecules move and rearrange more readily.
+
+5
+00:00:24,000 --> 00:00:30,000
+For many honeys, viscosity falls as temperature increases.
+
+6
+00:00:30,000 --> 00:00:36,000
+But honey is not one perfectly identical material.
+
+7
+00:00:36,000 --> 00:00:42,000
+Water content, floral source, crystals, and measurement conditions all matter.
+
+8
+00:00:42,000 --> 00:00:48,000
+That is why two jars can flow differently at the same temperature.
+
+9
+00:00:48,000 --> 00:00:54,000
+Heating changes flow, but excessive heat can damage honey’s quality.
+
+10
+00:00:54,000 --> 00:01:00,000
+A slow stream is not a mystery; it is molecular motion made visible.

@@ -1,0 +1,39 @@
+1
+00:00:00,000 --> 00:00:06,000
+A thin tube in a refrigerator can control the whole cooling cycle.
+
+2
+00:00:06,000 --> 00:00:12,000
+Here is the question: What Does the Refrigerator Expansion Tube Actually Do?
+
+3
+00:00:12,000 --> 00:00:18,000
+The capillary tube meters liquid refrigerant from the high-pressure condenser side to the low-pressure evaporator side. The pressure drop changes the refrigerant condition, allowing part of it to flash and the mixture to enter the evaporator cold.
+
+4
+00:00:18,000 --> 00:00:24,000
+The next step in the mechanism is what makes the effect possible: It is a pressure-control device, not a device that creates cold by friction or suction.
+
+5
+00:00:24,000 --> 00:00:30,000
+In a close-up, the key evidence is the physical path itself, not an invented visual effect.
+
+6
+00:00:30,000 --> 00:00:36,000
+The important limit is that the outcome changes with real-world conditions and design.
+
+7
+00:00:36,000 --> 00:00:42,000
+Do not confuse the visible result with the underlying cause: A small restriction helps set the conditions for evaporation.
+
+8
+00:00:42,000 --> 00:00:48,000
+A labelled diagram can make the hidden process visible, but it must remain an explanatory model.
+
+9
+00:00:48,000 --> 00:00:54,000
+The broader lesson is that the capillary tube meters liquid refrigerant from the high-pressure condenser side to the low-pressure evaporator side.
+
+10
+00:00:54,000 --> 00:01:00,000
+Remember the distinction: A small restriction helps set the conditions for evaporation.

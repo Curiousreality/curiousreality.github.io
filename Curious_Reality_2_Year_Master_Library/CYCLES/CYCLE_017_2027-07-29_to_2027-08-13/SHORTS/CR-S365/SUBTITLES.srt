@@ -1,0 +1,39 @@
+1
+00:00:00,000 --> 00:00:06,000
+What Makes a Satellite Geostationary — the surprising part is easier to miss than it looks.
+
+2
+00:00:06,000 --> 00:00:12,000
+The key mechanism is Its orbit matches Earth’s rotation while remaining circular and equatorial..
+
+3
+00:00:12,000 --> 00:00:18,000
+Geostationary orbit is above the equator.
+
+4
+00:00:18,000 --> 00:00:24,000
+Its period matches Earth’s rotation relative to distant stars.
+
+5
+00:00:24,000 --> 00:00:30,000
+A geostationary satellite appears above nearly the same longitude.
+
+6
+00:00:30,000 --> 00:00:36,000
+It is more specific than the idea that A geostationary satellite is motionless in space..
+
+7
+00:00:36,000 --> 00:00:42,000
+Inclined or elliptical geosynchronous orbits are not perfectly fixed in the sky.
+
+8
+00:00:42,000 --> 00:00:48,000
+When the relevant condition changes, the result can change too.
+
+9
+00:00:48,000 --> 00:00:54,000
+That is why researchers separate the mechanism from the conditions under which it was measured.
+
+10
+00:00:54,000 --> 00:01:00,000
+Once you see Its orbit matches Earth’s rotation while remaining circular and equatorial., the original question makes much more sense.

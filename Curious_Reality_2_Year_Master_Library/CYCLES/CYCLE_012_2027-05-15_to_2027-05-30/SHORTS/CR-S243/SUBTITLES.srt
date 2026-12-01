@@ -1,0 +1,39 @@
+1
+00:00:00,000 --> 00:00:06,000
+A hovering hummingbird does not flap like a simple fan.
+
+2
+00:00:06,000 --> 00:00:12,000
+Its wings sweep forward and backward through a broad path.
+
+3
+00:00:12,000 --> 00:00:18,000
+Viewed from the side, the tip traces a looping pattern.
+
+4
+00:00:18,000 --> 00:00:24,000
+The wing also rotates as it reverses direction.
+
+5
+00:00:24,000 --> 00:00:30,000
+That changes its angle to the air on each half-stroke.
+
+6
+00:00:30,000 --> 00:00:36,000
+The movement helps generate useful force in both directions.
+
+7
+00:00:36,000 --> 00:00:42,000
+The path is three-dimensional, not a flat drawing.
+
+8
+00:00:42,000 --> 00:00:48,000
+High-speed cameras reveal details the eye cannot follow.
+
+9
+00:00:48,000 --> 00:00:54,000
+Different species and flight tasks can change the pattern.
+
+10
+00:00:54,000 --> 00:01:00,000
+The figure-eight is a clue to a much more complex wingbeat.

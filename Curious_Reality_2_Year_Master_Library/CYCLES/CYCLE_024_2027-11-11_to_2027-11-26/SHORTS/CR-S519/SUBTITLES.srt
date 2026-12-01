@@ -1,0 +1,39 @@
+1
+00:00:00,000 --> 00:00:06,000
+Someone beside you may hear your music even when you are wearing headphones.
+
+2
+00:00:06,000 --> 00:00:12,000
+Here is the question: Why Do Headphones Leak Sound?
+
+3
+00:00:12,000 --> 00:00:18,000
+Sound escapes through openings, vents or gaps between the ear cup and head. Open-back headphones intentionally allow air and sound through; poor fit can also create leakage in closed designs.
+
+4
+00:00:18,000 --> 00:00:24,000
+The next step in the mechanism is what makes the effect possible: Leakage depends on headphone construction, volume, fit and frequency.
+
+5
+00:00:24,000 --> 00:00:30,000
+In a close-up, the key evidence is the physical path itself, not an invented visual effect.
+
+6
+00:00:30,000 --> 00:00:36,000
+The important limit is that the outcome changes with real-world conditions and design.
+
+7
+00:00:36,000 --> 00:00:42,000
+Do not confuse the visible result with the underlying cause: A headphone is not automatically a sealed acoustic box.
+
+8
+00:00:42,000 --> 00:00:48,000
+A labelled diagram can make the hidden process visible, but it must remain an explanatory model.
+
+9
+00:00:48,000 --> 00:00:54,000
+The broader lesson is that sound escapes through openings, vents or gaps between the ear cup and head.
+
+10
+00:00:54,000 --> 00:01:00,000
+Remember the distinction: A headphone is not automatically a sealed acoustic box.

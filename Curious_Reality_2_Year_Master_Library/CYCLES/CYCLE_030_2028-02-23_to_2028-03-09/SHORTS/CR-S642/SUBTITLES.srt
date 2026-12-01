@@ -1,0 +1,39 @@
+1
+00:00:00,000 --> 00:00:06,000
+A metal plate responds strongly to some driving frequencies and weakly to others.
+
+2
+00:00:06,000 --> 00:00:12,000
+Its shape, material, size, thickness and support determine its natural modes.
+
+3
+00:00:12,000 --> 00:00:18,000
+Resonance occurs when the drive couples effectively to one of those modes.
+
+4
+00:00:18,000 --> 00:00:24,000
+At a suitable frequency, energy builds a stable spatial pattern of motion.
+
+5
+00:00:24,000 --> 00:00:30,000
+Resonance and plate-mode demonstrations show selected frequencies produce visible figures.
+
+6
+00:00:30,000 --> 00:00:36,000
+Different plates and support conditions have different resonant frequencies.
+
+7
+00:00:36,000 --> 00:00:42,000
+A careful comparison keeps the setup and its limits visible: Different plates and support conditions have different resonant frequencies.
+
+8
+00:00:42,000 --> 00:00:48,000
+An object has its own ways of moving.
+
+9
+00:00:48,000 --> 00:00:54,000
+A real experimental setup with clear labels
+
+10
+00:00:54,000 --> 00:01:00,000
+The plate returning to rest

@@ -1,0 +1,39 @@
+1
+00:00:00,000 --> 00:00:06,000
+A phone can locate a finger without photographing it.
+
+2
+00:00:06,000 --> 00:00:12,000
+Projected-capacitive panels measure changes in electrical coupling.
+
+3
+00:00:12,000 --> 00:00:18,000
+The sensor is a grid of conductive electrodes.
+
+4
+00:00:18,000 --> 00:00:24,000
+The controller scans that grid and reads tiny signals.
+
+5
+00:00:24,000 --> 00:00:30,000
+It calculates the likely X and Y contact positions.
+
+6
+00:00:30,000 --> 00:00:36,000
+There is no need to capture an image of the fingertip.
+
+7
+00:00:36,000 --> 00:00:42,000
+Optical touchscreens exist, but they use different technologies.
+
+8
+00:00:42,000 --> 00:00:48,000
+Do not confuse a capacitive sensor with a camera-based frame.
+
+9
+00:00:48,000 --> 00:00:54,000
+The hidden measurement is electrical, not visual.
+
+10
+00:00:54,000 --> 00:01:00,000
+A touchscreen can sense a touch without seeing it.

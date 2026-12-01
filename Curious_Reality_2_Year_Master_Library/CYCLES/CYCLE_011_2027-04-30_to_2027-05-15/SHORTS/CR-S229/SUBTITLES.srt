@@ -1,0 +1,39 @@
+1
+00:00:00,000 --> 00:00:06,000
+A dragonfly has two huge eyes that dominate its head.
+
+2
+00:00:06,000 --> 00:00:12,000
+Each is a compound eye made of many visual units called ommatidia.
+
+3
+00:00:12,000 --> 00:00:18,000
+Together, they provide a wide field of view.
+
+4
+00:00:18,000 --> 00:00:24,000
+Dragonflies also have three small simple eyes called ocelli.
+
+5
+00:00:24,000 --> 00:00:30,000
+The compound eyes help detect patterns and movement.
+
+6
+00:00:30,000 --> 00:00:36,000
+The ocelli contribute to sensing light and orientation.
+
+7
+00:00:36,000 --> 00:00:42,000
+The exact visual capabilities vary with species and eye structure.
+
+8
+00:00:42,000 --> 00:00:48,000
+It is not the same as having thousands of human-style cameras.
+
+9
+00:00:48,000 --> 00:00:54,000
+The nervous system processes information from many visual units.
+
+10
+00:00:54,000 --> 00:01:00,000
+Those eyes help make a fast aerial hunter possible.

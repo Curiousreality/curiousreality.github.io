@@ -1,0 +1,39 @@
+1
+00:00:00,000 --> 00:00:06,000
+An explosive eruption can fragment magma into ash. Channel geometry changes the flow path.
+
+2
+00:00:06,000 --> 00:00:12,000
+Gas expands rapidly as pressure falls. Channel geometry changes the flow path.
+
+3
+00:00:12,000 --> 00:00:18,000
+The fragments are carried upward by hot gas. Channel geometry changes the flow path.
+
+4
+00:00:18,000 --> 00:00:24,000
+The mixture can rise as a buoyant plume. Channel geometry changes the flow path.
+
+5
+00:00:24,000 --> 00:00:30,000
+Convection entrains surrounding air. Channel geometry changes the flow path.
+
+6
+00:00:30,000 --> 00:00:36,000
+The column height depends on eruption rate and atmosphere. Channel geometry changes the flow path.
+
+7
+00:00:36,000 --> 00:00:42,000
+Wind can bend the plume. Channel geometry changes the flow path.
+
+8
+00:00:42,000 --> 00:00:48,000
+Ash can travel far downwind. Channel geometry changes the flow path.
+
+9
+00:00:48,000 --> 00:00:54,000
+A tall column is a coupled gas-particle flow. Channel geometry changes the flow path.
+
+10
+00:00:54,000 --> 00:01:00,000
+It is more than smoke from a vent. Channel geometry changes the flow path.

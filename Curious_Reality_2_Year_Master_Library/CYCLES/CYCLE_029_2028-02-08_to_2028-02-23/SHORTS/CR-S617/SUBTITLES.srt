@@ -1,0 +1,39 @@
+1
+00:00:00,000 --> 00:00:06,000
+A moving slope of sand can produce a low musical boom, but only some dunes do it.
+
+2
+00:00:06,000 --> 00:00:12,000
+The sound begins during a flowing avalanche, not from wind whistling over the ridge.
+
+3
+00:00:12,000 --> 00:00:18,000
+Some experiments link the tone to partial synchronization among moving grains.
+
+4
+00:00:18,000 --> 00:00:24,000
+Grains slide and collide in a thin moving layer; their interactions can create a coherent acoustic signal.
+
+5
+00:00:24,000 --> 00:00:30,000
+Field and laboratory work connect the emitted frequency to relative grain motion.
+
+6
+00:00:30,000 --> 00:00:36,000
+The exact mechanism and conditions vary among sand deposits; not every dune produces a sustained tone.
+
+7
+00:00:36,000 --> 00:00:42,000
+A careful comparison keeps the setup and its limits visible: The exact mechanism and conditions vary among sand deposits; not every dune produces a sustained tone.
+
+8
+00:00:42,000 --> 00:00:48,000
+A landscape-scale sound can emerge from countless local grain interactions.
+
+9
+00:00:48,000 --> 00:00:54,000
+A wide field recording location
+
+10
+00:00:54,000 --> 00:01:00,000
+The dune surface after the flow stops

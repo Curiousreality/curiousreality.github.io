@@ -1,0 +1,39 @@
+1
+00:00:00,000 --> 00:00:06,000
+A water sample from the surface may tell you little about the bottom.
+
+2
+00:00:06,000 --> 00:00:12,000
+Deep water can receive minerals and gases from groundwater.
+
+3
+00:00:12,000 --> 00:00:18,000
+Surface water exchanges gases with the atmosphere.
+
+4
+00:00:18,000 --> 00:00:24,000
+Microbes can consume oxygen at depth.
+
+5
+00:00:24,000 --> 00:00:30,000
+Temperature and density differences can slow mixing.
+
+6
+00:00:30,000 --> 00:00:36,000
+Together, these processes create vertical chemical gradients.
+
+7
+00:00:36,000 --> 00:00:42,000
+The gradient can change from one season or year to another.
+
+8
+00:00:42,000 --> 00:00:48,000
+Researchers measure many depths to map the profile.
+
+9
+00:00:48,000 --> 00:00:54,000
+A single sample cannot represent the entire lake.
+
+10
+00:00:54,000 --> 00:01:00,000
+Depth is not just a location; it can be a different chemical environment.

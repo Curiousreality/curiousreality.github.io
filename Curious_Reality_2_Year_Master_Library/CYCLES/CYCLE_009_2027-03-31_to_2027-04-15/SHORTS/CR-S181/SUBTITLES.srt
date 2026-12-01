@@ -1,0 +1,39 @@
+1
+00:00:00,000 --> 00:00:06,000
+An underwater river does not need a river of ordinary seawater.
+
+2
+00:00:06,000 --> 00:00:12,000
+A concentrated brine can be denser than the water around it.
+
+3
+00:00:12,000 --> 00:00:18,000
+When it emerges from the seafloor, gravity pulls it along the bottom.
+
+4
+00:00:18,000 --> 00:00:24,000
+The flow follows channels and low spots.
+
+5
+00:00:24,000 --> 00:00:30,000
+If it reaches a depression, it can accumulate into a pool.
+
+6
+00:00:30,000 --> 00:00:36,000
+NOAA expeditions have documented brine channels and ponds in the Gulf of Mexico.
+
+7
+00:00:36,000 --> 00:00:42,000
+The water can behave like a submerged river entering a lake.
+
+8
+00:00:42,000 --> 00:00:48,000
+Its shape depends on the seafloor terrain and the supply of brine.
+
+9
+00:00:48,000 --> 00:00:54,000
+This is a real fluid flow, not a metaphor for a current.
+
+10
+00:00:54,000 --> 00:01:00,000
+The ocean floor can have its own rivers made of salt-rich water.

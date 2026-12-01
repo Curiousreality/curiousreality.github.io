@@ -1,0 +1,39 @@
+1
+00:00:00,000 --> 00:00:06,000
+A hummingbird cannot feed continuously through the night.
+
+2
+00:00:06,000 --> 00:00:12,000
+Its body still needs energy to stay warm.
+
+3
+00:00:12,000 --> 00:00:18,000
+Torpor reduces this demand by allowing metabolism and body temperature to fall.
+
+4
+00:00:18,000 --> 00:00:24,000
+Research in migrating hummingbirds links torpor use to available fat reserves.
+
+5
+00:00:24,000 --> 00:00:30,000
+Birds can enter torpor when energy stores are below a threshold.
+
+6
+00:00:30,000 --> 00:00:36,000
+The duration changes with initial reserves and the cost of rewarming.
+
+7
+00:00:36,000 --> 00:00:42,000
+Torpor is not a simple on-off switch for every hummingbird.
+
+8
+00:00:42,000 --> 00:00:48,000
+It trades energy savings against physiological and ecological risks.
+
+9
+00:00:48,000 --> 00:00:54,000
+This helps explain how a small bird survives long nights.
+
+10
+00:00:54,000 --> 00:01:00,000
+The bird saves energy when it cannot earn more.

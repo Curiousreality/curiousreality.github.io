@@ -1,0 +1,39 @@
+1
+00:00:00,000 --> 00:00:06,000
+Fine ash grains can remain suspended in rising air. Fine ash can remain suspended in turbulence.
+
+2
+00:00:06,000 --> 00:00:12,000
+Their fall speed depends on size and density. Fine ash can remain suspended in turbulence.
+
+3
+00:00:12,000 --> 00:00:18,000
+Turbulent updrafts can keep them aloft. Fine ash can remain suspended in turbulence.
+
+4
+00:00:18,000 --> 00:00:24,000
+Aggregation changes their effective size. Fine ash can remain suspended in turbulence.
+
+5
+00:00:24,000 --> 00:00:30,000
+Humidity can help particles stick together. Fine ash can remain suspended in turbulence.
+
+6
+00:00:30,000 --> 00:00:36,000
+Charged interactions may also influence clustering. Fine ash can remain suspended in turbulence.
+
+7
+00:00:36,000 --> 00:00:42,000
+The plume moves ash over long distances. Fine ash can remain suspended in turbulence.
+
+8
+00:00:42,000 --> 00:00:48,000
+Not all particles travel equally far. Fine ash can remain suspended in turbulence.
+
+9
+00:00:48,000 --> 00:00:54,000
+Particle physics shapes ash fall. Fine ash can remain suspended in turbulence.
+
+10
+00:00:54,000 --> 00:01:00,000
+The cloud is sorting material as it moves. Fine ash can remain suspended in turbulence.

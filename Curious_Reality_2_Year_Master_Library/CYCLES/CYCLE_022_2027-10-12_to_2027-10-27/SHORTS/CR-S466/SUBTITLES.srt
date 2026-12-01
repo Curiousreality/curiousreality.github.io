@@ -1,0 +1,39 @@
+1
+00:00:00,000 --> 00:00:06,000
+A glacier can move at different speeds from top to bottom.
+
+2
+00:00:06,000 --> 00:00:12,000
+Why is the surface often faster?
+
+3
+00:00:12,000 --> 00:00:18,000
+Ice near the base is slowed by friction against the ground.
+
+4
+00:00:18,000 --> 00:00:24,000
+The base contacts rock or sediment directly.
+
+5
+00:00:24,000 --> 00:00:30,000
+Ice higher up experiences less direct drag from the bed.
+
+6
+00:00:30,000 --> 00:00:36,000
+The velocity profile changes with slope, thickness and bed condition.
+
+7
+00:00:36,000 --> 00:00:42,000
+Valley walls can also slow the glacier near its margins.
+
+8
+00:00:42,000 --> 00:00:48,000
+Not every glacier has the same speed profile, but basal friction is a key control.
+
+9
+00:00:48,000 --> 00:00:54,000
+A glacier is a deforming mass with a velocity profile, not a rigid block.
+
+10
+00:00:54,000 --> 00:01:00,000
+Vertical glacier cross-section with a smooth velocity gradient and friction at the bed. The key is the mechanism, not a dramatic shortcut.

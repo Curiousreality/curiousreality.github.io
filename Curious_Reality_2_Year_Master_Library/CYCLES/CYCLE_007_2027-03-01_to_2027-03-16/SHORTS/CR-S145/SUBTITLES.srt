@@ -1,0 +1,39 @@
+1
+00:00:00,000 --> 00:00:06,000
+Not every lightning channel begins in the cloud and moves down.
+
+2
+00:00:06,000 --> 00:00:12,000
+Very tall structures can sometimes launch upward lightning.
+
+3
+00:00:12,000 --> 00:00:18,000
+A strong electric field can cause an upward leader to develop from the structure.
+
+4
+00:00:18,000 --> 00:00:24,000
+In some cases, the process is triggered by a nearby lightning flash.
+
+5
+00:00:24,000 --> 00:00:30,000
+Towers and other tall objects can therefore be part of an upward-initiated discharge.
+
+6
+00:00:30,000 --> 00:00:36,000
+This is different from the common natural negative stepped leader moving downward.
+
+7
+00:00:36,000 --> 00:00:42,000
+The word upward describes where the channel begins and how it develops.
+
+8
+00:00:42,000 --> 00:00:48,000
+It does not mean the storm is harmless.
+
+9
+00:00:48,000 --> 00:00:54,000
+Scientists study these events using instrumented towers and lightning mapping.
+
+10
+00:00:54,000 --> 00:01:00,000
+Lightning can be initiated from more than one end of the system.

@@ -1,0 +1,39 @@
+1
+00:00:00,000 --> 00:00:06,000
+Some ultrasound systems estimate tissue stiffness.
+
+2
+00:00:06,000 --> 00:00:12,000
+One method tracks how tissue moves after a gentle mechanical push or shear wave.
+
+3
+00:00:12,000 --> 00:00:18,000
+Stiffer and softer regions respond differently.
+
+4
+00:00:18,000 --> 00:00:24,000
+The scanner measures displacement or wave speed.
+
+5
+00:00:24,000 --> 00:00:30,000
+It converts that response into a stiffness-related map.
+
+6
+00:00:30,000 --> 00:00:36,000
+The map is not a direct hand test.
+
+7
+00:00:36,000 --> 00:00:42,000
+Different elastography methods use different physical models.
+
+8
+00:00:42,000 --> 00:00:48,000
+Quality depends on technique and tissue conditions.
+
+9
+00:00:48,000 --> 00:00:54,000
+It adds information beyond ordinary grayscale imaging.
+
+10
+00:00:54,000 --> 00:01:00,000
+The machine estimates mechanical response from how tissue moves.

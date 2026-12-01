@@ -1,0 +1,39 @@
+1
+00:00:00,000 --> 00:00:06,000
+Look near the tip of many dragonfly wings.
+
+2
+00:00:06,000 --> 00:00:12,000
+You may see a small dark patch.
+
+3
+00:00:12,000 --> 00:00:18,000
+It is called the pterostigma.
+
+4
+00:00:18,000 --> 00:00:24,000
+It is a thickened, heavier cell in the wing.
+
+5
+00:00:24,000 --> 00:00:30,000
+Its position near the tip changes how mass is distributed.
+
+6
+00:00:30,000 --> 00:00:36,000
+Research suggests it can passively influence wing pitch.
+
+7
+00:00:36,000 --> 00:00:42,000
+It may also affect flight speed conditions during gliding.
+
+8
+00:00:42,000 --> 00:00:48,000
+It is not a motor or a decorative marking.
+
+9
+00:00:48,000 --> 00:00:54,000
+Its effect depends on wing structure and placement.
+
+10
+00:00:54,000 --> 00:01:00,000
+A small patch can be part of a much larger aerodynamic system.

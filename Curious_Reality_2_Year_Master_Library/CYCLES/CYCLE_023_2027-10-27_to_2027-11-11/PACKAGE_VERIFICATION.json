@@ -1,0 +1,17 @@
+{
+  "cycle": 23,
+  "packages": 23,
+  "long_form": 1,
+  "shorts": 22,
+  "files_per_package": 13,
+  "required_files": 299,
+  "long_visual_rows": 600,
+  "short_visual_rows_each": 60,
+  "total_visual_rows": 1920,
+  "placeholder_files": 0,
+  "empty_required_files": 0,
+  "written_package_status": "COMPLETE_DRAFT",
+  "independent_review": "PENDING",
+  "channel_duplicate_review": "PENDING",
+  "render_review": "PENDING"
+}

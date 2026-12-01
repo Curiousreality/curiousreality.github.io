@@ -1,0 +1,39 @@
+1
+00:00:00,000 --> 00:00:06,000
+Distance is only one factor in network delay.
+
+2
+00:00:06,000 --> 00:00:12,000
+Packets can wait in queues when links are busy.
+
+3
+00:00:12,000 --> 00:00:18,000
+A router may process traffic through several devices and buffers.
+
+4
+00:00:18,000 --> 00:00:24,000
+Congestion increases waiting time.
+
+5
+00:00:24,000 --> 00:00:30,000
+Propagation delay depends on the physical medium and distance.
+
+6
+00:00:30,000 --> 00:00:36,000
+Packet loss can trigger retransmissions in reliable transports.
+
+7
+00:00:36,000 --> 00:00:42,000
+A route with fewer hops can still be slower.
+
+8
+00:00:42,000 --> 00:00:48,000
+Capacity and interconnection quality matter too.
+
+9
+00:00:48,000 --> 00:00:54,000
+Routing policies do not guarantee the lowest latency.
+
+10
+00:00:54,000 --> 00:01:00,000
+Internet performance depends on more than map distance.

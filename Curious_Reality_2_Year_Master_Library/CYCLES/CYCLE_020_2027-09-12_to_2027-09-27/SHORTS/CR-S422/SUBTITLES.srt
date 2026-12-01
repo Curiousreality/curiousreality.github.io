@@ -1,0 +1,39 @@
+1
+00:00:00,000 --> 00:00:06,000
+The internet is operated by many independent organisations.
+
+2
+00:00:06,000 --> 00:00:12,000
+An Autonomous System is a network under a common routing administration.
+
+3
+00:00:12,000 --> 00:00:18,000
+Large providers, universities and enterprises may operate ASes.
+
+4
+00:00:18,000 --> 00:00:24,000
+Each AS can use internal routing inside its own network.
+
+5
+00:00:24,000 --> 00:00:30,000
+BGP exchanges reachability between different ASes.
+
+6
+00:00:30,000 --> 00:00:36,000
+AS numbers help identify those routing domains.
+
+7
+00:00:36,000 --> 00:00:42,000
+An AS_PATH records the sequence of ASes a route traverses.
+
+8
+00:00:42,000 --> 00:00:48,000
+That information helps detect loops and support policy.
+
+9
+00:00:48,000 --> 00:00:54,000
+The networks cooperate without surrendering all control.
+
+10
+00:00:54,000 --> 00:01:00,000
+Autonomous Systems are the administrative building blocks of global routing.

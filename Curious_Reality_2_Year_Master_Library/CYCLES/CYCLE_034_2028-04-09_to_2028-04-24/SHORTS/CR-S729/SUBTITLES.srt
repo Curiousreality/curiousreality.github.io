@@ -1,0 +1,39 @@
+1
+00:00:00,000 --> 00:00:06,000
+The root and shoot read the same gravity direction. The same hormone can affect tissues differently.
+
+2
+00:00:06,000 --> 00:00:12,000
+Yet they often curve in opposite directions. The same hormone can affect tissues differently.
+
+3
+00:00:12,000 --> 00:00:18,000
+Both use specialised gravity-sensing cells. The same hormone can affect tissues differently.
+
+4
+00:00:18,000 --> 00:00:24,000
+Both can redistribute the hormone auxin. The same hormone can affect tissues differently.
+
+5
+00:00:24,000 --> 00:00:30,000
+But their growth responses differ. The same hormone can affect tissues differently.
+
+6
+00:00:30,000 --> 00:00:36,000
+In many roots, more auxin slows lower-side elongation. The same hormone can affect tissues differently.
+
+7
+00:00:36,000 --> 00:00:42,000
+In many shoots, auxin promotes lower-side elongation. The same hormone can affect tissues differently.
+
+8
+00:00:42,000 --> 00:00:48,000
+The two organs bend in opposite directions. The same hormone can affect tissues differently.
+
+9
+00:00:48,000 --> 00:00:54,000
+This is tissue-specific hormone response. The same hormone can affect tissues differently.
+
+10
+00:00:54,000 --> 00:01:00,000
+One signal can produce different outcomes. The same hormone can affect tissues differently.

@@ -1,0 +1,39 @@
+1
+00:00:00,000 --> 00:00:06,000
+An IP address identifies a network-layer destination for a packet.
+
+2
+00:00:06,000 --> 00:00:12,000
+Your app may start with a human-readable domain name.
+
+3
+00:00:12,000 --> 00:00:18,000
+DNS can resolve that name to an IP address.
+
+4
+00:00:18,000 --> 00:00:24,000
+The packet then carries source and destination IP information.
+
+5
+00:00:24,000 --> 00:00:30,000
+Routers examine the destination address to choose a next hop.
+
+6
+00:00:30,000 --> 00:00:36,000
+The address does not specify every cable on the journey.
+
+7
+00:00:36,000 --> 00:00:42,000
+It tells the network what destination prefix to reach.
+
+8
+00:00:42,000 --> 00:00:48,000
+Routing tables map prefixes to forwarding choices.
+
+9
+00:00:48,000 --> 00:00:54,000
+The packet moves through a chain of local decisions.
+
+10
+00:00:54,000 --> 00:01:00,000
+An IP address is a destination label, not a route map.

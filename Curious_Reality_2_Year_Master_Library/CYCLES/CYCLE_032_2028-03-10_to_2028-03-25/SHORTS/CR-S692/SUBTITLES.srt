@@ -1,0 +1,39 @@
+1
+00:00:00,000 --> 00:00:06,000
+Higher frequency means a shorter sound wavelength.
+
+2
+00:00:06,000 --> 00:00:12,000
+Shorter wavelengths can help resolve smaller structures.
+
+3
+00:00:12,000 --> 00:00:18,000
+But higher-frequency sound is attenuated more quickly in tissue.
+
+4
+00:00:18,000 --> 00:00:24,000
+That limits how deep it can reach.
+
+5
+00:00:24,000 --> 00:00:30,000
+Lower-frequency probes travel deeper.
+
+6
+00:00:30,000 --> 00:00:36,000
+They often sacrifice some fine detail.
+
+7
+00:00:36,000 --> 00:00:42,000
+A superficial structure may use a high-frequency linear probe.
+
+8
+00:00:42,000 --> 00:00:48,000
+A deep abdominal view may need a lower frequency.
+
+9
+00:00:48,000 --> 00:00:54,000
+Probe selection depends on both target size and depth.
+
+10
+00:00:54,000 --> 00:01:00,000
+Resolution and penetration pull in opposite directions.

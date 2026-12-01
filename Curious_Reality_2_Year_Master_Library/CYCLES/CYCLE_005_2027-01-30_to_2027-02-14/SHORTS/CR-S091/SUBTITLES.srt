@@ -1,0 +1,39 @@
+1
+00:00:00,000 --> 00:00:06,000
+A desert dune looks permanent, but its grains are constantly moving.
+
+2
+00:00:06,000 --> 00:00:12,000
+Wind pushes sand across the gentle upwind slope.
+
+3
+00:00:12,000 --> 00:00:18,000
+Many sand-sized grains travel in short hops called saltation.
+
+4
+00:00:18,000 --> 00:00:24,000
+Other grains roll or creep after being struck.
+
+5
+00:00:24,000 --> 00:00:30,000
+Sand accumulates near the dune crest.
+
+6
+00:00:30,000 --> 00:00:36,000
+When the lee slope becomes too steep, grains avalanche down its slip face.
+
+7
+00:00:36,000 --> 00:00:42,000
+Each small avalanche rebuilds the steep downwind side.
+
+8
+00:00:42,000 --> 00:00:48,000
+Grain by grain, the dune shifts with the prevailing wind.
+
+9
+00:00:48,000 --> 00:00:54,000
+The dune is not sliding as one solid object.
+
+10
+00:00:54,000 --> 00:01:00,000
+Its shape migrates because countless individual grains are transported and redeposited.

@@ -1,0 +1,39 @@
+1
+00:00:00,000 --> 00:00:06,000
+A large thunderstorm can produce more than one kind of upper-atmospheric flash.
+
+2
+00:00:06,000 --> 00:00:12,000
+A powerful lightning stroke may be followed by a sprite.
+
+3
+00:00:12,000 --> 00:00:18,000
+An electromagnetic pulse can trigger an elve.
+
+4
+00:00:18,000 --> 00:00:24,000
+Some storm tops can launch blue jets or gigantic jets.
+
+5
+00:00:24,000 --> 00:00:30,000
+But these events do not always appear together.
+
+6
+00:00:30,000 --> 00:00:36,000
+Each needs particular electrical and atmospheric conditions.
+
+7
+00:00:36,000 --> 00:00:42,000
+Their timing and altitude can overlap in complicated ways.
+
+8
+00:00:42,000 --> 00:00:48,000
+Researchers classify every event from its measured signature.
+
+9
+00:00:48,000 --> 00:00:54,000
+A single storm can have a rich electrical story above the cloud.
+
+10
+00:00:54,000 --> 00:01:00,000
+But one photograph rarely captures the whole sequence.

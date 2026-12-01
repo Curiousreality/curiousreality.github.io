@@ -1,0 +1,39 @@
+1
+00:00:00,000 --> 00:00:06,000
+Does Charging to 100 Percent Always Damage a Battery — the surprising part is easier to miss than it looks.
+
+2
+00:00:06,000 --> 00:00:12,000
+The key mechanism is voltage and state-of-charge dependent degradation.
+
+3
+00:00:12,000 --> 00:00:18,000
+High state of charge can accelerate some degradation pathways in certain chemistries.
+
+4
+00:00:18,000 --> 00:00:24,000
+The effect depends on cathode chemistry, voltage limits and time held at that state.
+
+5
+00:00:24,000 --> 00:00:30,000
+Product makers choose a control strategy for a specific cell and device.
+
+6
+00:00:30,000 --> 00:00:36,000
+It is more specific than the idea that a universal exact charging percentage for all devices.
+
+7
+00:00:36,000 --> 00:00:42,000
+There is no single percentage rule that fits every battery.
+
+8
+00:00:42,000 --> 00:00:48,000
+When the relevant condition changes, the result can change too.
+
+9
+00:00:48,000 --> 00:00:54,000
+That is why researchers separate the mechanism from the conditions under which it was measured.
+
+10
+00:00:54,000 --> 00:01:00,000
+Once you see voltage and state-of-charge dependent degradation, the original question makes much more sense.

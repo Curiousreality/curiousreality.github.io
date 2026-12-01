@@ -1,0 +1,39 @@
+1
+00:00:00,000 --> 00:00:06,000
+It feels as though every point on the screen can be touched.
+
+2
+00:00:06,000 --> 00:00:12,000
+But projected-capacitive panels usually use an electrode grid.
+
+3
+00:00:12,000 --> 00:00:18,000
+The sensor has crossing lines, not one switch per pixel.
+
+4
+00:00:18,000 --> 00:00:24,000
+The controller samples electrical changes at grid intersections.
+
+5
+00:00:24,000 --> 00:00:30,000
+Several neighbouring readings form a contact pattern.
+
+6
+00:00:30,000 --> 00:00:36,000
+An algorithm estimates the centre of that pattern.
+
+7
+00:00:36,000 --> 00:00:42,000
+That estimate can fall between physical electrode crossings.
+
+8
+00:00:42,000 --> 00:00:48,000
+The display pixel grid is a separate system.
+
+9
+00:00:48,000 --> 00:00:54,000
+The two layers are aligned through coordinate mapping.
+
+10
+00:00:54,000 --> 00:01:00,000
+A smooth touch surface can come from a discrete sensor matrix.

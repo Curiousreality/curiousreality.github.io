@@ -1,0 +1,39 @@
+1
+00:00:00,000 --> 00:00:06,000
+A glacier’s motion can be measured even when the change is too slow to see.
+
+2
+00:00:06,000 --> 00:00:12,000
+How can scientists track ice movement?
+
+3
+00:00:12,000 --> 00:00:18,000
+They compare the positions of stakes, surface features or satellite images over a known time interval.
+
+4
+00:00:18,000 --> 00:00:24,000
+GPS stakes record surface position at repeated times.
+
+5
+00:00:24,000 --> 00:00:30,000
+Satellite feature tracking compares identifiable surface patterns.
+
+6
+00:00:30,000 --> 00:00:36,000
+Radar can measure movement through clouds and during polar darkness.
+
+7
+00:00:36,000 --> 00:00:42,000
+The result is a velocity map tied to a time interval and location.
+
+8
+00:00:42,000 --> 00:00:48,000
+A single image cannot provide speed without a second position and an elapsed time.
+
+9
+00:00:48,000 --> 00:00:54,000
+Glacier speed is measured from displacement over time, not guessed from appearance.
+
+10
+00:00:54,000 --> 00:01:00,000
+Glaciologist installing GPS stake and satellite radar displacement map with arrows and scale. The key is the mechanism, not a dramatic shortcut.

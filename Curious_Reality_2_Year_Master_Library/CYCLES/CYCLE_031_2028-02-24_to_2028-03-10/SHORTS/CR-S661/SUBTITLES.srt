@@ -1,0 +1,39 @@
+1
+00:00:00,000 --> 00:00:06,000
+The loud knocking inside an MRI is not the magnet growling.
+
+2
+00:00:06,000 --> 00:00:12,000
+Rapidly switched gradient fields create changing forces in the scanner structure.
+
+3
+00:00:12,000 --> 00:00:18,000
+Those forces make coils and nearby components vibrate.
+
+4
+00:00:18,000 --> 00:00:24,000
+The vibration pushes air and becomes the sound you hear.
+
+5
+00:00:24,000 --> 00:00:30,000
+Different pulse sequences switch gradients in different patterns.
+
+6
+00:00:30,000 --> 00:00:36,000
+That is why the noise can change from knocking to buzzing.
+
+7
+00:00:36,000 --> 00:00:42,000
+The scanner is not using sound to make the image.
+
+8
+00:00:42,000 --> 00:00:48,000
+The sound is a mechanical side effect of spatial encoding.
+
+9
+00:00:48,000 --> 00:00:54,000
+Hearing protection is commonly used because the acoustic level can be high.
+
+10
+00:00:54,000 --> 00:01:00,000
+The image is built from radio signals; the noise comes from vibrating hardware.

@@ -1,0 +1,39 @@
+1
+00:00:00,000 --> 00:00:06,000
+Shake a container of mixed nuts and a large Brazil nut often rises to the top.
+
+2
+00:00:06,000 --> 00:00:12,000
+It seems to defy gravity.
+
+3
+00:00:12,000 --> 00:00:18,000
+But the mixture is not a simple liquid.
+
+4
+00:00:18,000 --> 00:00:24,000
+Small particles can fall into gaps opened beneath a larger object.
+
+5
+00:00:24,000 --> 00:00:30,000
+This is often called percolation or void filling.
+
+6
+00:00:30,000 --> 00:00:36,000
+Vibrations can also drive circulation inside the container.
+
+7
+00:00:36,000 --> 00:00:42,000
+The upward flow can carry large particles toward the surface.
+
+8
+00:00:42,000 --> 00:00:48,000
+Air movement through fine grains may matter in some experiments too.
+
+9
+00:00:48,000 --> 00:00:54,000
+Different mixtures and shaking conditions can favour different mechanisms.
+
+10
+00:00:54,000 --> 00:01:00,000
+The Brazil-nut effect is real, but it does not have one universal explanation.

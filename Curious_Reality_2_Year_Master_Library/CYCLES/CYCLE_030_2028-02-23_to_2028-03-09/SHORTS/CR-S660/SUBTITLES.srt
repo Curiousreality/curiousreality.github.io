@@ -1,0 +1,39 @@
+1
+00:00:00,000 --> 00:00:06,000
+A pattern of sand lines can reveal a hidden vibration mode, but not every detail of the force.
+
+2
+00:00:06,000 --> 00:00:12,000
+The grains show regions where surface motion is relatively low under a particular mode.
+
+3
+00:00:12,000 --> 00:00:18,000
+Researchers compare the pattern with theory and direct measurements of vibration.
+
+4
+00:00:18,000 --> 00:00:24,000
+Sensors, imaging and controlled drive conditions provide evidence beyond the visible sand.
+
+5
+00:00:24,000 --> 00:00:30,000
+Recent Chladni studies combine measured modes with models of plate geometry.
+
+6
+00:00:30,000 --> 00:00:36,000
+A sand pattern alone is not a complete measurement of the full displacement field.
+
+7
+00:00:36,000 --> 00:00:42,000
+A careful comparison keeps the setup and its limits visible: A sand pattern alone is not a complete measurement of the full displacement field.
+
+8
+00:00:42,000 --> 00:00:48,000
+A beautiful pattern is a scientific clue that needs context.
+
+9
+00:00:48,000 --> 00:00:54,000
+A real experimental setup with clear labels
+
+10
+00:00:54,000 --> 00:01:00,000
+The plate returning to rest

@@ -1,0 +1,39 @@
+1
+00:00:00,000 --> 00:00:06,000
+A lake can change chemistry dramatically over a short vertical distance.
+
+2
+00:00:06,000 --> 00:00:12,000
+The boundary is called a chemocline.
+
+3
+00:00:12,000 --> 00:00:18,000
+Salinity, dissolved oxygen, acidity or other substances can shift across it.
+
+4
+00:00:18,000 --> 00:00:24,000
+The transition may be sharp or spread over a thicker layer.
+
+5
+00:00:24,000 --> 00:00:30,000
+A chemocline can separate water with different biological conditions.
+
+6
+00:00:30,000 --> 00:00:36,000
+It can also help preserve a deep layer from rapid mixing.
+
+7
+00:00:36,000 --> 00:00:42,000
+Scientists detect it with sensors and water samples.
+
+8
+00:00:42,000 --> 00:00:48,000
+The name describes a chemical gradient, not a solid wall.
+
+9
+00:00:48,000 --> 00:00:54,000
+Its location can move as the lake changes.
+
+10
+00:00:54,000 --> 00:01:00,000
+A chemocline is an invisible boundary that instruments can reveal.

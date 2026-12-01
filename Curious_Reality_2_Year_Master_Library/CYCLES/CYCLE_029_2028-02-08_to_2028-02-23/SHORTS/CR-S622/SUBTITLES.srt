@@ -1,0 +1,39 @@
+1
+00:00:00,000 --> 00:00:06,000
+A surprising experiment can create a dune-like sound without a giant desert slope.
+
+2
+00:00:06,000 --> 00:00:12,000
+Researchers can reproduce granular flow in a controlled laboratory apparatus.
+
+3
+00:00:12,000 --> 00:00:18,000
+A 2006 study reports that a dune itself was not required for sound emission in a laboratory experiment.
+
+4
+00:00:18,000 --> 00:00:24,000
+A controlled flow allows grain motion and acoustic output to be compared under repeatable conditions.
+
+5
+00:00:24,000 --> 00:00:30,000
+The study compared dune observations with laboratory and field experiments.
+
+6
+00:00:30,000 --> 00:00:36,000
+A laboratory setup reproduces selected conditions, not every feature of a natural dune.
+
+7
+00:00:36,000 --> 00:00:42,000
+A careful comparison keeps the setup and its limits visible: A laboratory setup reproduces selected conditions, not every feature of a natural dune.
+
+8
+00:00:42,000 --> 00:00:48,000
+The source of the sound is the moving granular layer, not a hidden cavity in the landscape.
+
+9
+00:00:48,000 --> 00:00:54,000
+A wide field recording location
+
+10
+00:00:54,000 --> 00:01:00,000
+The dune surface after the flow stops

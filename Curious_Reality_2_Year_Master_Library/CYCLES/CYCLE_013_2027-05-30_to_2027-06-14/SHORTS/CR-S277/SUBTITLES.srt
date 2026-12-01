@@ -1,0 +1,39 @@
+1
+00:00:00,000 --> 00:00:06,000
+Can Shape-Memory Metal Work Without Heating — the surprising part is easier to miss than it looks.
+
+2
+00:00:06,000 --> 00:00:12,000
+The key mechanism is stress-driven superelasticity.
+
+3
+00:00:12,000 --> 00:00:18,000
+Some NiTi alloys can show superelastic recovery at a suitable operating temperature.
+
+4
+00:00:18,000 --> 00:00:24,000
+Applied stress induces martensite during deformation.
+
+5
+00:00:24,000 --> 00:00:30,000
+When the load is removed, the structure can return to austenite.
+
+6
+00:00:30,000 --> 00:00:36,000
+It is more specific than the idea that every shape-memory effect requiring an external heater.
+
+7
+00:00:36,000 --> 00:00:42,000
+The operating window is narrow enough that temperature design matters.
+
+8
+00:00:42,000 --> 00:00:48,000
+When the relevant condition changes, the result can change too.
+
+9
+00:00:48,000 --> 00:00:54,000
+That is why researchers separate the mechanism from the conditions under which it was measured.
+
+10
+00:00:54,000 --> 00:01:00,000
+Once you see stress-driven superelasticity, the original question makes much more sense.

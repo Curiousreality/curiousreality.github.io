@@ -1,0 +1,11 @@
+# CYCLE 003 — 31 Dec 2026 to 15 Jan 2027
+
+- Long-form: **CR-L003 — Why Can’t You See the Blind Spot in Your Own Vision?**
+- Shorts: **22**
+- Total planned releases: **23**
+- Anchor release: 2026-12-31 06:00 Asia/Dhaka
+- Shorts: every 16 hours starting T+16h
+- Relationship pattern: Standalone → Long-related → Standalone, repeated
+- Folder status: FULL-CYCLE
+
+Use `CYCLE_MANIFEST.csv` as the release manifest. Files marked `PENDING` are not ready to upload.

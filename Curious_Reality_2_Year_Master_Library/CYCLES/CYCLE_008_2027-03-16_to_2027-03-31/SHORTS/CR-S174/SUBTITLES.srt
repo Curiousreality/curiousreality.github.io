@@ -1,0 +1,39 @@
+1
+00:00:00,000 --> 00:00:06,000
+A lightning flash can change the electric field far above a thunderstorm.
+
+2
+00:00:06,000 --> 00:00:12,000
+The discharge below produces a rapid electrical disturbance.
+
+3
+00:00:12,000 --> 00:00:18,000
+Part of that disturbance can reach the upper atmosphere.
+
+4
+00:00:18,000 --> 00:00:24,000
+There, energetic electrons and excited molecules can create brief light emissions.
+
+5
+00:00:24,000 --> 00:00:30,000
+Sprites may glow in the mesosphere.
+
+6
+00:00:30,000 --> 00:00:36,000
+Elves can spread as a fast ring near the ionosphere.
+
+7
+00:00:36,000 --> 00:00:42,000
+The exact event depends on the pulse and the atmospheric conditions.
+
+8
+00:00:42,000 --> 00:00:48,000
+These are not ordinary bolts travelling through empty space.
+
+9
+00:00:48,000 --> 00:00:54,000
+They are upper-atmospheric responses to electrical activity in the storm below.
+
+10
+00:00:54,000 --> 00:01:00,000
+A flash on the ground can illuminate a much larger vertical region of the atmosphere.

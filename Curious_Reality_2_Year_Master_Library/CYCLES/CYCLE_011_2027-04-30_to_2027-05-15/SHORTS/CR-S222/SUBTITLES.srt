@@ -1,0 +1,39 @@
+1
+00:00:00,000 --> 00:00:06,000
+It looks as though all four dragonfly wings beat together.
+
+2
+00:00:06,000 --> 00:00:12,000
+But high-speed footage shows that the front and rear pairs can be out of phase.
+
+3
+00:00:12,000 --> 00:00:18,000
+That means their strokes do not reach the same point at the same time.
+
+4
+00:00:18,000 --> 00:00:24,000
+The relationship can change with flight behaviour.
+
+5
+00:00:24,000 --> 00:00:30,000
+A 2007 study compared in-phase and out-of-phase motion.
+
+6
+00:00:30,000 --> 00:00:36,000
+Out-of-phase motion was associated with steady hovering.
+
+7
+00:00:36,000 --> 00:00:42,000
+In-phase motion observed in takeoff could provide extra force.
+
+8
+00:00:42,000 --> 00:00:48,000
+The precise effect depends on wing interaction and species.
+
+9
+00:00:48,000 --> 00:00:54,000
+The key variable is timing.
+
+10
+00:00:54,000 --> 00:01:00,000
+A dragonfly can tune its four wings by changing when each pair moves.

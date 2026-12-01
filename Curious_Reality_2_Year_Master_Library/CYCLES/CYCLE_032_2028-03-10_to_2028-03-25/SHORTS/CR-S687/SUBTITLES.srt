@@ -1,0 +1,39 @@
+1
+00:00:00,000 --> 00:00:06,000
+Sound does not pass equally through every material.
+
+2
+00:00:06,000 --> 00:00:12,000
+Bone has a very different acoustic impedance from soft tissue.
+
+3
+00:00:12,000 --> 00:00:18,000
+Much of the incoming energy is reflected or absorbed.
+
+4
+00:00:18,000 --> 00:00:24,000
+Less sound reaches structures behind it.
+
+5
+00:00:24,000 --> 00:00:30,000
+The returning echoes from that region are reduced.
+
+6
+00:00:30,000 --> 00:00:36,000
+The screen can show a dark acoustic shadow.
+
+7
+00:00:36,000 --> 00:00:42,000
+The shadow is an imaging limitation, not an empty space.
+
+8
+00:00:42,000 --> 00:00:48,000
+Ribs can hide parts of the heart or lungs.
+
+9
+00:00:48,000 --> 00:00:54,000
+The operator changes the window or angle.
+
+10
+00:00:54,000 --> 00:01:00,000
+A blocked beam leaves a clue about what lies in the way.

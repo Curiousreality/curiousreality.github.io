@@ -1,0 +1,24 @@
+﻿cycle,package_id,format,title,required_files,missing_files,visual_rows,expected_visual_rows,narration_words,structural_status,relationship
+CYCLE_038,CR-L038,long,How Can a Telescope Look Back Into the Past?,13,,600,600,1473,PASS,ANCHOR
+CYCLE_038,CR-S815,short,Why Does Moonlight Show Us the Past?,13,,60,60,152,PASS,LONG_RELATED
+CYCLE_038,CR-S816,short,How Long Ago Did the Light From the Sun Leave?,13,,60,60,166,PASS,STANDALONE
+CYCLE_038,CR-S817,short,Why Do Distant Galaxies Look Younger?,13,,60,60,155,PASS,STANDALONE
+CYCLE_038,CR-S818,short,What Is a Light-Year Really Measuring?,13,,60,60,147,PASS,LONG_RELATED
+CYCLE_038,CR-S819,short,How Does Redshift Reveal a Galaxy’s Age?,13,,60,60,150,PASS,STANDALONE
+CYCLE_038,CR-S820,short,Why Does Webb Observe in Infrared?,13,,60,60,149,PASS,STANDALONE
+CYCLE_038,CR-S821,short,What Is Cosmic Lookback Time?,13,,60,60,146,PASS,LONG_RELATED
+CYCLE_038,CR-S822,short,How Does a Telescope Collect Ancient Light?,13,,60,60,153,PASS,STANDALONE
+CYCLE_038,CR-S823,short,Why Can We Never See a Star as It Is Now?,13,,60,60,156,PASS,STANDALONE
+CYCLE_038,CR-S824,short,What Does a Hubble Deep Field Show?,13,,60,60,157,PASS,LONG_RELATED
+CYCLE_038,CR-S825,short,Can a Telescope See the Big Bang?,13,,60,60,161,PASS,STANDALONE
+CYCLE_038,CR-S826,short,What Is the Cosmic Microwave Background?,13,,60,60,149,PASS,STANDALONE
+CYCLE_038,CR-S827,short,Why Does Expanding Space Stretch Light?,13,,60,60,148,PASS,LONG_RELATED
+CYCLE_038,CR-S828,short,Why Are Some Ancient Galaxies So Red?,13,,60,60,151,PASS,STANDALONE
+CYCLE_038,CR-S829,short,How Do Astronomers Date a Galaxy?,13,,60,60,154,PASS,STANDALONE
+CYCLE_038,CR-S830,short,What Is the Difference Between Distance and Lookback Time?,13,,60,60,152,PASS,LONG_RELATED
+CYCLE_038,CR-S831,short,Why Are Some Telescopes Placed in Space?,13,,60,60,146,PASS,STANDALONE
+CYCLE_038,CR-S832,short,How Does a Spectrum Reveal a Galaxy’s Past?,13,,60,60,151,PASS,STANDALONE
+CYCLE_038,CR-S833,short,Can We Watch a Galaxy Change Over Time?,13,,60,60,156,PASS,LONG_RELATED
+CYCLE_038,CR-S834,short,Why Does Light From Space Arrive So Late?,13,,60,60,158,PASS,STANDALONE
+CYCLE_038,CR-S835,short,How Far Back Can Webb Look?,13,,60,60,151,PASS,STANDALONE
+CYCLE_038,CR-S836,short,What Does Looking Back in Time Teach Us?,13,,60,60,156,PASS,STANDALONE

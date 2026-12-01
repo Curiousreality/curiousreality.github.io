@@ -1,0 +1,39 @@
+1
+00:00:00,000 --> 00:00:06,000
+What Moves Inside an E-Ink Pixel?
+
+2
+00:00:06,000 --> 00:00:12,000
+The hidden clue is charged black and white particles inside a tiny capsule.
+
+3
+00:00:12,000 --> 00:00:18,000
+An electric field shifts oppositely charged pigment particles toward or away from the viewing surface.
+
+4
+00:00:18,000 --> 00:00:24,000
+The evidence is specific: E Ink describes millions of microcapsules containing charged particles suspended in clear fluid.
+
+5
+00:00:24,000 --> 00:00:30,000
+This matters because the capsule system applies to a common monochrome technology and colour systems may differ.
+
+6
+00:00:30,000 --> 00:00:36,000
+A common misconception is the pixel is a microscopic light bulb.
+
+7
+00:00:36,000 --> 00:00:42,000
+The important limit is not every E Ink product uses precisely the same particle or optical architecture; another error is tiny LEDs switch on to make black or white.
+
+8
+00:00:42,000 --> 00:00:48,000
+Engineers or researchers test this by viewing a labelled microcapsule cutaway as the voltage polarity changes; they also check tracking particle positions under controlled positive and negative drive waveforms.
+
+9
+00:00:48,000 --> 00:00:54,000
+The result is not magic or a perfect system; it is a physical process with measurable trade-offs and operating conditions.
+
+10
+00:00:54,000 --> 00:01:00,000
+The takeaway: the image is made by rearranging pigment already inside the screen.

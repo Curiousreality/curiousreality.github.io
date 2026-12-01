@@ -1,0 +1,41 @@
+{
+  "checkpoint": "v14",
+  "date": "2026-12-01",
+  "new_cycles": [
+    31,
+    32
+  ],
+  "new_packages": 46,
+  "new_long_form": 2,
+  "new_shorts": 44,
+  "new_package_pass": 46,
+  "new_package_fail": 0,
+  "new_required_files": 598,
+  "new_visual_rows": 3840,
+  "cycle_zip_checks": {
+    "31": {
+      "zip_test": "PASS",
+      "zip_files": 325,
+      "zip_size_bytes": 321468,
+      "sha256": "0f21994c98ebecb64eef62abe8e98846b1ff2537bb0f8c8d35878b88e6e38c2d"
+    },
+    "32": {
+      "zip_test": "PASS",
+      "zip_files": 325,
+      "zip_size_bytes": 310560,
+      "sha256": "1b073b231b762735b764ad412f4fc6585bc5ddfabe34b0c5e87e7e2e3c628e83"
+    }
+  },
+  "cumulative_package_folders": 646,
+  "cumulative_structural_pass": 644,
+  "cumulative_structural_fail": 2,
+  "cumulative_long_form": 29,
+  "cumulative_shorts": 617,
+  "cumulative_visual_rows": 53760,
+  "specialist_signoff": "PENDING",
+  "channel_duplicate_clearance": "PENDING",
+  "rendered_thumbnails": "NOT_INCLUDED",
+  "final_videos": "NOT_INCLUDED",
+  "schedule_short_slot_discrepancy": 24,
+  "master_archive_sha256": "SEE_EXTERNAL_SHA256_SIDECAR"
+}

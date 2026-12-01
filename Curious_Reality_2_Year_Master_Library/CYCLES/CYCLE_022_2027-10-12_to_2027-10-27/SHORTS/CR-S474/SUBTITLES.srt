@@ -1,0 +1,39 @@
+1
+00:00:00,000 --> 00:00:06,000
+A cylinder of ice can preserve layers of snowfall and tiny bubbles of old air.
+
+2
+00:00:06,000 --> 00:00:12,000
+What can an ice core reveal?
+
+3
+00:00:12,000 --> 00:00:18,000
+Snow accumulates year after year and becomes compressed into ice.
+
+4
+00:00:18,000 --> 00:00:24,000
+Dust, chemical traces and isotopes can be preserved in layers.
+
+5
+00:00:24,000 --> 00:00:30,000
+Air bubbles can trap samples of past atmosphere.
+
+6
+00:00:30,000 --> 00:00:36,000
+Scientists date layers and compare several types of evidence.
+
+7
+00:00:36,000 --> 00:00:42,000
+An ice core is a climate archive, not a direct thermometer for every location.
+
+8
+00:00:42,000 --> 00:00:48,000
+Proxy measurements need interpretation and uncertainty bounds.
+
+9
+00:00:48,000 --> 00:00:54,000
+Ice cores preserve a layered record that helps reconstruct past environments.
+
+10
+00:00:54,000 --> 00:01:00,000
+Scientific ice core drilling and translucent layered core with sealed air bubbles, no invented text. The key is the mechanism, not a dramatic shortcut.

@@ -1,0 +1,39 @@
+1
+00:00:00,000 --> 00:00:06,000
+Most familiar cloud-to-ground lightning is associated with negative charge moving from the storm toward the ground.
+
+2
+00:00:06,000 --> 00:00:12,000
+But some flashes begin from a positive charge region higher in the cloud.
+
+3
+00:00:12,000 --> 00:00:18,000
+They are called positive flashes.
+
+4
+00:00:18,000 --> 00:00:24,000
+The charge structure and storm shape can allow that upper region to connect to the ground.
+
+5
+00:00:24,000 --> 00:00:30,000
+Positive flashes are less common than negative ones.
+
+6
+00:00:30,000 --> 00:00:36,000
+They can occur outside the main rain area.
+
+7
+00:00:36,000 --> 00:00:42,000
+Their electrical behaviour can differ from the more common negative flash.
+
+8
+00:00:42,000 --> 00:00:48,000
+Both types can be dangerous.
+
+9
+00:00:48,000 --> 00:00:54,000
+The name describes the polarity of the charge transfer, not whether the strike is safe.
+
+10
+00:00:54,000 --> 00:01:00,000
+A distant-looking storm can still produce a dangerous positive flash.

@@ -1,0 +1,39 @@
+1
+00:00:00,000 --> 00:00:06,000
+Lightning can flash inside a volcanic ash plume.
+
+2
+00:00:06,000 --> 00:00:12,000
+An eruption sends rock fragments, ash and gas high into the atmosphere.
+
+3
+00:00:12,000 --> 00:00:18,000
+Particles collide as the plume rises and circulates.
+
+4
+00:00:18,000 --> 00:00:24,000
+Those collisions can help separate electrical charge.
+
+5
+00:00:24,000 --> 00:00:30,000
+The plume may also contain ice and water droplets at higher levels.
+
+6
+00:00:30,000 --> 00:00:36,000
+Multiple processes can contribute to electrification.
+
+7
+00:00:36,000 --> 00:00:42,000
+Lightning has been observed in several regions of explosive volcanic plumes.
+
+8
+00:00:42,000 --> 00:00:48,000
+The exact mix of mechanisms depends on the eruption and plume conditions.
+
+9
+00:00:48,000 --> 00:00:54,000
+It is not simply thunderstorm lightning in a different cloud.
+
+10
+00:00:54,000 --> 00:01:00,000
+A volcanic plume can build its own electrical environment.

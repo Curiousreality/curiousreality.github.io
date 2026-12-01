@@ -1,0 +1,39 @@
+1
+00:00:00,000 --> 00:00:06,000
+A violin body is not just a container for strings; its wooden plates also vibrate.
+
+2
+00:00:06,000 --> 00:00:12,000
+The body’s plates, cavity and air interact with the string’s energy.
+
+3
+00:00:12,000 --> 00:00:18,000
+Different modes contribute to how the instrument radiates sound.
+
+4
+00:00:18,000 --> 00:00:24,000
+Luthiers study plate response while shaping and assembling an instrument.
+
+5
+00:00:24,000 --> 00:00:30,000
+Chladni-style patterns have historical links to studying musical instrument plates.
+
+6
+00:00:30,000 --> 00:00:36,000
+A flat metal teaching plate is not a complete model of a curved wooden violin.
+
+7
+00:00:36,000 --> 00:00:42,000
+A careful comparison keeps the setup and its limits visible: A flat metal teaching plate is not a complete model of a curved wooden violin.
+
+8
+00:00:42,000 --> 00:00:48,000
+Instrument acoustics depends on coupled structures.
+
+9
+00:00:48,000 --> 00:00:54,000
+A real experimental setup with clear labels
+
+10
+00:00:54,000 --> 00:01:00,000
+The plate returning to rest

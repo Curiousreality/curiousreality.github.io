@@ -1,0 +1,39 @@
+1
+00:00:00,000 --> 00:00:06,000
+On some summer nights, fireflies seem to flash in one coordinated rhythm.
+
+2
+00:00:06,000 --> 00:00:12,000
+That is not true of every firefly species.
+
+3
+00:00:12,000 --> 00:00:18,000
+In certain species, males can synchronize their flashes with nearby males.
+
+4
+00:00:18,000 --> 00:00:24,000
+The light is a biological signal, not random decoration.
+
+5
+00:00:24,000 --> 00:00:30,000
+Researchers tested what synchrony might do for mate recognition.
+
+6
+00:00:30,000 --> 00:00:36,000
+In an experiment with virtual flashing males, females responded far more often to synchronized signals.
+
+7
+00:00:36,000 --> 00:00:42,000
+That suggests synchrony can reduce visual clutter.
+
+8
+00:00:42,000 --> 00:00:48,000
+A female may find the relevant species’ pattern more easily.
+
+9
+00:00:48,000 --> 00:00:54,000
+But one experiment does not prove every function of every species’ flash.
+
+10
+00:00:54,000 --> 00:01:00,000
+A field of lights can be a communication network, not just a spectacle.

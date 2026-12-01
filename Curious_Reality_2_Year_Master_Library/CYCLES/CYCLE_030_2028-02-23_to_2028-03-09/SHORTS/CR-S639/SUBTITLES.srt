@@ -1,0 +1,39 @@
+1
+00:00:00,000 --> 00:00:06,000
+A little sand can turn a vibrating metal plate into a geometric drawing.
+
+2
+00:00:06,000 --> 00:00:12,000
+The pattern forms when grains move across a resonating plate.
+
+3
+00:00:12,000 --> 00:00:18,000
+They tend to gather along nodal lines where the plate displacement is small.
+
+4
+00:00:18,000 --> 00:00:24,000
+The plate vibrates in a mode with regions of larger motion and quieter boundaries.
+
+5
+00:00:24,000 --> 00:00:30,000
+Harvard and university demonstrations document sand collecting at nodes.
+
+6
+00:00:30,000 --> 00:00:36,000
+The pattern depends on plate shape, support and drive frequency.
+
+7
+00:00:36,000 --> 00:00:42,000
+A careful comparison keeps the setup and its limits visible: The pattern depends on plate shape, support and drive frequency.
+
+8
+00:00:42,000 --> 00:00:48,000
+It is a map of a vibrating plate, not a picture of sound in air.
+
+9
+00:00:48,000 --> 00:00:54,000
+A real experimental setup with clear labels
+
+10
+00:00:54,000 --> 00:01:00,000
+The plate returning to rest

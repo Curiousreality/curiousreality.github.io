@@ -1,0 +1,39 @@
+1
+00:00:00,000 --> 00:00:06,000
+Before a common cloud-to-ground flash, a faint electrical channel can rise from the ground.
+
+2
+00:00:06,000 --> 00:00:12,000
+It is called an upward streamer.
+
+3
+00:00:12,000 --> 00:00:18,000
+A descending stepped leader changes the electric field near the surface.
+
+4
+00:00:18,000 --> 00:00:24,000
+Charges gather around objects and the ground beneath it.
+
+5
+00:00:24,000 --> 00:00:30,000
+The air near a sharp point or tall structure can become more conductive.
+
+6
+00:00:30,000 --> 00:00:36,000
+A short streamer begins to grow upward.
+
+7
+00:00:36,000 --> 00:00:42,000
+If it connects with the leader, a conductive path is completed.
+
+8
+00:00:42,000 --> 00:00:48,000
+The bright return stroke then follows that path.
+
+9
+00:00:48,000 --> 00:00:54,000
+A streamer is only a part of the connection process.
+
+10
+00:00:54,000 --> 00:01:00,000
+It is not a miniature bolt reaching all the way to the cloud.

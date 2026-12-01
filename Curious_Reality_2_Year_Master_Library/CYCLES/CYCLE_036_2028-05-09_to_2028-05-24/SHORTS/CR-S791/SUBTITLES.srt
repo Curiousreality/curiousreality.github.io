@@ -1,0 +1,39 @@
+1
+00:00:00,000 --> 00:00:06,000
+A lava dome can grow above a vent. A crystal-rich melt behaves differently from a liquid.
+
+2
+00:00:06,000 --> 00:00:12,000
+Its outer crust cools while the interior remains hot. A crystal-rich melt behaves differently from a liquid.
+
+3
+00:00:12,000 --> 00:00:18,000
+The dome can become steep and fractured. A crystal-rich melt behaves differently from a liquid.
+
+4
+00:00:18,000 --> 00:00:24,000
+Gravity pulls unstable blocks downward. A crystal-rich melt behaves differently from a liquid.
+
+5
+00:00:24,000 --> 00:00:30,000
+Gas pressure and new magma can alter the structure. A crystal-rich melt behaves differently from a liquid.
+
+6
+00:00:30,000 --> 00:00:36,000
+A collapse may generate a hot avalanche. A crystal-rich melt behaves differently from a liquid.
+
+7
+00:00:36,000 --> 00:00:42,000
+Not every dome collapses. A crystal-rich melt behaves differently from a liquid.
+
+8
+00:00:42,000 --> 00:00:48,000
+Scientists watch deformation and rockfall. A crystal-rich melt behaves differently from a liquid.
+
+9
+00:00:48,000 --> 00:00:54,000
+A slow-growing dome can become unstable. A crystal-rich melt behaves differently from a liquid.
+
+10
+00:00:54,000 --> 00:01:00,000
+Its shape is part of the hazard. A crystal-rich melt behaves differently from a liquid.

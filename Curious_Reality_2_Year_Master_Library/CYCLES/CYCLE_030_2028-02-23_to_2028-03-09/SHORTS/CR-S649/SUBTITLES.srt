@@ -1,0 +1,39 @@
+1
+00:00:00,000 --> 00:00:06,000
+A plate’s edge is not just a frame; it helps determine the vibration pattern.
+
+2
+00:00:06,000 --> 00:00:12,000
+Constraints at the boundary restrict displacement and rotation.
+
+3
+00:00:12,000 --> 00:00:18,000
+Those constraints change the resonant modes and nodal structure.
+
+4
+00:00:18,000 --> 00:00:24,000
+Clamped, supported and free edges do not behave identically.
+
+5
+00:00:24,000 --> 00:00:30,000
+Experimental and model studies of Chladni plates examine geometry and boundaries.
+
+6
+00:00:30,000 --> 00:00:36,000
+Do not assign a mode shape without specifying the boundary.
+
+7
+00:00:36,000 --> 00:00:42,000
+A careful comparison keeps the setup and its limits visible: Do not assign a mode shape without specifying the boundary.
+
+8
+00:00:42,000 --> 00:00:48,000
+The edge conditions help select the possible patterns.
+
+9
+00:00:48,000 --> 00:00:54,000
+A real experimental setup with clear labels
+
+10
+00:00:54,000 --> 00:01:00,000
+The plate returning to rest

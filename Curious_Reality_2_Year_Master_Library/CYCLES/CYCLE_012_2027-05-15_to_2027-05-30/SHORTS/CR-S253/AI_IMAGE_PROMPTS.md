@@ -1,0 +1,31 @@
+# CR-S253 — AI image prompts
+
+### Scene 01
+SCENE 01 | 16:9 landscape, premium Curious Reality Natural Discovery wildlife-science documentary. Depict macro wing rotates in slow motion. Maintain anatomically plausible hummingbird body, two wings, correct feather arrangement and species-appropriate proportions. Use photorealistic high-speed natural-history photography or clearly explanatory aerodynamic CGI. Natural forest/flower habitat or controlled flight laboratory as appropriate. No fantasy glow, extra wings, distorted beak, fake text, logo or watermark.
+
+### Scene 02
+SCENE 02 | 16:9 landscape, premium Curious Reality Natural Discovery wildlife-science documentary. Depict leading and trailing edge orientation. Maintain anatomically plausible hummingbird body, two wings, correct feather arrangement and species-appropriate proportions. Use photorealistic high-speed natural-history photography or clearly explanatory aerodynamic CGI. Natural forest/flower habitat or controlled flight laboratory as appropriate. No fantasy glow, extra wings, distorted beak, fake text, logo or watermark.
+
+### Scene 03
+SCENE 03 | 16:9 landscape, premium Curious Reality Natural Discovery wildlife-science documentary. Depict angle of attack graphic. Maintain anatomically plausible hummingbird body, two wings, correct feather arrangement and species-appropriate proportions. Use photorealistic high-speed natural-history photography or clearly explanatory aerodynamic CGI. Natural forest/flower habitat or controlled flight laboratory as appropriate. No fantasy glow, extra wings, distorted beak, fake text, logo or watermark.
+
+### Scene 04
+SCENE 04 | 16:9 landscape, premium Curious Reality Natural Discovery wildlife-science documentary. Depict upstroke wing orientation. Maintain anatomically plausible hummingbird body, two wings, correct feather arrangement and species-appropriate proportions. Use photorealistic high-speed natural-history photography or clearly explanatory aerodynamic CGI. Natural forest/flower habitat or controlled flight laboratory as appropriate. No fantasy glow, extra wings, distorted beak, fake text, logo or watermark.
+
+### Scene 05
+SCENE 05 | 16:9 landscape, premium Curious Reality Natural Discovery wildlife-science documentary. Depict downstroke wing orientation. Maintain anatomically plausible hummingbird body, two wings, correct feather arrangement and species-appropriate proportions. Use photorealistic high-speed natural-history photography or clearly explanatory aerodynamic CGI. Natural forest/flower habitat or controlled flight laboratory as appropriate. No fantasy glow, extra wings, distorted beak, fake text, logo or watermark.
+
+### Scene 06
+SCENE 06 | 16:9 landscape, premium Curious Reality Natural Discovery wildlife-science documentary. Depict 500-fps wing kinematics. Maintain anatomically plausible hummingbird body, two wings, correct feather arrangement and species-appropriate proportions. Use photorealistic high-speed natural-history photography or clearly explanatory aerodynamic CGI. Natural forest/flower habitat or controlled flight laboratory as appropriate. No fantasy glow, extra wings, distorted beak, fake text, logo or watermark.
+
+### Scene 07
+SCENE 07 | 16:9 landscape, premium Curious Reality Natural Discovery wildlife-science documentary. Depict wake flow visualization. Maintain anatomically plausible hummingbird body, two wings, correct feather arrangement and species-appropriate proportions. Use photorealistic high-speed natural-history photography or clearly explanatory aerodynamic CGI. Natural forest/flower habitat or controlled flight laboratory as appropriate. No fantasy glow, extra wings, distorted beak, fake text, logo or watermark.
+
+### Scene 08
+SCENE 08 | 16:9 landscape, premium Curious Reality Natural Discovery wildlife-science documentary. Depict wing rotation integrated into full stroke. Maintain anatomically plausible hummingbird body, two wings, correct feather arrangement and species-appropriate proportions. Use photorealistic high-speed natural-history photography or clearly explanatory aerodynamic CGI. Natural forest/flower habitat or controlled flight laboratory as appropriate. No fantasy glow, extra wings, distorted beak, fake text, logo or watermark.
+
+### Scene 09
+SCENE 09 | 16:9 landscape, premium Curious Reality Natural Discovery wildlife-science documentary. Depict force arrows show vector change. Maintain anatomically plausible hummingbird body, two wings, correct feather arrangement and species-appropriate proportions. Use photorealistic high-speed natural-history photography or clearly explanatory aerodynamic CGI. Natural forest/flower habitat or controlled flight laboratory as appropriate. No fantasy glow, extra wings, distorted beak, fake text, logo or watermark.
+
+### Scene 10
+SCENE 10 | 16:9 landscape, premium Curious Reality Natural Discovery wildlife-science documentary. Depict bird holds position in front of flower. Maintain anatomically plausible hummingbird body, two wings, correct feather arrangement and species-appropriate proportions. Use photorealistic high-speed natural-history photography or clearly explanatory aerodynamic CGI. Natural forest/flower habitat or controlled flight laboratory as appropriate. No fantasy glow, extra wings, distorted beak, fake text, logo or watermark.

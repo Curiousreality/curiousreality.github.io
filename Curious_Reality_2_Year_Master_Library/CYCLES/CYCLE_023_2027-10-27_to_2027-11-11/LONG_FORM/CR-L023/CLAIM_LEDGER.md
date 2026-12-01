@@ -1,0 +1,10 @@
+| Claim | Classification | Boundary / source |
+|---|---|---|
+| A common household vapor-compression refrigerator uses an evaporator, compressor, condenser and refrigerant metering device. | FACT | ASHRAE Handbook, Chapter 17: Household Refrigerators and Freezers (2026) — see source register; product-specific limits apply. |
+| The evaporator absorbs heat from the refrigerated space as refrigerant evaporates at lower pressure. | FACT | ASHRAE Handbook, Chapter 17: Household Refrigerators and Freezers (2026) — see source register; product-specific limits apply. |
+| The compressor adds work to refrigerant vapour, increasing its pressure and temperature. | FACT | ASHRAE Handbook, Chapter 17: Household Refrigerators and Freezers (2026) — see source register; product-specific limits apply. |
+| The condenser rejects heat to the surrounding environment and condenses refrigerant toward liquid. | FACT | ASHRAE Handbook, Chapter 17: Household Refrigerators and Freezers (2026) — see source register; product-specific limits apply. |
+| A capillary tube or other expansion device meters refrigerant and creates the pressure drop before the evaporator. | FACT | ASHRAE Handbook, Chapter 17: Household Refrigerators and Freezers (2026) — see source register; product-specific limits apply. |
+| Heat rejected at the condenser includes heat removed from the cabinet plus compressor input. | FACT | ASHRAE Handbook, Chapter 17: Household Refrigerators and Freezers (2026) — see source register; product-specific limits apply. |
+| Opening a refrigerator door in a closed room does not cool the room overall; compressor work becomes additional heat. | FACT | ASHRAE Handbook, Chapter 17: Household Refrigerators and Freezers (2026) — see source register; product-specific limits apply. |
+| Actual appliance circuits, refrigerants, fans, defrost controls and compartment arrangements vary by model. | FACT | ASHRAE Handbook, Chapter 17: Household Refrigerators and Freezers (2026) — see source register; product-specific limits apply. |

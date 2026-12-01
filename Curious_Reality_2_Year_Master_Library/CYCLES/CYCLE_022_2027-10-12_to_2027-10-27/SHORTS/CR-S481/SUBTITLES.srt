@@ -1,0 +1,39 @@
+1
+00:00:00,000 --> 00:00:06,000
+A glacier can store water for years, then release it through seasonal melt.
+
+2
+00:00:06,000 --> 00:00:12,000
+How does glacier ice affect rivers?
+
+3
+00:00:12,000 --> 00:00:18,000
+Glaciers store snow and ice and release meltwater when temperatures rise.
+
+4
+00:00:18,000 --> 00:00:24,000
+Seasonal melt can increase streamflow during warm periods.
+
+5
+00:00:24,000 --> 00:00:30,000
+The timing depends on weather, elevation and glacier conditions.
+
+6
+00:00:30,000 --> 00:00:36,000
+As glaciers lose mass, long-term contributions can change.
+
+7
+00:00:36,000 --> 00:00:42,000
+Rivers also receive rainfall, groundwater and seasonal snowmelt.
+
+8
+00:00:42,000 --> 00:00:48,000
+The share of glacier runoff varies greatly by basin and season.
+
+9
+00:00:48,000 --> 00:00:54,000
+Glacier melt is one part of a changing mountain water system.
+
+10
+00:00:54,000 --> 00:01:00,000
+Mountain glacier meltwater stream flowing into a river gauge station with seasonal hydrograph. The key is the mechanism, not a dramatic shortcut.

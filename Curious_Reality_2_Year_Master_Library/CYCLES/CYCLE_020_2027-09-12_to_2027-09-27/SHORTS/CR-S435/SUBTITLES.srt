@@ -1,0 +1,39 @@
+1
+00:00:00,000 --> 00:00:06,000
+Packets need a limit so a routing loop cannot keep them forever.
+
+2
+00:00:06,000 --> 00:00:12,000
+IPv4 includes a Time to Live field.
+
+3
+00:00:12,000 --> 00:00:18,000
+Each router that forwards the packet decreases it.
+
+4
+00:00:18,000 --> 00:00:24,000
+When it reaches zero, the router discards the packet.
+
+5
+00:00:24,000 --> 00:00:30,000
+That prevents a packet from circulating indefinitely.
+
+6
+00:00:30,000 --> 00:00:36,000
+The field is commonly treated as a hop limit.
+
+7
+00:00:36,000 --> 00:00:42,000
+IPv6 uses a Hop Limit field with a related role.
+
+8
+00:00:42,000 --> 00:00:48,000
+Traceroute uses this behavior to reveal responding hops.
+
+9
+00:00:48,000 --> 00:00:54,000
+A small header field protects the network from loops.
+
+10
+00:00:54,000 --> 00:01:00,000
+TTL helps keep forwarding failures from becoming endless traffic.

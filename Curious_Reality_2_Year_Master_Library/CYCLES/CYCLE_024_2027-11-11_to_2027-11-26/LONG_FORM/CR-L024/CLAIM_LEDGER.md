@@ -1,0 +1,10 @@
+| Claim | Classification | Boundary / source |
+|---|---|---|
+| Active noise control produces a secondary acoustic wave intended to reduce the unwanted sound pressure at a target location. | FACT | IEEE Technology Navigator, Active Noise Reduction — see source register; product-specific limits apply. |
+| For equal-frequency waves of similar amplitude, a phase difference near 180 degrees can produce destructive interference at a point. | FACT | IEEE Technology Navigator, Active Noise Reduction — see source register; product-specific limits apply. |
+| Feedforward systems use a reference microphone to detect noise before it reaches the listener. | FACT | IEEE Technology Navigator, Active Noise Reduction — see source register; product-specific limits apply. |
+| Feedback systems use a microphone near the ear to measure residual sound; hybrid systems combine approaches. | FACT | IEEE Technology Navigator, Active Noise Reduction — see source register; product-specific limits apply. |
+| Controller delay and acoustic-path mismatch constrain the frequency range and stability of ANC systems. | FACT | IEEE Technology Navigator, Active Noise Reduction — see source register; product-specific limits apply. |
+| ANC headphones often perform especially well against steady low-frequency noise, while passive materials also contribute. | FACT | IEEE Technology Navigator, Active Noise Reduction — see source register; product-specific limits apply. |
+| A cushion leak or microphone-to-ear frequency-response mismatch can reduce performance or create local noise enhancement. | FACT | IEEE Technology Navigator, Active Noise Reduction — see source register; product-specific limits apply. |
+| Noise cancellation is local and conditional; it does not create silence throughout the surrounding room. | FACT | IEEE Technology Navigator, Active Noise Reduction — see source register; product-specific limits apply. |

@@ -1,0 +1,39 @@
+1
+00:00:00,000 --> 00:00:06,000
+A deep-sea lake can hide in darkness, far below the reach of sunlight.
+
+2
+00:00:06,000 --> 00:00:12,000
+Scientists first map the seafloor to find depressions and unusual structures.
+
+3
+00:00:12,000 --> 00:00:18,000
+Sonar reveals the shape of the basin.
+
+4
+00:00:18,000 --> 00:00:24,000
+A remotely operated vehicle then inspects the site with cameras and lights.
+
+5
+00:00:24,000 --> 00:00:30,000
+A visible interface may show where dense brine meets seawater.
+
+6
+00:00:30,000 --> 00:00:36,000
+Sensors measure conductivity, temperature and depth.
+
+7
+00:00:36,000 --> 00:00:42,000
+A sampler collects fluid for laboratory analysis.
+
+8
+00:00:42,000 --> 00:00:48,000
+The instruments reveal salinity and oxygen changes across the boundary.
+
+9
+00:00:48,000 --> 00:00:54,000
+One image is not enough to understand the pool.
+
+10
+00:00:54,000 --> 00:01:00,000
+Finding an underwater lake takes mapping, observation and measurement.

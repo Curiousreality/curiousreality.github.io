@@ -1,0 +1,39 @@
+1
+00:00:00,000 --> 00:00:06,000
+Several devices in a home can share one public IPv4 address.
+
+2
+00:00:06,000 --> 00:00:12,000
+Network Address Translation rewrites address information at a gateway.
+
+3
+00:00:12,000 --> 00:00:18,000
+The router keeps state so replies can return to the right device.
+
+4
+00:00:18,000 --> 00:00:24,000
+Private addresses are used inside the local network.
+
+5
+00:00:24,000 --> 00:00:30,000
+The public internet sees the translated source address.
+
+6
+00:00:30,000 --> 00:00:36,000
+NAT is not the same thing as BGP routing.
+
+7
+00:00:36,000 --> 00:00:42,000
+It changes packet headers at a network boundary.
+
+8
+00:00:42,000 --> 00:00:48,000
+The router still needs routes for forwarding traffic.
+
+9
+00:00:48,000 --> 00:00:54,000
+NAT affects reachability and connection behavior.
+
+10
+00:00:54,000 --> 00:01:00,000
+One household address can represent many local devices.

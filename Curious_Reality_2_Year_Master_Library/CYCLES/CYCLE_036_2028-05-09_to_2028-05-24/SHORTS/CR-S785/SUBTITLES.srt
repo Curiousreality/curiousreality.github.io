@@ -1,0 +1,39 @@
+1
+00:00:00,000 --> 00:00:06,000
+A lava fountain sends molten fragments upward. Height depends on eruption rate and atmosphere.
+
+2
+00:00:06,000 --> 00:00:12,000
+Gas bubbles expand as pressure drops. Height depends on eruption rate and atmosphere.
+
+3
+00:00:12,000 --> 00:00:18,000
+The expanding gas accelerates magma through the vent. Height depends on eruption rate and atmosphere.
+
+4
+00:00:18,000 --> 00:00:24,000
+Blobs and spatter rise and fall. Height depends on eruption rate and atmosphere.
+
+5
+00:00:24,000 --> 00:00:30,000
+The height depends on gas and eruption conditions. Height depends on eruption rate and atmosphere.
+
+6
+00:00:30,000 --> 00:00:36,000
+Some fountains feed lava flows. Height depends on eruption rate and atmosphere.
+
+7
+00:00:36,000 --> 00:00:42,000
+Others build spatter cones. Height depends on eruption rate and atmosphere.
+
+8
+00:00:42,000 --> 00:00:48,000
+It is an explosive-looking but often basaltic style. Height depends on eruption rate and atmosphere.
+
+9
+00:00:48,000 --> 00:00:54,000
+The gas does the accelerating. Height depends on eruption rate and atmosphere.
+
+10
+00:00:54,000 --> 00:01:00,000
+A fountain is a visible sign of bubble expansion. Height depends on eruption rate and atmosphere.

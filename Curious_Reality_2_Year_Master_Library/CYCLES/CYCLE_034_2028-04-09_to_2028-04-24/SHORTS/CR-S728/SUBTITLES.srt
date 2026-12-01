@@ -1,0 +1,39 @@
+1
+00:00:00,000 --> 00:00:06,000
+Some plant cells contain dense starch-filled amyloplasts. Their position helps the cell sense orientation.
+
+2
+00:00:06,000 --> 00:00:12,000
+When orientation changes, they can settle. Their position helps the cell sense orientation.
+
+3
+00:00:12,000 --> 00:00:18,000
+Their movement helps cells detect gravity direction. Their position helps the cell sense orientation.
+
+4
+00:00:18,000 --> 00:00:24,000
+These cells are called statocytes. Their position helps the cell sense orientation.
+
+5
+00:00:24,000 --> 00:00:30,000
+Root tips contain them in the columella. Their position helps the cell sense orientation.
+
+6
+00:00:30,000 --> 00:00:36,000
+Some shoots sense gravity in other tissues. Their position helps the cell sense orientation.
+
+7
+00:00:36,000 --> 00:00:42,000
+They are not miniature brains. Their position helps the cell sense orientation.
+
+8
+00:00:42,000 --> 00:00:48,000
+They are part of a physical sensing system. Their position helps the cell sense orientation.
+
+9
+00:00:48,000 --> 00:00:54,000
+Their position matters. Their position helps the cell sense orientation.
+
+10
+00:00:54,000 --> 00:01:00,000
+A tiny organelle helps orient a growing plant. Their position helps the cell sense orientation.

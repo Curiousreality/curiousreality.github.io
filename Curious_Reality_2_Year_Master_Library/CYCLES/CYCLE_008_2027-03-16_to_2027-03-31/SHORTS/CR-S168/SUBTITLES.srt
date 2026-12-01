@@ -1,0 +1,39 @@
+1
+00:00:00,000 --> 00:00:06,000
+Many red sprites appear after powerful positive cloud-to-ground lightning.
+
+2
+00:00:06,000 --> 00:00:12,000
+The flash rapidly transfers positive charge toward the ground.
+
+3
+00:00:12,000 --> 00:00:18,000
+That sudden change alters the electric field above the thunderstorm.
+
+4
+00:00:18,000 --> 00:00:24,000
+The field can extend into the mesosphere.
+
+5
+00:00:24,000 --> 00:00:30,000
+If the conditions are strong enough, the upper air can undergo electrical breakdown.
+
+6
+00:00:30,000 --> 00:00:36,000
+A red sprite appears.
+
+7
+00:00:36,000 --> 00:00:42,000
+But not every positive flash produces a visible sprite.
+
+8
+00:00:42,000 --> 00:00:48,000
+The size of the charge-moment change and the atmospheric conditions matter.
+
+9
+00:00:48,000 --> 00:00:54,000
+The connection is a trigger pathway, not a guaranteed reaction.
+
+10
+00:00:54,000 --> 00:01:00,000
+A lightning strike below can make the sky above briefly glow.

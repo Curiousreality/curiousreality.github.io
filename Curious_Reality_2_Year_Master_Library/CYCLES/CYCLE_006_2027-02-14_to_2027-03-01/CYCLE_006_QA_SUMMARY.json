@@ -1,0 +1,11 @@
+{
+  "cycle": "006",
+  "long_form": "CR-L006",
+  "short_packages": 22,
+  "one_second_rows_long": 600,
+  "one_second_rows_per_short": 60,
+  "file_count": 302,
+  "package_complete": true,
+  "channel_duplicate_clearance": "PROVISIONAL",
+  "render_review": "PENDING"
+}

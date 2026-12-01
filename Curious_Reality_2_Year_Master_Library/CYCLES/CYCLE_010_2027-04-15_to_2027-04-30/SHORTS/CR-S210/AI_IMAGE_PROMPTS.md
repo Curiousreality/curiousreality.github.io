@@ -1,0 +1,31 @@
+# CR-S210 — AI image prompts
+
+### Scene 01
+SCENE 01 | 16:9 landscape, premium Curious Reality Natural Discovery documentary frame. Depict clear-looking air above a valley Explain the concept faithfully: A dangerous carbon dioxide release may not look like a cloud. Use clear distinction between directly documented Lake Nyos observations and labelled explanatory CGI. Preserve real lake scale, topography, water stratification and gas behaviour. Physically plausible light, materials and fluid motion; scientific CGI must read as a reconstruction, never as an actual camera view. No text, logo, watermark, fake UI or decorative arrows.
+
+### Scene 02
+SCENE 02 | 16:9 landscape, premium Curious Reality Natural Discovery documentary frame. Depict molecular CO2 representation labelled scientific CGI Explain the concept faithfully: Carbon dioxide is colourless and odourless. Use clear distinction between directly documented Lake Nyos observations and labelled explanatory CGI. Preserve real lake scale, topography, water stratification and gas behaviour. Physically plausible light, materials and fluid motion; scientific CGI must read as a reconstruction, never as an actual camera view. No text, logo, watermark, fake UI or decorative arrows.
+
+### Scene 03
+SCENE 03 | 16:9 landscape, premium Curious Reality Natural Discovery documentary frame. Depict no visible plume in ordinary camera view Explain the concept faithfully: It does not produce a reliable visible warning at dangerous concentrations. Use clear distinction between directly documented Lake Nyos observations and labelled explanatory CGI. Preserve real lake scale, topography, water stratification and gas behaviour. Physically plausible light, materials and fluid motion; scientific CGI must read as a reconstruction, never as an actual camera view. No text, logo, watermark, fake UI or decorative arrows.
+
+### Scene 04
+SCENE 04 | 16:9 landscape, premium Curious Reality Natural Discovery documentary frame. Depict instrument sensor detects gas concentration Explain the concept faithfully: A camera cannot show the gas itself without special instrumentation or tracer visualization. Use clear distinction between directly documented Lake Nyos observations and labelled explanatory CGI. Preserve real lake scale, topography, water stratification and gas behaviour. Physically plausible light, materials and fluid motion; scientific CGI must read as a reconstruction, never as an actual camera view. No text, logo, watermark, fake UI or decorative arrows.
+
+### Scene 05
+SCENE 05 | 16:9 landscape, premium Curious Reality Natural Discovery documentary frame. Depict Lake Nyos archival landscape without dramatized reenactment Explain the concept faithfully: The Lake Nyos release was a real atmospheric hazard despite its invisibility. Use clear distinction between directly documented Lake Nyos observations and labelled explanatory CGI. Preserve real lake scale, topography, water stratification and gas behaviour. Physically plausible light, materials and fluid motion; scientific CGI must read as a reconstruction, never as an actual camera view. No text, logo, watermark, fake UI or decorative arrows.
+
+### Scene 06
+SCENE 06 | 16:9 landscape, premium Curious Reality Natural Discovery documentary frame. Depict terrain map tracks invisible gas movement Explain the concept faithfully: The gas moved through terrain and exposed people and animals. Use clear distinction between directly documented Lake Nyos observations and labelled explanatory CGI. Preserve real lake scale, topography, water stratification and gas behaviour. Physically plausible light, materials and fluid motion; scientific CGI must read as a reconstruction, never as an actual camera view. No text, logo, watermark, fake UI or decorative arrows.
+
+### Scene 07
+SCENE 07 | 16:9 landscape, premium Curious Reality Natural Discovery documentary frame. Depict ordinary air appearance contrasted with measured risk Explain the concept faithfully: Ordinary appearance is not proof that the air is safe. Use clear distinction between directly documented Lake Nyos observations and labelled explanatory CGI. Preserve real lake scale, topography, water stratification and gas behaviour. Physically plausible light, materials and fluid motion; scientific CGI must read as a reconstruction, never as an actual camera view. No text, logo, watermark, fake UI or decorative arrows.
+
+### Scene 08
+SCENE 08 | 16:9 landscape, premium Curious Reality Natural Discovery documentary frame. Depict portable gas detector shown in safe controlled training context Explain the concept faithfully: Specialized instruments are needed to measure concentration. Use clear distinction between directly documented Lake Nyos observations and labelled explanatory CGI. Preserve real lake scale, topography, water stratification and gas behaviour. Physically plausible light, materials and fluid motion; scientific CGI must read as a reconstruction, never as an actual camera view. No text, logo, watermark, fake UI or decorative arrows.
+
+### Scene 09
+SCENE 09 | 16:9 landscape, premium Curious Reality Natural Discovery documentary frame. Depict no people near hazard scene Explain the concept faithfully: Never approach a suspected gas release to investigate by sight or smell. Use clear distinction between directly documented Lake Nyos observations and labelled explanatory CGI. Preserve real lake scale, topography, water stratification and gas behaviour. Physically plausible light, materials and fluid motion; scientific CGI must read as a reconstruction, never as an actual camera view. No text, logo, watermark, fake UI or decorative arrows.
+
+### Scene 10
+SCENE 10 | 16:9 landscape, premium Curious Reality Natural Discovery documentary frame. Depict final clean valley with subtle measurement overlay Explain the concept faithfully: The invisible nature of the hazard is part of the risk. Use clear distinction between directly documented Lake Nyos observations and labelled explanatory CGI. Preserve real lake scale, topography, water stratification and gas behaviour. Physically plausible light, materials and fluid motion; scientific CGI must read as a reconstruction, never as an actual camera view. No text, logo, watermark, fake UI or decorative arrows.

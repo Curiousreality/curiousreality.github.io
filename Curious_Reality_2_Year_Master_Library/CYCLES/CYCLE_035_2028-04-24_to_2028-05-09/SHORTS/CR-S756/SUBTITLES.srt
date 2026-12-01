@@ -1,0 +1,39 @@
+1
+00:00:00,000 --> 00:00:06,000
+Some electrical flashes happen very close to the crater. Sensors capture events too brief for the eye.
+
+2
+00:00:06,000 --> 00:00:12,000
+They can appear inside the gas-thrust region. Sensors capture events too brief for the eye.
+
+3
+00:00:12,000 --> 00:00:18,000
+Magma fragments rapidly as it erupts. Sensors capture events too brief for the eye.
+
+4
+00:00:18,000 --> 00:00:24,000
+Ash particles collide in dense turbulent flow. Sensors capture events too brief for the eye.
+
+5
+00:00:24,000 --> 00:00:30,000
+Fracto-electrification and triboelectrification can contribute. Sensors capture events too brief for the eye.
+
+6
+00:00:30,000 --> 00:00:36,000
+The flashes may be brief and small. Sensors capture events too brief for the eye.
+
+7
+00:00:36,000 --> 00:00:42,000
+High-speed cameras can reveal details. Sensors capture events too brief for the eye.
+
+8
+00:00:42,000 --> 00:00:48,000
+Radio sensors detect events the eye misses. Sensors capture events too brief for the eye.
+
+9
+00:00:48,000 --> 00:00:54,000
+Near-vent lightning differs from high-plume discharges. Sensors capture events too brief for the eye.
+
+10
+00:00:54,000 --> 00:01:00,000
+The first electrical activity can begin at the source. Sensors capture events too brief for the eye.

@@ -1,0 +1,39 @@
+1
+00:00:00,000 --> 00:00:06,000
+When sand avalanches down a slope, the whole pile does not move like water.
+
+2
+00:00:06,000 --> 00:00:12,000
+Much of the motion is concentrated near the surface.
+
+3
+00:00:12,000 --> 00:00:18,000
+Grains in the flowing layer slide, roll, and collide.
+
+4
+00:00:18,000 --> 00:00:24,000
+Below them, the bulk can remain nearly stationary.
+
+5
+00:00:24,000 --> 00:00:30,000
+The boundary between moving and static grains can shift as the flow changes.
+
+6
+00:00:30,000 --> 00:00:36,000
+This localized motion is called shear localization.
+
+7
+00:00:36,000 --> 00:00:42,000
+It helps explain why a pile can keep its shape while its surface is moving.
+
+8
+00:00:42,000 --> 00:00:48,000
+The flow depends on slope, grain friction, and how the material is supplied.
+
+9
+00:00:48,000 --> 00:00:54,000
+Granular flow is often strongly non-Newtonian.
+
+10
+00:00:54,000 --> 00:01:00,000
+The moving layer is a clue that sand is not an ordinary liquid.

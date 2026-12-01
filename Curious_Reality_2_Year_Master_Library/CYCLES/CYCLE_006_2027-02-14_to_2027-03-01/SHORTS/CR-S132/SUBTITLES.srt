@@ -1,0 +1,39 @@
+1
+00:00:00,000 --> 00:00:06,000
+A lightning bolt is not a single point making one sound.
+
+2
+00:00:06,000 --> 00:00:12,000
+The channel can stretch for kilometres through the sky.
+
+3
+00:00:12,000 --> 00:00:18,000
+Air heats and expands rapidly at many points along that channel.
+
+4
+00:00:18,000 --> 00:00:24,000
+Each section launches sound waves that travel different distances to you.
+
+5
+00:00:24,000 --> 00:00:30,000
+Nearby parts arrive first; distant parts arrive later.
+
+6
+00:00:30,000 --> 00:00:36,000
+Those overlapping arrivals create the crack, roll, or rumble you hear.
+
+7
+00:00:36,000 --> 00:00:42,000
+The shape of the channel and the atmosphere change the sound.
+
+8
+00:00:42,000 --> 00:00:48,000
+Temperature layers can bend sound waves and alter how far thunder travels.
+
+9
+00:00:48,000 --> 00:00:54,000
+So a long rumble can reveal the geometry of a lightning path.
+
+10
+00:00:54,000 --> 00:01:00,000
+Thunder is a moving acoustic map of an invisible electrical event.

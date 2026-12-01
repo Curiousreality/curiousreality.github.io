@@ -1,0 +1,39 @@
+1
+00:00:00,000 --> 00:00:06,000
+A hummingbird does not just raise and lower its wings.
+
+2
+00:00:06,000 --> 00:00:12,000
+It rotates them as they reverse direction.
+
+3
+00:00:12,000 --> 00:00:18,000
+That twist changes the angle of attack.
+
+4
+00:00:18,000 --> 00:00:24,000
+The wing can present a different surface orientation on the upstroke.
+
+5
+00:00:24,000 --> 00:00:30,000
+This helps produce force in both halves of the cycle.
+
+6
+00:00:30,000 --> 00:00:36,000
+High-speed measurements show the changing chord angle.
+
+7
+00:00:36,000 --> 00:00:42,000
+Flow measurements reveal the resulting wake.
+
+8
+00:00:42,000 --> 00:00:48,000
+The rotation is part of the wingbeat, not a separate trick.
+
+9
+00:00:48,000 --> 00:00:54,000
+Without it, the two strokes would interact with air differently.
+
+10
+00:00:54,000 --> 00:01:00,000
+A small twist changes the physics of hovering.

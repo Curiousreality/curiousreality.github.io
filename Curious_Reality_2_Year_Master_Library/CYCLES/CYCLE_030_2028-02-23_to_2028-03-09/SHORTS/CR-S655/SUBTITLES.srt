@@ -1,0 +1,39 @@
+1
+00:00:00,000 --> 00:00:06,000
+Two instruments can play the same note and still sound different.
+
+2
+00:00:06,000 --> 00:00:12,000
+Their resonant bodies and excitation produce different mixtures of harmonics.
+
+3
+00:00:12,000 --> 00:00:18,000
+Geometry, material, boundary conditions and damping shape the response.
+
+4
+00:00:18,000 --> 00:00:24,000
+A violin body and a flute air column support different resonant modes.
+
+5
+00:00:24,000 --> 00:00:30,000
+OpenStax discusses harmonics and resonances in air columns and instruments.
+
+6
+00:00:30,000 --> 00:00:36,000
+A simple plate demo cannot explain an entire instrument’s timbre.
+
+7
+00:00:36,000 --> 00:00:42,000
+A careful comparison keeps the setup and its limits visible: A simple plate demo cannot explain an entire instrument’s timbre.
+
+8
+00:00:42,000 --> 00:00:48,000
+The shape and materials colour the sound.
+
+9
+00:00:48,000 --> 00:00:54,000
+A real experimental setup with clear labels
+
+10
+00:00:54,000 --> 00:01:00,000
+The plate returning to rest

@@ -1,0 +1,39 @@
+1
+00:00:00,000 --> 00:00:06,000
+The main magnet creates the strong static field.
+
+2
+00:00:06,000 --> 00:00:12,000
+But the scanner still needs to transmit and receive radiofrequency signals.
+
+3
+00:00:12,000 --> 00:00:18,000
+Coils perform that job.
+
+4
+00:00:18,000 --> 00:00:24,000
+A transmit coil can deliver the RF pulse.
+
+5
+00:00:24,000 --> 00:00:30,000
+A receive coil detects the faint returning signal.
+
+6
+00:00:30,000 --> 00:00:36,000
+Some coils sit close to the body part being scanned.
+
+7
+00:00:36,000 --> 00:00:42,000
+Closer placement can improve signal reception.
+
+8
+00:00:42,000 --> 00:00:48,000
+Coil geometry affects coverage and sensitivity.
+
+9
+00:00:48,000 --> 00:00:54,000
+The coil is not a camera lens.
+
+10
+00:00:54,000 --> 00:01:00,000
+It is an antenna-like part of the magnetic resonance measurement system.

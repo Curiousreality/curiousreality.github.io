@@ -1,0 +1,39 @@
+1
+00:00:00,000 --> 00:00:06,000
+IP moves packets, but applications also need transport behavior.
+
+2
+00:00:06,000 --> 00:00:12,000
+TCP provides a reliable ordered byte stream.
+
+3
+00:00:12,000 --> 00:00:18,000
+It can retransmit data that does not arrive.
+
+4
+00:00:18,000 --> 00:00:24,000
+UDP sends datagrams with less transport machinery.
+
+5
+00:00:24,000 --> 00:00:30,000
+UDP itself does not promise delivery or order.
+
+6
+00:00:30,000 --> 00:00:36,000
+Applications choose based on what they need.
+
+7
+00:00:36,000 --> 00:00:42,000
+A web page may use TCP or QUIC over UDP.
+
+8
+00:00:42,000 --> 00:00:48,000
+The IP layer still forwards packets toward the server.
+
+9
+00:00:48,000 --> 00:00:54,000
+Transport rules and routing rules solve different problems.
+
+10
+00:00:54,000 --> 00:01:00,000
+One moves packets; the other shapes the conversation.
