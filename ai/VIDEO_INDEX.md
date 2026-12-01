@@ -1243,5 +1243,33 @@ A Future Connection
 
 ---
 
+# PUBLISHED VIDEO REGISTRY — ENTRIES
+
+## V-2026-001 — What Would Happen If Earth Stopped Spinning?
+- Format: Long-form | Status: PUBLISHED 2026-12-01
+- YouTube: https://www.youtube.com/watch?v=HaTqMdQsVXo
+- Website: /what-would-happen-if-earth-stopped-spinning/ (article: content/articles/HaTqMdQsVXo.md)
+- Question: What would happen if Earth stopped spinning?
+
+## V-2026-002 — Why Doesn't The Earth Feel Like It's Spinning?
+- Format: Short | Status: PUBLISHED 2026-11-29
+- YouTube: https://www.youtube.com/shorts/zQkNpUf6-8o
+- Website: /why-doesnt-the-earth-feel-like-its-spinning/ (article: content/articles/zQkNpUf6-8o.md)
+- Question: Why don't we feel the Earth spin?
+
+## V-2026-003 — Why Don't We Fly Off as Earth Orbits the Sun? (published title: Why Earth's Speed Doesn't Make You Dizzy)
+- Format: Short | Status: PUBLISHED
+- YouTube: https://www.youtube.com/shorts/P9HVTHmGmbw
+- Website: /why-earths-speed-doesnt-make-you-dizzy/ (article: content/articles/P9HVTHmGmbw.md)
+- Question: Why don't we fly off as Earth orbits the Sun?
+
+## V-2026-004 — Why Do We Dream — and Forget Almost All of It? (published title: Why your brain lies to you while you sleep)
+- Format: Short | Status: PUBLISHED
+- YouTube: https://www.youtube.com/shorts/hb18-ZSsefg
+- Website: /why-your-brain-lies-to-you-while-you-sleep/ (article: content/articles/hb18-ZSsefg.md)
+- Question: Why do we dream, and why do we forget almost all of it?
+
+---
+
 # END OF VIDEO INDEX
 ```
