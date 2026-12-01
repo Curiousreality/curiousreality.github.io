@@ -2599,5 +2599,14 @@ Connect knowledge by meaning, not by coincidence.
 
 ---
 
+# POPULATED NODES — FROM PUBLISHED VIDEOS (2026-12-01)
+
+- CONCEPT: Earth rotation → QUESTION: Why don't we feel the Earth spin? → VIDEO V-2026-002; related CONCEPT: inertia / motion perception (we sense acceleration, not steady velocity)
+- CONCEPT: Earth rotation → QUESTION: What would happen if Earth stopped spinning? → VIDEO V-2026-001; related CONCEPTS: Coriolis effect, ocean redistribution, day length, geodynamo / magnetic field, lunar braking
+- CONCEPT: Orbit & free-fall → QUESTION: Why don't we fly off as Earth orbits the Sun? → VIDEO V-2026-003; related CONCEPTS: gravity, orbital velocity; CONNECTS TO V-2026-001/V-2026-002 (same system: Earth's motion)
+- CONCEPT: REM sleep → QUESTION: Why do we dream and forget them? → VIDEO V-2026-004; related CONCEPTS: memory encoding (norepinephrine), active forgetting (MCH neurons), muscle atonia
+
+---
+
 # END OF KNOWLEDGE GRAPH
 ```
