@@ -1,5 +1,140 @@
-{
-  "youtube_url": "https://youtu.be/VIDEO_ID",
-  "type": "long",
-  "status": "published"
-}
+[
+  {
+    "youtube_url": "https://www.youtube.com/watch?v=HaTqMdQsVXo",
+    "type": "long",
+    "status": "published",
+    "published": "2026-12-01",
+    "slug": "what-would-happen-if-earth-stopped-spinning",
+    "question": "What Would Happen If Earth Stopped Spinning?",
+    "summary": "You are riding at 1,670 km/h right now and cannot feel it. If Earth hit the brakes, everything loose would fly east, winds would top 1,000 mph, oceans would drain to the poles, and the day would become a year \u2014 yet no natural force can actually stop the spin.",
+    "tags": [
+      "earth",
+      "rotation",
+      "physics",
+      "space",
+      "documentary"
+    ],
+    "sources": [
+      {
+        "title": "ScienceAlert",
+        "url": "https://www.sciencealert.com"
+      },
+      {
+        "title": "Space.com",
+        "url": "https://www.space.com"
+      },
+      {
+        "title": "IFLScience",
+        "url": "https://www.iflscience.com"
+      },
+      {
+        "title": "Encyclopaedia Britannica",
+        "url": "https://www.britannica.com"
+      },
+      {
+        "title": "earth.com",
+        "url": "https://www.earth.com"
+      },
+      {
+        "title": "ScienceABC",
+        "url": "https://www.scienceabc.com"
+      }
+    ]
+  },
+  {
+    "youtube_url": "https://www.youtube.com/shorts/hb18-ZSsefg",
+    "type": "short",
+    "status": "published",
+    "slug": "why-your-brain-lies-to-you-while-you-sleep",
+    "question": "Why Do We Dream \u2014 and Forget Almost All of It?",
+    "summary": "You spend about six years of your life dreaming, yet almost every dream vanishes within minutes of waking. Inside REM sleep your brain is nearly as active as when awake \u2014 while the chemistry needed to save memories is switched off.",
+    "tags": [
+      "dreams",
+      "sleep",
+      "brain",
+      "rem",
+      "memory"
+    ],
+    "sources": [
+      {
+        "title": "Science (2019) \u2014 REM sleep and active forgetting",
+        "url": "https://www.science.org"
+      },
+      {
+        "title": "National Institutes of Health",
+        "url": "https://www.nih.gov"
+      },
+      {
+        "title": "Matthew Walker, Why We Sleep (2017)",
+        "url": "https://www.simonandschuster.com"
+      }
+    ]
+  },
+  {
+    "youtube_url": "https://www.youtube.com/shorts/P9HVTHmGmbw",
+    "type": "short",
+    "status": "published",
+    "slug": "why-earths-speed-doesnt-make-you-dizzy",
+    "question": "Why Don't We Fly Off as Earth Orbits the Sun?",
+    "summary": "Earth races around the Sun at about 107,000 km/h. We stay on board because gravity holds us far more strongly than the orbit tries to fling us \u2014 and because we are in free-fall around the Sun, endlessly falling and missing.",
+    "tags": [
+      "earth",
+      "orbit",
+      "gravity",
+      "space",
+      "physics"
+    ],
+    "sources": [
+      {
+        "title": "Space.com",
+        "url": "https://www.space.com"
+      },
+      {
+        "title": "Big Think",
+        "url": "https://bigthink.com"
+      },
+      {
+        "title": "NASA Ames Research Center",
+        "url": "https://www.nasa.gov"
+      },
+      {
+        "title": "UCSB ScienceLine",
+        "url": "https://scienceline.ucsb.edu"
+      },
+      {
+        "title": "Encyclopaedia Britannica",
+        "url": "https://www.britannica.com"
+      }
+    ]
+  },
+  {
+    "youtube_url": "https://www.youtube.com/shorts/zQkNpUf6-8o",
+    "type": "short",
+    "status": "published",
+    "published": "2026-11-29",
+    "slug": "why-doesnt-the-earth-feel-like-its-spinning",
+    "question": "Why Doesn't The Earth Feel Like It's Spinning?",
+    "summary": "Right now you are travelling at over 1,600 kilometres an hour \u2014 yet your coffee sits perfectly still. We feel changes in motion, not steady motion itself, and the air, the oceans and everything around us spin together with the Earth.",
+    "tags": [
+      "earth",
+      "rotation",
+      "motion",
+      "physics",
+      "space"
+    ],
+    "sources": [
+      {
+        "title": "EarthSky",
+        "url": "https://earthsky.org"
+      },
+      {
+        "title": "Caltech Cool Cosmos (NASA/JPL)",
+        "url": "https://coolcosmos.ipac.caltech.edu"
+      },
+      {
+        "title": "University of Texas at Arlington",
+        "url": "https://www.uta.edu"
+      }
+    ]
+  }
+]
