@@ -1632,5 +1632,14 @@ Collect evidence that actually supports what you are saying.
 
 ---
 
+# SOURCES USED — PUBLISHED CONTENT (registered 2026-12-01)
+
+- V-2026-001 (Earth stopped spinning): ScienceAlert; Space.com; IFLScience; Encyclopaedia Britannica; earth.com; ScienceABC
+- V-2026-002 (Feel the Earth spin): EarthSky; Caltech Cool Cosmos (NASA/JPL); University of Texas at Arlington
+- V-2026-003 (Fly off / orbit): Space.com; Big Think; NASA Ames Research Center; UCSB ScienceLine; Encyclopaedia Britannica
+- V-2026-004 (Dreams): Science (2019, REM-sleep active forgetting, MCH neurons); National Institutes of Health; Walker, Why We Sleep (2017)
+
+---
+
 # END OF SOURCES INDEX
 ```
